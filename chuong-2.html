@@ -7,9 +7,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="TS. Triệu Kim Lanh">
-<meta name="dcterms.date" content="2026-10-12">
 
-<title>2&nbsp; Chương 2: Tài chính định lượng trong quản lý danh mục đầu tư – Quantitative Finance</title>
+<title>2&nbsp; Chapter 2: Quantitative Finance in Portfolio Management{#sec-chuong-2} – Quantitative Finance</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -175,7 +174,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chuong-1.html">Course Content</a></li><li class="breadcrumb-item"><a href="./chuong-2.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chương 2: Tài chính định lượng trong quản lý danh mục đầu tư</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chuong-1.html">Course Content</a></li><li class="breadcrumb-item"><a href="./chuong-2.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chapter 2: Quantitative Finance in Portfolio Management{#sec-chuong-2}</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -227,7 +226,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./chuong-2.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chương 2: Tài chính định lượng trong quản lý danh mục đầu tư</span></span></a>
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chapter 2: Quantitative Finance in Portfolio Management{#sec-chuong-2}</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -254,10 +253,10 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#mục-tiêu-học-tập-learning-objectives" id="toc-mục-tiêu-học-tập-learning-objectives" class="nav-link active" data-scroll-target="#mục-tiêu-học-tập-learning-objectives">Mục tiêu học tập (Learning Objectives)</a></li>
-  <li><a href="#sec-2-1" id="toc-sec-2-1" class="nav-link" data-scroll-target="#sec-2-1"><span class="header-section-number">2.1</span> Giới thiệu cơ sở lý thuyết về quản lý danh mục đầu tư</a>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning Objectives</a></li>
+  <li><a href="#sec-2-1" id="toc-sec-2-1" class="nav-link" data-scroll-target="#sec-2-1"><span class="header-section-number">2.1</span> Theoretical Foundations of Portfolio Management</a>
   <ul class="collapse">
-  <li><a href="#khái-niệm-quản-lý-danh-mục-đầu-tư" id="toc-khái-niệm-quản-lý-danh-mục-đầu-tư" class="nav-link" data-scroll-target="#khái-niệm-quản-lý-danh-mục-đầu-tư"><span class="header-section-number">2.1.1</span> Khái niệm quản lý danh mục đầu tư</a></li>
+  <li><a href="#the-concept-of-portfolio-management" id="toc-the-concept-of-portfolio-management" class="nav-link" data-scroll-target="#the-concept-of-portfolio-management"><span class="header-section-number">2.1.1</span> The Concept of Portfolio Management</a></li>
   <li><a href="#vì-sao-cần-quản-lý-danh-mục-đầu-tư-định-lượng" id="toc-vì-sao-cần-quản-lý-danh-mục-đầu-tư-định-lượng" class="nav-link" data-scroll-target="#vì-sao-cần-quản-lý-danh-mục-đầu-tư-định-lượng"><span class="header-section-number">2.1.2</span> Vì sao cần quản lý danh mục đầu tư định lượng?</a></li>
   <li><a href="#làm-thế-nào-để-quản-lý-danh-mục-đầu-tư-định-lượng" id="toc-làm-thế-nào-để-quản-lý-danh-mục-đầu-tư-định-lượng" class="nav-link" data-scroll-target="#làm-thế-nào-để-quản-lý-danh-mục-đầu-tư-định-lượng"><span class="header-section-number">2.1.3</span> Làm thế nào để quản lý danh mục đầu tư định lượng?</a></li>
   <li><a href="#lợi-suất-và-rủi-ro-của-tài-sản-riêng-lẻ-và-danh-mục-đầu-tư" id="toc-lợi-suất-và-rủi-ro-của-tài-sản-riêng-lẻ-và-danh-mục-đầu-tư" class="nav-link" data-scroll-target="#lợi-suất-và-rủi-ro-của-tài-sản-riêng-lẻ-và-danh-mục-đầu-tư"><span class="header-section-number">2.1.4</span> Lợi suất và rủi ro của tài sản riêng lẻ và danh mục đầu tư</a></li>
@@ -285,9 +284,9 @@ window.Quarto = {
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chuong-1.html">Course Content</a></li><li class="breadcrumb-item"><a href="./chuong-2.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chương 2: Tài chính định lượng trong quản lý danh mục đầu tư</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chuong-1.html">Course Content</a></li><li class="breadcrumb-item"><a href="./chuong-2.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chapter 2: Quantitative Finance in Portfolio Management{#sec-chuong-2}</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span id="sec-chuong-2" class="quarto-section-identifier"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chương 2: Tài chính định lượng trong quản lý danh mục đầu tư</span></span></h1>
+<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chapter 2: Quantitative Finance in Portfolio Management{#sec-chuong-2}</span></h1>
 </div>
 
 
@@ -304,14 +303,14 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">10/12/2026</p>
+      <p class="date">22/12/2026</p>
     </div>
   </div>
   
     <div>
     <div class="quarto-title-meta-heading">Last modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">18/12/2026</p>
+      <p class="date-modified">22/12/2026</p>
     </div>
   </div>
     
@@ -322,24 +321,24 @@ window.Quarto = {
 </header>
 
 
-<section id="mục-tiêu-học-tập-learning-objectives" class="level2 unnumbered learning-objectives">
-<h2 class="unnumbered anchored" data-anchor-id="mục-tiêu-học-tập-learning-objectives">Mục tiêu học tập (Learning Objectives)</h2>
-<p>Sau khi hoàn thành Chương 2, sinh viên có khả năng:</p>
+<section id="learning-objectives" class="level2 unnumbered learning-objectives">
+<h2 class="unnumbered anchored" data-anchor-id="learning-objectives">Learning Objectives</h2>
+<p>Upon completing Chapter 2, students will be able to:</p>
 <ol type="1">
-<li><strong>Hiểu và phân tích bản chất:</strong> Trình bày được khái niệm quản lý danh mục đầu tư định lượng, chứng minh toán học cơ chế triệt tiêu rủi ro riêng lẻ qua đa dạng hóa và phân biệt các chỉ tiêu đánh giá hiệu quả điều chỉnh rủi ro (Sharpe, <em>Treynor, Alpha Jensen, Sortino</em>, Maximum Drawdown). <span style="color: red;">(IN NGHIÊNG KHÔNG THI)</span></li>
-<li><strong>Vận dụng mô hình cổ điển:</strong> Thiết lập và giải bài toán tối ưu hóa danh mục trung bình – phương sai của Markowitz (tìm danh mục phương sai tối thiểu toàn cục GMVP và danh mục tiếp điểm Tangency Portfolio), <em>đồng thời nhận diện được hạn chế “cỗ máy khuếch đại sai số” và bài toán phi lồi khi có ràng buộc thực tế</em>. <span style="color: red;">(IN NGHIÊNG KHÔNG THI)</span></li>
-<li><strong>Triển khai thuật toán tiến hóa:</strong> Hiểu rõ cơ chế 7 bước của Giải thuật Di truyền (GA), <em>thiết kế hàm phạt mềm cho các ràng buộc rời rạc (Cardinality, ngưỡng tỷ trọng)</em> <span style="color: red;">(IN NGHIÊNG KHÔNG THI)</span> và lập trình đối chiếu Markowitz với GA trên Python.</li>
+<li><strong>Understand and analyze core concepts:</strong> Explain the concept of quantitative portfolio management, mathematically prove how diversification eliminates idiosyncratic risk, and distinguish among risk-adjusted performance metrics (Sharpe, <em>Treynor, Jensen’s Alpha, Sortino</em>, Maximum Drawdown). <span style="color: red;">(IN NGHIÊNG KHÔNG THI)</span></li>
+<li><strong>Apply classical models:</strong> Formulate and solve Markowitz’s mean–variance portfolio optimization problem (finding the Global Minimum Variance Portfolio, GMVP, and the Tangency Portfolio), <em>while recognizing the “error maximizer” limitation and the non-convexity introduced by real-world constraints</em>. <span style="color: red;">(IN NGHIÊNG KHÔNG THI)</span></li>
+<li><strong>Implement evolutionary algorithms:</strong> Master the 7-step mechanism of Genetic Algorithms (GA), <em>design soft penalty functions for discrete constraints (Cardinality, weight thresholds)</em> <span style="color: red;">(IN NGHIÊNG KHÔNG THI)</span> and implement a Python comparison between Markowitz optimization and GA.</li>
 </ol>
 </section>
 <section id="sec-2-1" class="level2" data-number="2.1">
-<h2 data-number="2.1" class="anchored" data-anchor-id="sec-2-1"><span class="header-section-number">2.1</span> Giới thiệu cơ sở lý thuyết về quản lý danh mục đầu tư</h2>
-<section id="khái-niệm-quản-lý-danh-mục-đầu-tư" class="level3" data-number="2.1.1">
-<h3 data-number="2.1.1" class="anchored" data-anchor-id="khái-niệm-quản-lý-danh-mục-đầu-tư"><span class="header-section-number">2.1.1</span> Khái niệm quản lý danh mục đầu tư</h3>
+<h2 data-number="2.1" class="anchored" data-anchor-id="sec-2-1"><span class="header-section-number">2.1</span> Theoretical Foundations of Portfolio Management</h2>
+<section id="the-concept-of-portfolio-management" class="level3" data-number="2.1.1">
+<h3 data-number="2.1.1" class="anchored" data-anchor-id="the-concept-of-portfolio-management"><span class="header-section-number">2.1.1</span> The Concept of Portfolio Management</h3>
 <ul>
-<li><strong>Theo Harry <span class="citation" data-cites="markowitz1952">Markowitz (<a href="#ref-markowitz1952" role="doc-biblioref">1952</a>)</span>, (1959) trong <em>Portfolio Selection: Efficient Diversification of Investments</em>:</strong> Quản lý danh mục đầu tư là quá trình lựa chọn và phân bổ nguồn lực tài chính vào một tập hợp các tài sản có rủi ro nhằm tối đa hóa tỷ suất sinh lời kỳ vọng tại một mức rủi ro chấp nhận trước, hoặc tối thiểu hóa rủi ro (đo bằng phương sai) tại một mức sinh lời mục tiêu thông qua nguyên lý đa dạng hóa dựa trên cấu trúc hiệp phương sai giữa các tài sản.</li>
-<li><strong>Theo William F. <span class="citation" data-cites="sharpe1964">Sharpe (<a href="#ref-sharpe1964" role="doc-biblioref">1964</a>)</span>, (1970) trong <em>Portfolio Theory and Capital Markets</em>:</strong> Quản lý danh mục đầu tư là nghệ thuật và khoa học cân đối cấu trúc tài sản rủi ro kết hợp với tài sản phi rủi ro trên Đường phân bổ vốn (Capital Allocation Line - CAL), đồng thời giảm thiểu số chiều tham số ước lượng bằng cách quy hồi lợi suất tài sản về các nhân tố thị trường chung, hướng tới việc tối đa hóa hệ số góc phần bù rủi ro trên một đơn vị biến động tổng thể (Tỷ số Sharpe).</li>
-<li><strong>Theo <span class="citation" data-cites="fabozzi2006">Fabozzi et al. (<a href="#ref-fabozzi2006" role="doc-biblioref">2006</a>)</span>:</strong> Quản lý danh mục định lượng hiện đại là một quy trình toán học khép kín gồm: mô hình hóa kỳ vọng lợi suất – ma trận hiệp phương sai, giải bài toán tối ưu hóa danh mục có ràng buộc (<em>portfolio optimization under constraints</em>), kiểm soát chi phí giao dịch và tái cân bằng động theo chu kỳ; tích hợp các mô hình tiên nghiệm như Black–Litterman để ổn định tỷ trọng phân bổ.</li>
-<li><strong>Theo Robert R. <span class="citation" data-cites="reitano2010">Reitano (<a href="#ref-reitano2010" role="doc-biblioref">2010</a>)</span> trong <em>Introduction to Quantitative Finance</em>:</strong> Về mặt hình thức toán học, quản lý danh mục đầu tư là bài toán ánh xạ không gian các biến ngẫu nhiên tài sản vào một điểm tối ưu trên biên lồi của không gian lợi nhuận – phương sai (<em>Mean-Variance space</em>) thông qua các phép toán đại số tuyến tính ma trận và tối ưu hóa có ràng buộc.</li>
+<li><strong>According to Harry <span class="citation" data-cites="markowitz1952">Markowitz (<a href="#ref-markowitz1952" role="doc-biblioref">1952</a>)</span>, (1959) in <em>Portfolio Selection: Efficient Diversification of Investments</em>:</strong> Portfolio management is the process of selecting and allocating financial resources across a set of risky assets to maximize expected return for a given level of acceptable risk, or minimize risk (measured by variance) for a target return, through the principle of diversification based on the covariance structure among assets.</li>
+<li><strong>According to William F. <span class="citation" data-cites="sharpe1964">Sharpe (<a href="#ref-sharpe1964" role="doc-biblioref">1964</a>)</span>, (1970) in <em>Portfolio Theory and Capital Markets</em>:</strong> Portfolio management is the art and science of balancing risky assets with a risk-free asset along the Capital Allocation Line (CAL), while reducing parameter estimation dimensionality by regressing asset returns on common market factors, aiming to maximize the excess return per unit of total volatility (the Sharpe Ratio).</li>
+<li><strong>According to <span class="citation" data-cites="fabozzi2006">Fabozzi et al. (<a href="#ref-fabozzi2006" role="doc-biblioref">2006</a>)</span>:</strong> Modern quantitative portfolio management is a closed-loop mathematical process comprising: modeling expected returns and the covariance matrix, solving constrained portfolio optimization problems (<em>portfolio optimization under constraints</em>), controlling transaction costs, and performing periodic dynamic rebalancing; it also integrates Bayesian prior frameworks such as the Black–Litterman model to stabilize portfolio weights.</li>
+<li><strong>According to Robert R. <span class="citation" data-cites="reitano2010">Reitano (<a href="#ref-reitano2010" role="doc-biblioref">2010</a>)</span> in <em>Introduction to Quantitative Finance</em>:</strong> Formally, portfolio management is the problem of mapping a space of random asset variables onto an optimal point along the convex boundary of the <em>Mean-Variance space</em> using matrix linear algebra and constrained optimization.</li>
 </ul>
 <div class="callout callout-style-default callout-important no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -347,17 +346,17 @@ window.Quarto = {
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span>Định nghĩa tổng quát
+<span class="screen-reader-only">Important</span>General Definition
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Quản lý danh mục đầu tư (Portfolio Management)</strong> là quá trình ra quyết định có hệ thống nhằm lựa chọn, phân bổ tỷ trọng vốn vào một tập hợp các công cụ tài chính (cổ phiếu, trái phiếu, phái sinh…) và giám sát, tái cân bằng định kỳ nhằm đạt được mục tiêu tài chính xác định về tỷ suất sinh lời và khẩu vị rủi ro. Trong Tài chính định lượng, quá trình này được mô hình hóa bằng các thuật toán toán học chính xác, loại bỏ các thiên kiến tâm lý chủ quan và khai thác cấu trúc tương quan chéo giữa các tài sản để kiểm soát rủi ro hệ thống và triệt tiêu rủi ro đặc thù.</p>
+<p><strong>Portfolio Management</strong> is the systematic decision-making process of selecting and allocating capital weights across a set of financial instruments (equities, bonds, derivatives, etc.), as well as monitoring and periodically rebalancing holdings to achieve defined financial targets for return and risk appetite. <em>In Quantitative Finance</em>, this process is formalized using rigorous mathematical algorithms that eliminate subjective behavioral biases and exploit cross-asset correlation structures to control systematic risk and eliminate idiosyncratic risk.</p>
 </div>
 </div>
-<div id="fig-quy-trinh-qldm" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Sơ đồ 3 giai đoạn quản lý danh mục định lượng: Đầu vào định lượng, Bài toán tối ưu hóa, và Thực thi quản trị rủi ro">
+<div id="fig-quy-trinh-qldm" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram of 3 stages of quantitative portfolio management: Quantitative Inputs, Optimization Problem, and Risk Management Execution">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-quy-trinh-qldm-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/hinh-2-1-quy-trinh-qldm.png" class="img-fluid figure-img" style="width:100.0%" alt="Sơ đồ 3 giai đoạn quản lý danh mục định lượng: Đầu vào định lượng, Bài toán tối ưu hóa, và Thực thi quản trị rủi ro">
+<img src="images/hinh-2-1-quy-trinh-qldm.png" class="img-fluid figure-img" style="width:100.0%" alt="Diagram of 3 stages of quantitative portfolio management: Quantitative Inputs, Optimization Problem, and Risk Management Execution">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-quy-trinh-qldm-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;2.1: Quản lý danh mục đầu tư định lượng từ đầu vào dữ liệu, bài toán tối ưu hóa đến thực thi và quản trị rủi ro.
