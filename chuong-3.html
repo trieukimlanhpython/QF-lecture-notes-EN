@@ -7,9 +7,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="TS. Triệu Kim Lanh">
-<meta name="dcterms.date" content="2026-11-12">
 
-<title>3&nbsp; Chương 3: Tài chính định lượng trong lĩnh vực đầu tư – Quantitative Finance</title>
+<title>3&nbsp; Chapter 3: Quantitative Finance in Investing{#sec-chuong-3} – Quantitative Finance</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -175,7 +174,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chuong-1.html">Course Content</a></li><li class="breadcrumb-item"><a href="./chuong-3.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chương 3: Tài chính định lượng trong lĩnh vực đầu tư</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chuong-1.html">Course Content</a></li><li class="breadcrumb-item"><a href="./chuong-3.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3: Quantitative Finance in Investing{#sec-chuong-3}</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -233,7 +232,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./chuong-3.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chương 3: Tài chính định lượng trong lĩnh vực đầu tư</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3: Quantitative Finance in Investing{#sec-chuong-3}</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -254,25 +253,25 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#mục-tiêu-học-tập-learning-objectives" id="toc-mục-tiêu-học-tập-learning-objectives" class="nav-link active" data-scroll-target="#mục-tiêu-học-tập-learning-objectives">Mục tiêu học tập (Learning Objectives)</a></li>
-  <li><a href="#sec-3-1" id="toc-sec-3-1" class="nav-link" data-scroll-target="#sec-3-1"><span class="header-section-number">3.1</span> Giới thiệu về hệ thống giao dịch thuật toán</a>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning Objectives</a></li>
+  <li><a href="#sec-3-1" id="toc-sec-3-1" class="nav-link" data-scroll-target="#sec-3-1"><span class="header-section-number">3.1</span> Introduction to Algorithmic Trading Systems</a>
   <ul class="collapse">
-  <li><a href="#các-khái-niệm-cơ-bản" id="toc-các-khái-niệm-cơ-bản" class="nav-link" data-scroll-target="#các-khái-niệm-cơ-bản"><span class="header-section-number">3.1.1</span> Các khái niệm cơ bản</a></li>
-  <li><a href="#lịch-sử-giao-dịch-thuật-toán" id="toc-lịch-sử-giao-dịch-thuật-toán" class="nav-link" data-scroll-target="#lịch-sử-giao-dịch-thuật-toán"><span class="header-section-number">3.1.2</span> Lịch sử giao dịch thuật toán</a></li>
-  <li><a href="#các-thành-tố-cơ-bản-xây-dựng-hệ-thống-giao-dịch-thuật-toán" id="toc-các-thành-tố-cơ-bản-xây-dựng-hệ-thống-giao-dịch-thuật-toán" class="nav-link" data-scroll-target="#các-thành-tố-cơ-bản-xây-dựng-hệ-thống-giao-dịch-thuật-toán"><span class="header-section-number">3.1.3</span> Các thành tố cơ bản xây dựng hệ thống giao dịch thuật toán</a></li>
-  <li><a href="#các-bước-phát-triển-thuật-toán" id="toc-các-bước-phát-triển-thuật-toán" class="nav-link" data-scroll-target="#các-bước-phát-triển-thuật-toán"><span class="header-section-number">3.1.4</span> Các bước phát triển thuật toán</a></li>
+  <li><a href="#fundamental-concepts" id="toc-fundamental-concepts" class="nav-link" data-scroll-target="#fundamental-concepts"><span class="header-section-number">3.1.1</span> Fundamental Concepts</a></li>
+  <li><a href="#history-of-algorithmic-trading" id="toc-history-of-algorithmic-trading" class="nav-link" data-scroll-target="#history-of-algorithmic-trading"><span class="header-section-number">3.1.2</span> History of Algorithmic Trading</a></li>
+  <li><a href="#core-components-of-an-algorithmic-trading-system" id="toc-core-components-of-an-algorithmic-trading-system" class="nav-link" data-scroll-target="#core-components-of-an-algorithmic-trading-system"><span class="header-section-number">3.1.3</span> Core Components of an Algorithmic Trading System</a></li>
+  <li><a href="#steps-in-algorithm-development" id="toc-steps-in-algorithm-development" class="nav-link" data-scroll-target="#steps-in-algorithm-development"><span class="header-section-number">3.1.4</span> Steps in Algorithm Development</a></li>
   </ul></li>
-  <li><a href="#sec-3-2" id="toc-sec-3-2" class="nav-link" data-scroll-target="#sec-3-2"><span class="header-section-number">3.2</span> Các chiến lược giao dịch định lượng</a>
+  <li><a href="#sec-3-2" id="toc-sec-3-2" class="nav-link" data-scroll-target="#sec-3-2"><span class="header-section-number">3.2</span> Quantitative Trading Strategies</a>
   <ul class="collapse">
-  <li><a href="#chiến-lược-theo-xu-hướng-động-lượng-momentum-trend-following" id="toc-chiến-lược-theo-xu-hướng-động-lượng-momentum-trend-following" class="nav-link" data-scroll-target="#chiến-lược-theo-xu-hướng-động-lượng-momentum-trend-following"><span class="header-section-number">3.2.1</span> Chiến lược Theo xu hướng / Động lượng (Momentum / Trend Following)</a></li>
-  <li><a href="#chiến-lược-hồi-quy-về-trung-bình-mean-reversion" id="toc-chiến-lược-hồi-quy-về-trung-bình-mean-reversion" class="nav-link" data-scroll-target="#chiến-lược-hồi-quy-về-trung-bình-mean-reversion"><span class="header-section-number">3.2.2</span> Chiến lược Hồi quy về trung bình (Mean Reversion)</a></li>
-  <li><a href="#giao-dịch-theo-cặp-pairs-trading-và-kinh-doanh-chênh-lệch-giá-thống-kê-statistical-arbitrage" id="toc-giao-dịch-theo-cặp-pairs-trading-và-kinh-doanh-chênh-lệch-giá-thống-kê-statistical-arbitrage" class="nav-link" data-scroll-target="#giao-dịch-theo-cặp-pairs-trading-và-kinh-doanh-chênh-lệch-giá-thống-kê-statistical-arbitrage"><span class="header-section-number">3.2.3</span> Giao dịch theo cặp (Pairs Trading) và Kinh doanh chênh lệch giá thống kê (Statistical Arbitrage)</a></li>
-  <li><a href="#các-chiến-lược-định-lượng-phổ-biến-khác" id="toc-các-chiến-lược-định-lượng-phổ-biến-khác" class="nav-link" data-scroll-target="#các-chiến-lược-định-lượng-phổ-biến-khác"><span class="header-section-number">3.2.4</span> Các chiến lược định lượng phổ biến khác</a></li>
+  <li><a href="#momentum-trend-following-strategies" id="toc-momentum-trend-following-strategies" class="nav-link" data-scroll-target="#momentum-trend-following-strategies"><span class="header-section-number">3.2.1</span> Momentum / Trend Following Strategies</a></li>
+  <li><a href="#mean-reversion-strategies" id="toc-mean-reversion-strategies" class="nav-link" data-scroll-target="#mean-reversion-strategies"><span class="header-section-number">3.2.2</span> Mean Reversion Strategies</a></li>
+  <li><a href="#pairs-trading-and-statistical-arbitrage" id="toc-pairs-trading-and-statistical-arbitrage" class="nav-link" data-scroll-target="#pairs-trading-and-statistical-arbitrage"><span class="header-section-number">3.2.3</span> Pairs Trading and Statistical Arbitrage</a></li>
+  <li><a href="#other-popular-quantitative-strategies" id="toc-other-popular-quantitative-strategies" class="nav-link" data-scroll-target="#other-popular-quantitative-strategies"><span class="header-section-number">3.2.4</span> Other Popular Quantitative Strategies</a></li>
   </ul></li>
-  <li><a href="#sec-3-3" id="toc-sec-3-3" class="nav-link" data-scroll-target="#sec-3-3"><span class="header-section-number">3.3</span> Kiểm định chiến lược</a>
+  <li><a href="#sec-3-3" id="toc-sec-3-3" class="nav-link" data-scroll-target="#sec-3-3"><span class="header-section-number">3.3</span> Strategy Backtesting</a>
   <ul class="collapse">
-  <li><a href="#khái-niệm-kiểm-thử-và-dữ-liệu-kiểm-thử" id="toc-khái-niệm-kiểm-thử-và-dữ-liệu-kiểm-thử" class="nav-link" data-scroll-target="#khái-niệm-kiểm-thử-và-dữ-liệu-kiểm-thử"><span class="header-section-number">3.3.1</span> Khái niệm kiểm thử và dữ liệu kiểm thử</a></li>
-  <li><a href="#các-loại-kiểm-thử" id="toc-các-loại-kiểm-thử" class="nav-link" data-scroll-target="#các-loại-kiểm-thử"><span class="header-section-number">3.3.2</span> Các loại kiểm thử</a></li>
+  <li><a href="#concept-of-backtesting-and-data-requirements" id="toc-concept-of-backtesting-and-data-requirements" class="nav-link" data-scroll-target="#concept-of-backtesting-and-data-requirements"><span class="header-section-number">3.3.1</span> Concept of Backtesting and Data Requirements</a></li>
+  <li><a href="#type-of-testing" id="toc-type-of-testing" class="nav-link" data-scroll-target="#type-of-testing"><span class="header-section-number">3.3.2</span> Type of Testing</a></li>
   <li><a href="#các-tiêu-chí-kiểm-thử" id="toc-các-tiêu-chí-kiểm-thử" class="nav-link" data-scroll-target="#các-tiêu-chí-kiểm-thử"><span class="header-section-number">3.3.3</span> Các tiêu chí kiểm thử</a></li>
   <li><a href="#sec-python-backtest" id="toc-sec-python-backtest" class="nav-link" data-scroll-target="#sec-python-backtest">Thực hành trên Python: Backtesting chiến lược định lượng &amp; Kiểm định</a></li>
   </ul></li>
@@ -297,9 +296,9 @@ window.Quarto = {
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chuong-1.html">Course Content</a></li><li class="breadcrumb-item"><a href="./chuong-3.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chương 3: Tài chính định lượng trong lĩnh vực đầu tư</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chuong-1.html">Course Content</a></li><li class="breadcrumb-item"><a href="./chuong-3.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3: Quantitative Finance in Investing{#sec-chuong-3}</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span id="sec-chuong-3" class="quarto-section-identifier"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chương 3: Tài chính định lượng trong lĩnh vực đầu tư</span></span></h1>
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3: Quantitative Finance in Investing{#sec-chuong-3}</span></h1>
 </div>
 
 
@@ -316,14 +315,14 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">11/12/2026</p>
+      <p class="date">24/12/2026</p>
     </div>
   </div>
   
     <div>
     <div class="quarto-title-meta-heading">Last modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">19/12/2026</p>
+      <p class="date-modified">24/12/2026</p>
     </div>
   </div>
     
@@ -334,25 +333,25 @@ window.Quarto = {
 </header>
 
 
-<section id="mục-tiêu-học-tập-learning-objectives" class="level2 unnumbered learning-objectives">
-<h2 class="unnumbered anchored" data-anchor-id="mục-tiêu-học-tập-learning-objectives">Mục tiêu học tập (Learning Objectives)</h2>
-<p>Sau khi hoàn thành Chương 3, sinh viên có khả năng:</p>
+<section id="learning-objectives" class="level2 unnumbered learning-objectives">
+<h2 class="unnumbered anchored" data-anchor-id="learning-objectives">Learning Objectives</h2>
+<p>Upon completing Chapter 3, students will be able to:</p>
 <ol type="1">
-<li><strong>Nhận diện và phân loại:</strong> Trình bày được khái niệm, lịch sử phát triển, kiến trúc 6 thành tố và quy trình 7 bước xây dựng hệ thống giao dịch thuật toán (Algorithmic Trading System), đồng thời phân biệt được giao dịch bán tự động, tự động hoàn toàn và các cấp độ tần suất giao dịch (HFT, MFT, LFT).</li>
-<li><strong>Xây dựng và lập trình chiến lược:</strong> Thiết kế và hiện thực hóa được các chiến lược giao dịch định lượng cốt lõi bằng Python gồm Theo xu hướng/Động lượng (Momentum, SMA Crossover), Hồi quy về trung bình (Mean Reversion với Bollinger Bands &amp; Z-score) và <em>Giao dịch theo cặp (Pairs Trading dựa trên kiểm định đồng tích hợp)</em> <span style="color: red;">(IN NGHIÊNG KHÔNG THI)</span>.</li>
-<li><strong>Kiểm định và đánh giá rủi ro:</strong> Thực hiện quy trình kiểm thử lịch sử (Backtesting) chuẩn mực (tách mẫu In-Sample/Out-of-Sample, <em>loại trừ Survivorship Bias, Look-Ahead Bias, Overfitting)</em> và tính toán, diễn giải được bộ chỉ tiêu hiệu quả (CAGR, Sharpe Ratio, <em>Sortino Ratio,</em> Maximum Drawdown, <em>Calmar Ratio</em>). <span style="color: red;">(IN NGHIÊNG KHÔNG THI)</span></li>
+<li><strong>Identify and classify:</strong> Explain the concept, historical evolution, 6-component modular architecture, and 7-step development workflow of an Algorithmic Trading System (ATS), while distinguishing among semiautomated trading, fully automated trading, and trading frequency tiers (HFT, MFT, LFT).</li>
+<li><strong>Design and program strategies:</strong> Design and implement core quantitative trading strategies in Python, including Trend Following / Momentum (Momentum, SMA Crossover), Mean Reversion (with Bollinger Bands &amp; Z-score), and <em>Pairs Trading (based on cointegration testing)</em> <span style="color: red;">(IN NGHIÊNG KHÔNG THI)</span>.</li>
+<li><strong>Backtest and evaluate risk:</strong> Conduct a rigorous historical Backtesting workflow (splitting In-Sample/Out-of-Sample sets, <em>eliminating Survivorship Bias, Look-Ahead Bias, and Overfitting</em> and compute and interpret key performance metrics (CAGR, Sharpe Ratio, <em>Sortino Ratio,</em> Maximum Drawdown, <em>Calmar Ratio</em>). <span style="color: red;">(IN NGHIÊNG KHÔNG THI)</span></li>
 </ol>
 </section>
 <section id="sec-3-1" class="level2" data-number="3.1">
-<h2 data-number="3.1" class="anchored" data-anchor-id="sec-3-1"><span class="header-section-number">3.1</span> Giới thiệu về hệ thống giao dịch thuật toán</h2>
-<section id="các-khái-niệm-cơ-bản" class="level3" data-number="3.1.1">
-<h3 data-number="3.1.1" class="anchored" data-anchor-id="các-khái-niệm-cơ-bản"><span class="header-section-number">3.1.1</span> Các khái niệm cơ bản</h3>
+<h2 data-number="3.1" class="anchored" data-anchor-id="sec-3-1"><span class="header-section-number">3.1</span> Introduction to Algorithmic Trading Systems</h2>
+<section id="fundamental-concepts" class="level3" data-number="3.1.1">
+<h3 data-number="3.1.1" class="anchored" data-anchor-id="fundamental-concepts"><span class="header-section-number">3.1.1</span> Fundamental Concepts</h3>
 <ul>
-<li><strong>Giao dịch định lượng và Giao dịch thuật toán (Quantitative Trading / Algorithmic Trading):</strong> Theo Ernest <span class="citation" data-cites="chan2021">Chan (<a href="#ref-chan2021" role="doc-biblioref">2021</a>)</span>, giao dịch định lượng (còn gọi là giao dịch thuật toán) là hoạt động mua bán chứng khoán dựa hoàn toàn trên các quyết định mua/bán của thuật toán máy tính. Các thuật toán này được nhà giao dịch thiết kế và lập trình dựa trên hiệu suất lịch sử của chiến lược đã được mã hóa và kiểm định trên dữ liệu tài chính quá khứ. Ở góc độ vận hành, giao dịch thuật toán sử dụng các mô hình toán học tiên tiến và chương trình máy tính tốc độ cao để tự động hóa việc đặt lệnh theo các quy tắc định sẵn, có tính đến các biến số như thời gian, giá cả và khối lượng, kết hợp với mô hình dự báo, mô hình chuỗi thời gian và học máy để dự đoán giá, lợi suất hoặc hướng dịch chuyển của tài sản.</li>
-<li><strong>Phân biệt Giao dịch thuật toán và Phân tích kỹ thuật truyền thống:</strong> Một chiến lược phân tích kỹ thuật chỉ được xem là giao dịch thuật toán, trở thành một phần của hệ thống giao dịch định lượng khi mọi quy tắc của nó có thể được mã hóa hoàn chỉnh thành chương trình máy tính một cách khách quan. Những kỹ thuật mang tính chủ quan, không lượng hóa được, phụ thuộc vào cảm nhận trực quan của người phân tích biểu đồ (như <em>“tìm mô hình vai – đầu – vai”</em>) không thể đưa vào hệ thống giao dịch định lượng nếu không được lượng hóa rõ ràng. Ngoài dữ liệu giá và khối lượng, nhà giao dịch định lượng còn có thể tích hợp dữ liệu cơ bản (doanh thu, vốn hóa thị trường, dòng tiền, tỷ lệ nợ/vốn chủ sở hữu), dữ liệu tin tức thông qua xử lý máy tính hoặc mô hình học máy để xây dựng quy tắc giao dịch.</li>
-<li><strong>Hệ thống giao dịch thuật toán (Algorithmic / Automated Trading System – ATS):</strong> Là một hệ thống phần mềm thực hiện toàn bộ hoặc một phần quy trình giao dịch theo một tập hợp các quy tắc được định nghĩa chặt chẽ. Hệ thống tự động thu thập dữ liệu thị trường cập nhật từ nhà môi giới hoặc nhà cung cấp dữ liệu, chạy thuật toán giao dịch để phát sinh lệnh, và truyền lệnh đó tới tài khoản môi giới để khớp lệnh. Hệ thống mang lại ba lợi thế lớn: bảo đảm tuân thủ trung thành chiến lược đã kiểm thử, loại bỏ thao tác thủ công để chạy đồng thời nhiều chiến lược, và truyền lệnh tốc độ cao. Tùy mức độ tự động hóa, hệ thống được chia thành <em>tự động hoàn toàn</em> (mọi bước từ nhận dữ liệu đến đẩy lệnh đều tự động) và <em>bán tự động</em> (vẫn cần thao tác thủ công của con người ở khâu nạp tệp lệnh hoặc bấm nút gửi lệnh).</li>
-<li><strong>Nghiên cứu Alpha (Alpha Research):</strong> Là quá trình khám phá các tín hiệu giao dịch nền tảng (<em>underlying signals</em>) nhằm phát hiện các bất thường thị trường (<em>market anomalies</em>), sự định giá sai tương đối (<em>price dislocation</em>) hoặc khai thác các phần bù rủi ro như <em>carry</em> và thanh khoản. Đây là thành tố quan trọng nhất, là trái tim của giao dịch định lượng, quyết định khả năng tạo lợi nhuận vượt trội của chiến lược và xác suất thắng nghiêng về phía nhà đầu tư trong dài hạn.</li>
-<li><strong>Thuật toán thực thi lệnh (Execution Algorithms):</strong> Bên cạnh các thuật toán tìm kiếm lợi nhuận (<span class="math inline">\(\alpha\)</span>), giao dịch thuật toán còn bao gồm các thuật toán thực thi lệnh như <strong>VWAP</strong> (<em>Volume Weighted Average Price</em> – giá bình quân gia quyền theo khối lượng), <strong>TWAP</strong> (<em>Time Weighted Average Price</em> – giá bình quân gia quyền theo thời gian) và <strong>POV</strong> (<em>Percentage of Volume</em> – tỷ lệ theo khối lượng). Mục tiêu của nhóm thuật toán này là chia nhỏ các lệnh khối lượng lớn thành nhiều phần nhỏ để che giấu quy mô lệnh thực và giảm thiểu tác động giá (<em>market impact</em>).</li>
+<li><strong>Quantitative Trading / Algorithmic Trading:</strong> According to Ernest <span class="citation" data-cites="chan2021">Chan (<a href="#ref-chan2021" role="doc-biblioref">2021</a>)</span>, quantitative trading (also known as algorithmic trading) is the buying and selling of securities based strictly on buy/sell decisions generated by computer algorithms. These algorithms are designed and programmed by traders based on the historical performance of a strategy encoded and tested on past financial data. Operationally, algorithmic trading uses advanced mathematical models and high-speed computer programs to automate order placement according to predefined rules—incorporating variables such as time, price, and volume—combined with forecasting models, time-series models, and machine learning to predict asset prices, returns, or directional movements.</li>
+<li><strong>Distinguishing Algorithmic Trading from Traditional Technical Analysis:</strong> A technical analysis strategy is only considered algorithmic trading—and part of a quantitative trading system—when all of its rules can be objectively and completely encoded into a computer program. Subjective, unquantifiable techniques that rely on a chartist’s visual intuition (such as <em>“spotting a head-and-shoulders pattern”</em>) cannot be integrated into a quantitative trading system unless rigorously quantified. Beyond price and volume data, quantitative traders can also incorporate fundamental data (revenue, market capitalization, cash flow, debt-to-equity ratio) and news data via automated processing or machine learning models to construct trading rules.</li>
+<li><strong>Algorithmic / Automated Trading System (ATS):</strong> A software system that executes all or part of the trading workflow according to a strictly defined set of rules. The system automatically collects live market data from a broker or data vendor, runs the trading algorithm to generate orders, and routes those orders to the brokerage account for execution. Such systems offer three major advantages: faithful adherence to the backtested strategy, elimination of manual intervention so multiple strategies can run simultaneously, and high-speed order transmission. Depending on the degree of automation, systems are classified as <em>fully automated</em> (every step from data ingestion to order routing is automated) or <em>semiautomated</em> (requiring manual human intervention to load an order file or click to submit orders).</li>
+<li><strong>Alpha Research:</strong> The process of discovering <em>underlying signals</em> to exploit <em>market anomalies</em>, relative <em>price dislocation</em> or risk premia such as <em>carry</em> and liquidity. This is the most critical component—the heart of quantitative trading—determining a strategy’s ability to generate excess returns and tilt the odds in the investor’s favor over the long run.</li>
+<li><strong>Execution Algorithms:</strong> Alongside alpha-seeking strategies (<span class="math inline">\(\alpha\)</span>), algorithmic trading encompasses execution algorithms such as <strong>VWAP</strong> (<em>Volume Weighted Average Price</em> – giá bình quân gia quyền theo khối lượng), <strong>TWAP</strong> (<em>Time Weighted Average Price</em> – giá bình quân gia quyền theo thời gian) và <strong>POV</strong> (<em>Percentage of Volume</em> – tỷ lệ theo khối lượng). Their objective is to slice large parent orders into smaller child orders to conceal true order size and minimize <em>market impact</em>.</li>
 </ul>
 <div class="callout callout-style-default callout-important no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -360,21 +359,21 @@ window.Quarto = {
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span>Bản chất của Giao dịch định lượng
+<span class="screen-reader-only">Important</span>Nature of of Quantitative Trading
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Giao dịch định lượng loại bỏ hoàn toàn yếu tố cảm xúc tâm lý (tham lam, sợ hãi) ra khỏi quá trình ra quyết định. Mọi giả thuyết đầu tư đều được chuyển hóa thành các quy tắc toán học minh bạch, có thể kiểm chứng thực nghiệm trên dữ liệu quá khứ và giám sát rủi ro tự động theo thời gian thực.</p>
+<p>Quantitative trading completely removes psychological emotions (greed, fear) from the decision-making process. Every investment hypothesis is translated into transparent mathematical rules that can be empirically backtested on historical data and monitored for risk in real time.</p>
 </div>
 </div>
 </section>
-<section id="lịch-sử-giao-dịch-thuật-toán" class="level3" data-number="3.1.2">
-<h3 data-number="3.1.2" class="anchored" data-anchor-id="lịch-sử-giao-dịch-thuật-toán"><span class="header-section-number">3.1.2</span> Lịch sử giao dịch thuật toán</h3>
-<p>Sự hình thành và phát triển của giao dịch thuật toán gắn liền với cuộc cách mạng công nghệ thông tin và điện tử hóa thị trường tài chính như tổng hợp trong <a href="#tbl-lich-su-algo" class="quarto-xref">Table&nbsp;<span>3.1</span></a>:</p>
+<section id="history-of-algorithmic-trading" class="level3" data-number="3.1.2">
+<h3 data-number="3.1.2" class="anchored" data-anchor-id="history-of-algorithmic-trading"><span class="header-section-number">3.1.2</span> History of Algorithmic Trading</h3>
+<p>The emergence and evolution of algorithmic trading are closely tied to the information technology revolution and the electronification of financial markets, as summarized in <a href="#tbl-lich-su-algo" class="quarto-xref">Table&nbsp;<span>3.1</span></a>:</p>
 <div id="tbl-lich-su-algo" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-lich-su-algo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;3.1: Tiến trình phát triển của giao dịch thuật toán qua các cột mốc công nghệ
+Table&nbsp;3.1: Evolution of algorithmic trading across technological milestones
 </figcaption>
 <div aria-describedby="tbl-lich-su-algo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -385,36 +384,36 @@ Table&nbsp;3.1: Tiến trình phát triển của giao dịch thuật toán qua 
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Giai đoạn</th>
-<th style="text-align: left;">Dấu mốc công nghệ và thị trường</th>
-<th style="text-align: left;">Đặc điểm giao dịch thuật toán</th>
+<th style="text-align: left;">Era</th>
+<th style="text-align: left;">Technology &amp; Market Milestones</th>
+<th style="text-align: left;">Algorithmic Trading Characteristics</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>Trước 1970</strong></td>
-<td style="text-align: left;">Thời kỳ sàn giao dịch hô giá trực tiếp (<em>Open outcry</em> tại các <em>trading pits</em>); thông tin truyền qua điện báo (1832), máy in giá ticker (1866) và điện thoại (1878).</td>
-<td style="text-align: left;">Giao dịch hoàn toàn thủ công, phụ thuộc vào tốc độ truyền tin vật lý và phán đoán trực giác của con người.</td>
+<td style="text-align: left;"><strong>Pre-1970</strong></td>
+<td style="text-align: left;">Era of physical <em>open outcry</em> trading pits; information transmitted via telegraph (1832), stock ticker tape (1866), and telephone (1878).</td>
+<td style="text-align: left;">Entirely manual trading, dependent on physical information transmission speeds and human intuition.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Thập niên 1970–1980</strong></td>
-<td style="text-align: left;">Sự ra đời của sàn giao dịch điện tử NASDAQ (1971), giao dịch quyền chọn chuẩn hóa tại CBOE (1973) và sự phổ cập máy tính.</td>
-<td style="text-align: left;">Nền móng giao dịch thuật toán hình thành với các thuật toán dựa trên quy tắc đơn giản (giới hạn giá, khối lượng). Nhóm định lượng tại Morgan Stanley tiên phong phát triển chiến lược <em>Pairs Trading</em> vào giữa thập niên 1980.</td>
+<td style="text-align: left;"><strong>1970s–1980s</strong></td>
+<td style="text-align: left;">Launch of the electronic NASDAQ exchange (1971), standardized options trading at CBOE (1973), and widespread adoption of computers.</td>
+<td style="text-align: left;">Foundations of algorithmic trading emerged with simple rule-based algorithms (price/volume limits). A quant group at Morgan Stanley pioneered <em>Pairs Trading</em> in the mid-1980s.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Thập niên 1990</strong></td>
-<td style="text-align: left;">Nền tảng giao dịch tương lai toàn cầu 24 giờ Globex (1992), sự bùng nổ của Internet và các công ty môi giới trực tuyến (<em>e-brokers</em>).</td>
-<td style="text-align: left;">Giảm mạnh chi phí giao dịch và ma sát thị trường; bảng tính và phần mềm mô hình hóa tài chính bắt đầu tự động hóa quy trình phân tích danh mục.</td>
+<td style="text-align: left;"><strong>1990s</strong></td>
+<td style="text-align: left;">Launch of the 24-hour global futures platform Globex (1992), the rise of the Internet, and online discount brokers (<em>e-brokers</em>).</td>
+<td style="text-align: left;">Sharp reduction in transaction costs and market frictions; spreadsheets and financial modeling software began automating portfolio analysis.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Thập niên 2000–2010</strong></td>
-<td style="text-align: left;">Sự bùng nổ của dữ liệu từng tích (<em>tick-by-tick data</em>), mạng cáp quang tốc độ cao (như tuyến cáp Spread Networks Chicago–New York dài <span class="math inline">\(13\text{ ms}\)</span> năm 2010 và mạng vi sóng dưới <span class="math inline">\(9\text{ ms}\)</span>).</td>
-<td style="text-align: left;">Kỷ nguyên Giao dịch tần suất cao (HFT) thực thi lệnh ở cấp độ mili-giây đến micro-giây. Giao dịch thuật toán chiếm tới hơn <span class="math inline">\(1/3\)</span> khối lượng cổ phiếu Mỹ cuối thập niên 2000 và vượt mức <span class="math inline">\(80\%\)</span> khối lượng giao dịch cổ phiếu vào năm 2019.</td>
+<td style="text-align: left;"><strong>2000s–2010s</strong></td>
+<td style="text-align: left;">Proliferation of <em>tick-by-tick data</em>, high-speed fiber-optic networks (e.g., Spread Networks’ <span class="math inline">\(13\text{ ms}\)</span> Chicago–New York line in 2010 and sub-<span class="math inline">\(9\text{ ms}\)</span> microwave networks).</td>
+<td style="text-align: left;">Era of High-Frequency Trading (HFT) executing orders at millisecond to microsecond latencies. Algorithmic trading accounted for over <span class="math inline">\(1/3\)</span> of U.S. equity volume by the late 2000s and exceeded <span class="math inline">\(80\%\)</span> of equity trading volume by 2019.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Hiện đại (2020–Nay)</strong></td>
-<td style="text-align: left;">Điện toán đám mây, Trí tuệ nhân tạo (AI), Học máy (ML), dữ liệu phi cấu trúc (tin tức, mạng xã hội) và hệ sinh thái mã nguồn mở Python.</td>
-<td style="text-align: left;">Giao dịch thuật toán được “dân chủ hóa”, cho phép cả nhà đầu tư cá nhân tiếp cận qua các thư viện và nền tảng như Python (<code>Backtrader</code>, <code>Zipline</code>) hay <code>QuantConnect</code>.</td>
+<td style="text-align: left;"><strong>Modern (2020–Present)</strong></td>
+<td style="text-align: left;">Cloud computing, Artificial Intelligence (AI), Machine Learning (ML), unstructured data (news, social media), and the open-source Python ecosystem.</td>
+<td style="text-align: left;">Algorithmic trading has been “democratized,” enabling individual investors to participate via libraries and platforms such as Python (<code>Backtrader</code>, <code>Zipline</code>) or <code>QuantConnect</code>.</td>
 </tr>
 </tbody>
 </table>
@@ -422,36 +421,36 @@ Table&nbsp;3.1: Tiến trình phát triển của giao dịch thuật toán qua 
 </figure>
 </div>
 </section>
-<section id="các-thành-tố-cơ-bản-xây-dựng-hệ-thống-giao-dịch-thuật-toán" class="level3" data-number="3.1.3">
-<h3 data-number="3.1.3" class="anchored" data-anchor-id="các-thành-tố-cơ-bản-xây-dựng-hệ-thống-giao-dịch-thuật-toán"><span class="header-section-number">3.1.3</span> Các thành tố cơ bản xây dựng hệ thống giao dịch thuật toán</h3>
-<p>Một hệ thống giao dịch thuật toán (<em>Automated Trading System / Trading Bot</em>) hoàn chỉnh thường được thiết kế theo kiến trúc mô-đun hóa gồm 6 thành tố liên kết chặt chẽ:</p>
-<div id="fig-kien-truc-ats" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Sơ đồ 6 thành tố của hệ thống giao dịch thuật toán: Bộ thu thập dữ liệu, Bộ tạo tín hiệu, Mô-đun quản trị rủi ro, Bộ thực thi lệnh, Bộ quản lý danh mục, và Hệ thống ghi nhật ký giám sát">
+<section id="core-components-of-an-algorithmic-trading-system" class="level3" data-number="3.1.3">
+<h3 data-number="3.1.3" class="anchored" data-anchor-id="core-components-of-an-algorithmic-trading-system"><span class="header-section-number">3.1.3</span> Core Components of an Algorithmic Trading System</h3>
+<p>A complete <em>Automated Trading System / Trading Bot</em> is typically designed using a modular architecture comprising six tightly integrated components:</p>
+<div id="fig-kien-truc-ats" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram of the 6 components of an algorithmic trading system: Market Data Listener, Signal Generator, Risk Management Module, Order Execution Engine, Portfolio Manager, and Logging &amp; Monitoring System">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-kien-truc-ats-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/hinh-3-1-kien-truc-ats.png" class="img-fluid figure-img" style="width:85.0%" alt="Sơ đồ 6 thành tố của hệ thống giao dịch thuật toán: Bộ thu thập dữ liệu, Bộ tạo tín hiệu, Mô-đun quản trị rủi ro, Bộ thực thi lệnh, Bộ quản lý danh mục, và Hệ thống ghi nhật ký giám sát">
+<img src="images/hinh-3-1-kien-truc-ats.png" class="img-fluid figure-img" style="width:85.0%" alt="Diagram of the 6 components of an algorithmic trading system: Market Data Listener, Signal Generator, Risk Management Module, Order Execution Engine, Portfolio Manager, and Logging &amp; Monitoring System">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-kien-truc-ats-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.1: Kiến trúc 6 thành tố mô-đun hóa của hệ thống giao dịch thuật toán (ATS).
 </figcaption>
 </figure>
 </div>
-<p><strong>Giải thích chi tiết 6 mô-đun:</strong></p>
+<p><strong>Detailed Explanation of the 6 Modules:</strong></p>
 <ol type="1">
-<li><strong>Bộ thu thập dữ liệu (Market Data Listener):</strong> Giám sát liên tục và nạp dữ liệu thị trường trực tiếp (biến động giá, thay đổi sổ lệnh) làm đầu vào cho toàn hệ thống.</li>
-<li><strong>Bộ tạo tín hiệu (Signal Generator):</strong> Phân tích mẫu hình dữ liệu, áp dụng chỉ báo kỹ thuật, mô hình thống kê hoặc học máy để dự báo xu hướng và phát tín hiệu mua/bán.</li>
-<li><strong>Mô-đun quản trị rủi ro (Risk Management Module):</strong> Đánh giá rủi ro từng giao dịch tiềm năng, kiểm soát quy mô lệnh (<em>trade size</em>), đòn bẩy, giới hạn lỗ trong ngày và các điểm dừng lỗ (<em>stop-loss</em>) / chốt lời (<em>take-profit</em>) nhằm bảo vệ vốn.</li>
-<li><strong>Bộ thực thi lệnh (Order Execution Engine):</strong> Dịch tín hiệu được phê duyệt thành lệnh giao dịch thực tế và truyền tới sàn/nhà môi giới qua API, tối ưu hóa tốc độ và giá khớp.</li>
-<li><strong>Bộ quản lý danh mục (Portfolio Manager):</strong> Theo dõi các vị thế mở, định giá danh mục theo thời gian thực và đối chiếu hiệu suất với chuẩn so sánh (<em>benchmark</em>).</li>
-<li><strong>Hệ thống ghi nhật ký &amp; giám sát (Logging &amp; Monitoring System):</strong> Lưu vết toàn bộ hành động từ lúc nhận dữ liệu đến khi khớp lệnh, hỗ trợ kiểm toán, xử lý ngoại lệ và cảnh báo kịp thời khi kết nối API gián đoạn hoặc có lỗi phần mềm.</li>
+<li><strong>Market Data Listener (Bộ thu thập dữ liệu)):</strong> Continuously monitors and ingests live market data (price ticks, order book updates) as inputs for the entire system.</li>
+<li><strong>Signal Generator (Bộ tạo tín hiệu):</strong> Analyzes data patterns and applies technical indicators, statistical models, or machine learning to forecast trends and generate buy/sell signals.</li>
+<li><strong>Risk Management Module (Mô-đun quản trị rủi ro):</strong> Evaluates the risk of each potential trade, controlling <em>trade size</em>, leverage, daily loss limits, and <em>stop-loss</em> / <em>take-profit</em> levels to protect capital.</li>
+<li><strong>Order Execution Engine (Bộ thực thi lệnh):</strong> Translates approved signals into live trading orders and routes them to the exchange or broker via API, optimizing execution speed and fill prices.</li>
+<li><strong>Portfolio Manager (Bộ quản lý danh mục):</strong> Tracks open positions, values the portfolio in real time, and benchmarks performance against a <em>benchmark</em>.</li>
+<li><strong>Logging &amp; Monitoring System (Hệ thống ghi nhật ký &amp; giám sát):</strong> Records an audit trail of every action from data ingestion to order fills, supporting auditing, exception handling, and immediate alerts when API connections drop or software errors occur.</li>
 </ol>
 </section>
-<section id="các-bước-phát-triển-thuật-toán" class="level3" data-number="3.1.4">
-<h3 data-number="3.1.4" class="anchored" data-anchor-id="các-bước-phát-triển-thuật-toán"><span class="header-section-number">3.1.4</span> Các bước phát triển thuật toán</h3>
-<p>Quá trình chuyển hóa một ý tưởng đầu tư thành hệ thống giao dịch thuật toán vận hành thực tế là một chu trình kỹ thuật chặt chẽ gồm 7 bước tuần tự, có vòng lặp phản hồi để kiểm soát rủi ro và hiệu chỉnh mô hình:</p>
-<div id="fig-quy-trinh-7-buoc" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Sơ đồ 7 bước phát triển thuật toán từ xác định chiến lược, chọn ngôn ngữ API, làm sạch dữ liệu, backtesting, tối ưu tham số, paper trading đến live trading">
+<section id="steps-in-algorithm-development" class="level3" data-number="3.1.4">
+<h3 data-number="3.1.4" class="anchored" data-anchor-id="steps-in-algorithm-development"><span class="header-section-number">3.1.4</span> Steps in Algorithm Development</h3>
+<p>Transforming an investment idea into a live algorithmic trading system is a rigorous engineering cycle consisting of seven sequential steps, with feedback loops for risk control and model calibration:</p>
+<div id="fig-quy-trinh-7-buoc" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram of the 7-step algorithm development process from strategy formulation, API/language selection, data cleaning, backtesting, parameter optimization, paper trading to live trading">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-quy-trinh-7-buoc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/hinh-3-2-quy-trinh-7-buoc.png" class="img-fluid figure-img" style="width:100.0%" alt="Sơ đồ 7 bước phát triển thuật toán từ xác định chiến lược, chọn ngôn ngữ API, làm sạch dữ liệu, backtesting, tối ưu tham số, paper trading đến live trading">
+<img src="images/hinh-3-2-quy-trinh-7-buoc.png" class="img-fluid figure-img" style="width:100.0%" alt="Diagram of the 7-step algorithm development process from strategy formulation, API/language selection, data cleaning, backtesting, parameter optimization, paper trading to live trading">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-quy-trinh-7-buoc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.2: Quy trình 7 bước phát triển thuật toán giao dịch và các vòng lặp phản hồi hiệu chỉnh.
@@ -459,41 +458,41 @@ Figure&nbsp;3.2: Quy trình 7 bước phát triển thuật toán giao dịch v�
 </figure>
 </div>
 <ul>
-<li><strong>Bước 1 – Xác định chiến lược và giả thuyết đầu tư:</strong> Quy trình bắt đầu bằng việc hình thành giả thuyết về hành vi thị trường hoặc các điểm kém hiệu quả có thể khai thác lợi nhuận dựa trên cơ sở kinh tế hoặc thống kê (ví dụ: giao cắt đường trung bình động, xu hướng động lượng, hồi quy về trung bình, kinh doanh chênh lệch giá hay tạo lập thị trường). Nhà phát triển phải xác định rõ mục tiêu chiến lược (tăng trưởng vốn, thu phí, chênh lệch giá) và cụ thể hóa thành các quy tắc định lượng khách quan cho điểm vào lệnh (<em>entry</em>), điểm thoát lệnh (<em>exit</em>), quy mô vị thế (<em>position sizing</em>) và điều kiện quản trị rủi ro.</li>
-<li><strong>Bước 2 – Lựa chọn ngôn ngữ lập trình, nhà môi giới và hạ tầng kết nối (hạ tầng API):</strong>
+<li><strong>Step 1 – Formulate the Strategy and Investment Hypothesis:</strong> The process begins by formulating a hypothesis about market behavior or exploitable inefficiencies grounded in economic or statistical reasoning (e.g., moving average crossovers, momentum trends, mean reversion, arbitrage, or market making). The developer must clearly define the strategy’s objective (capital appreciation, fee capture, spread arbitrage) and formalize objective quantitative rules for <em>entry, exit, position sizing</em> and risk management conditions.</li>
+<li><strong>Step 2 – Select Programming Language, Broker, and Connectivity Infrastructure (API):</strong>
 <ul>
-<li><em>Ngôn ngữ và nền tảng:</em> Python được ưa chuộng hàng đầu cho giai đoạn nghiên cứu và phát triển mẫu nhờ cú pháp linh hoạt cùng hệ sinh thái thư viện mạnh (<code>NumPy</code>, <code>pandas</code>, <code>matplotlib</code>, <code>scikit-learn</code>, <code>Backtrader</code>); trong khi các hệ thống đòi hỏi độ trễ cực thấp (như giao dịch tần suất cao) thường dùng các ngôn ngữ biên dịch như C++, C# hoặc Java. Ngoài ra, có thể dùng các nền tảng tích hợp sẵn như QuantConnect hoặc Blueshift để đồng nhất môi trường kiểm thử và thực thi.</li>
-<li><em>Nhà môi giới (Brokerage):</em> Lựa chọn đơn vị có phí giao dịch thấp, thanh khoản sâu, cung cấp API ổn định để lấy dữ liệu thời gian thực và truyền lệnh tự động, đồng thời hỗ trợ tài khoản giao dịch giả lập (<em>paper trading</em>) (như Interactive Brokers, Alpaca).</li>
+<li><em>Language and Platform:</em> Python is the top choice for research and prototyping thanks to its flexible syntax and rich library ecosystem (<code>NumPy</code>, <code>pandas</code>, <code>matplotlib</code>, <code>scikit-learn</code>, <code>Backtrader</code>); whereas ultra-low-latency systems (such as HFT) typically use compiled languages like C++, C#, or Java. Integrated platforms like QuantConnect or Blueshift can also be used to unify backtesting and live execution environments.</li>
+<li><em>Brokerage:</em> Select a broker offering low commissions, deep liquidity, a stable API for real-time data and automated order routing, and support for <em>paper trading</em> accounts (such as Interactive Brokers or Alpaca).</li>
 </ul></li>
-<li><strong>Bước 3 – Thu thập, làm sạch và phân tích dữ liệu lịch sử:</strong> Sử dụng API của nhà môi giới hoặc nhà cung cấp dữ liệu để tải chuỗi dữ liệu lịch sử đủ dài qua nhiều pha thị trường (tăng giá, giảm giá, biến động mạnh). Dữ liệu bắt buộc phải được làm sạch kỹ lưỡng: xử lý giá trị bị thiếu (<em>missing values</em>), kiểm tra điểm ngoại lai (<em>outliers</em>), điều chỉnh đầy đủ các sự kiện doanh nghiệp như chia tách cổ phiếu và chi trả cổ tức, và lưu ý vấn đề thiên kiến sống sót (<em>survivorship bias</em>). Tiếp đó, tiến hành phân tích khám phá dữ liệu (EDA) để nhận diện mẫu hình và kiểm tra tính dừng hoặc đồng tích hợp.</li>
-<li><strong>Bước 4 – Mã hóa thuật toán và Kiểm thử lịch sử (Backtesting):</strong> Chuyển hóa các quy tắc đầu tư thành mã nguồn (thường theo kiến trúc hướng sự kiện hoặc dùng thư viện như <code>Backtrader</code>, <code>pybacktest</code>) và mô phỏng giao dịch trên dữ liệu lịch sử. Dữ liệu cần được tách bạch thành tập huấn luyện (<em>In-sample</em>) và tập kiểm tra (<em>Out-of-sample</em>). Quá trình mô phỏng phải tuân thủ nghiêm ngặt nguyên tắc không nhìn trước tương lai (<em>no look-ahead bias</em>) — tức tại thời điểm ra quyết định chỉ dùng thông tin đã công bố trước đó — đồng thời khấu trừ đầy đủ chi phí giao dịch, trượt giá (<em>slippage</em>) và tác động thanh khoản.</li>
-<li><strong>Bước 5 – Tối ưu hóa tham số và Đánh giá hiệu quả có kiểm soát:</strong> Dựa trên kết quả backtesting, nhà nghiên cứu đánh giá chiến lược qua các thước đo như Tỷ số Sharpe, Maximum Drawdown (MDD), so sánh với chỉ số tham chiếu (<em>benchmark</em>) và kiểm định ý nghĩa thống kê. Từ đó tiến hành tinh chỉnh tham số (ví dụ: độ dài cửa sổ trung bình động, ngưỡng cắt lỗ). Tuy nhiên, cần kiểm soát chặt chẽ số lượng tham số (quy tắc kinh nghiệm của Ernest <span class="citation" data-cites="chan2021">Chan (<a href="#ref-chan2021" role="doc-biblioref">2021</a>)</span> là <strong>không nên dùng quá 5 tham số</strong>) và tránh tinh chỉnh quá mức trên dữ liệu quá khứ để ngăn chặn bẫy quá khớp (<em>overfitting</em>). Nếu kết quả không đạt yêu cầu, quay lại Bước 4 (hoặc Bước 1) để điều chỉnh giả thuyết.</li>
-<li><strong>Bước 6 – Giao dịch giả lập thời gian thực (Paper Trading):</strong> Trước khi dùng tiền thật, thuật toán được kết nối vào tài khoản <em>paper trading</em> để chạy trên luồng dữ liệu thị trường trực tiếp. Giai đoạn này đóng vai trò phép kiểm thử <em>Out-of-sample</em> trung thực nhất nhằm phát hiện các lỗi phần mềm (<em>bugs</em>), bóc tách các lỗi nhìn trước tương lai (<em>look-ahead bias</em>) ẩn giấu, đo lường chính xác thời gian tải dữ liệu – chuẩn bị lệnh thực tế trước giờ mở cửa, đánh giá sát sao chi phí giao dịch thực thi và đối chiếu P&amp;L giả lập với P&amp;L lý thuyết từ backtest. Nếu có sai lệch bất thường không phải do phí giao dịch, cần quay lại sửa mã nguồn.</li>
-<li><strong>Bước 7 – Triển khai giao dịch thật (Live Trading) và Giám sát liên tục:</strong> Khi hệ thống vượt qua bước paper trading, bắt đầu triển khai giao dịch thật với quy mô vốn nhỏ, theo dõi hiệu suất thực tế so với kết quả kiểm thử và tích hợp đầy đủ các lớp kiểm soát rủi ro (giới hạn quy mô lệnh tối đa, dừng lỗ tự động, theo dõi P&amp;L thời gian thực, ghi log xử lý lỗi mất kết nối API và tuân thủ quy định pháp lý). Trong quá trình vận hành, hiệu suất thực tế có thể suy giảm do sự thay đổi chế độ thị trường (<em>regime shift</em>); do đó, cần giám sát liên tục, đánh giá định kỳ và điều chỉnh (hoặc tạm dừng) chiến lược kịp thời.</li>
+<li><strong>Step 3 – Collect, Clean, and Analyze Historical Data:</strong> Use the broker’s or data vendor’s API to download historical series spanning multiple market regimes (bull markets, bear markets, high-volatility episodes). Data must be thoroughly cleaned: handling <em>missing values</em>, checking <em>outliers</em>, properly adjusting for corporate actions such as stock splits and dividends, and accounting for <em>survivorship bias</em>. Next, perform Exploratory Data Analysis (EDA) to identify patterns and test for stationarity or cointegration.</li>
+<li><strong>Step 4 – Code the Algorithm and Conduct Historical Backtesting:</strong> Translate the investment rules into source code (typically using an event-driven architecture or libraries such as <code>Backtrader</code>, <code>pybacktest</code>) and simulate trades on historical data. The dataset must be split into <em>In-sample</em> and <em>Out-of-sample</em>. The simulation must strictly enforce <em>no look-ahead bias</em> - meaning decisions at any point in time use only information available prior to that moment—while deducting realistic transaction costs, <em>slippage</em>, and liquidity impact.</li>
+<li><strong>Step 5 – Parameter Optimization and Controlled Performance Evaluation:</strong> Based on backtest results, evaluate the strategy using metrics such as the Sharpe Ratio and Maximum Drawdown (MDD), compare it against a <em>benchmark</em> and test for statistical significance. Fine-tune parameters (e.g., moving average window lengths, stop-loss thresholds). However, strictly limit the number of parameters (Ernest <span class="citation" data-cites="chan2021">Chan (<a href="#ref-chan2021" role="doc-biblioref">2021</a>)</span> ’s rule of thumb is <strong>no more than 5 parameters</strong>) and avoid over-tuning on past data to prevent <em>overfitting</em>. If results are unsatisfactory, return to Step 4 (or Step 1) to revise the hypothesis.</li>
+<li><strong>Step 6 – Real-Time Paper Trading:</strong> Before committing real capital, connect the algorithm to a <em>paper trading</em> account running on live market data feeds. This stage serves as the truest <em>Out-of-sample</em> test to uncover software <em>bugs</em>, expose hidden <em>look-ahead bias</em>, measure actual data-loading and pre-market order-preparation times, assess real execution costs, and reconcile simulated P&amp;L with theoretical backtest P&amp;L. Any abnormal discrepancy not attributable to transaction fees requires returning to debug the code.</li>
+<li><strong>Step 7 – Live Trading Deployment and Continuous Monitoring:</strong> Once the system passes paper trading, deploy it to live trading with small initial capital, monitor live performance against backtest expectations, and enforce full risk controls (maximum order size limits, automatic stop-losses, real-time P&amp;L tracking, API disconnect logging/handling, and regulatory compliance). During live operation, performance may decay due to a <em>regime shift</em>; therefore, continuous monitoring, periodic review, and timely adjustment (or halting) of the strategy are essential.</li>
 </ul>
 <hr>
 </section>
 </section>
 <section id="sec-3-2" class="level2" data-number="3.2">
-<h2 data-number="3.2" class="anchored" data-anchor-id="sec-3-2"><span class="header-section-number">3.2</span> Các chiến lược giao dịch định lượng</h2>
-<p>Trong tài chính định lượng, các chiến lược giao dịch được phân loại dựa trên giả định về hành vi giá (tiếp diễn xu hướng hay hồi quy về cân bằng), nguồn dữ liệu khai thác sự kém hiệu quả của thị trường (thách thức giả thuyết thị trường hiệu quả EMH):</p>
-<div id="fig-phan-loai-chien-luoc" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Sơ đồ phân nhánh 3 nhóm chiến lược giao dịch định lượng gồm Nhóm Động lượng, Nhóm Hồi quy cân bằng và Nhóm Đa nhân tố/Dữ liệu phi cấu trúc">
+<h2 data-number="3.2" class="anchored" data-anchor-id="sec-3-2"><span class="header-section-number">3.2</span> Quantitative Trading Strategies</h2>
+<p>In quantitative finance, trading strategies are classified according to their assumptions about price behavior (trend continuation vs.&nbsp;reversion to equilibrium) and the data sources used to exploit market inefficiencies (challenging the Efficient Market Hypothesis, EMH):</p>
+<div id="fig-phan-loai-chien-luoc" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Branching diagram of 3 quantitative trading strategy groups: Momentum, Mean Reversion/Equilibrium, and Multi-Factor/Unstructured Data">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-phan-loai-chien-luoc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/hinh-3-3-phan-loai-chien-luoc.png" class="img-fluid figure-img" style="width:100.0%" alt="Sơ đồ phân nhánh 3 nhóm chiến lược giao dịch định lượng gồm Nhóm Động lượng, Nhóm Hồi quy cân bằng và Nhóm Đa nhân tố/Dữ liệu phi cấu trúc">
+<img src="images/hinh-3-3-phan-loai-chien-luoc.png" class="img-fluid figure-img" style="width:100.0%" alt="Branching diagram of 3 quantitative trading strategy groups: Momentum, Mean Reversion/Equilibrium, and Multi-Factor/Unstructured Data">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-phan-loai-chien-luoc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.3: Hệ thống phân loại các chiến lược giao dịch định lượng theo giả định hành vi giá và nguồn dữ liệu.
 </figcaption>
 </figure>
 </div>
-<section id="chiến-lược-theo-xu-hướng-động-lượng-momentum-trend-following" class="level3" data-number="3.2.1">
-<h3 data-number="3.2.1" class="anchored" data-anchor-id="chiến-lược-theo-xu-hướng-động-lượng-momentum-trend-following"><span class="header-section-number">3.2.1</span> Chiến lược Theo xu hướng / Động lượng (Momentum / Trend Following)</h3>
-<p>Hai chiến lược nền tảng (<strong>Động lượng</strong> và <strong>Hồi quy về trung bình</strong>) vận hành theo hai giả định trái ngược nhau về phản ứng của thị trường trước thông tin mới:</p>
-<div id="fig-momentum-vs-mr" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Biểu đồ so sánh tín hiệu mua bán của chiến lược Động lượng bám xu hướng và chiến lược Hồi quy về trung bình quanh ngưỡng độ lệch chuẩn">
+<section id="momentum-trend-following-strategies" class="level3" data-number="3.2.1">
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="momentum-trend-following-strategies"><span class="header-section-number">3.2.1</span> Momentum / Trend Following Strategies</h3>
+<p>The two foundational strategies (<strong>Momentum</strong> and <strong>Mean Reversion</strong>) operate on opposing assumptions about how markets react to new information:</p>
+<div id="fig-momentum-vs-mr" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Chart comparing buy/sell signals of a trend-following Momentum strategy and a Mean Reversion strategy around standard deviation bands">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-momentum-vs-mr-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/hinh-3-4-momentum-vs-mean-reversion.png" class="img-fluid figure-img" style="width:100.0%" alt="Biểu đồ so sánh tín hiệu mua bán của chiến lược Động lượng bám xu hướng và chiến lược Hồi quy về trung bình quanh ngưỡng độ lệch chuẩn">
+<img src="images/hinh-3-4-momentum-vs-mean-reversion.png" class="img-fluid figure-img" style="width:100.0%" alt="Chart comparing buy/sell signals of a trend-following Momentum strategy and a Mean Reversion strategy around standard deviation bands">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-momentum-vs-mr-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.4: So sánh cơ chế tín hiệu giao dịch giữa chiến lược Động lượng (Momentum) và Hồi quy về trung bình (Mean Reversion).
@@ -501,175 +500,188 @@ Figure&nbsp;3.4: So sánh cơ chế tín hiệu giao dịch giữa chiến lư�
 </figure>
 </div>
 <ul>
-<li><strong>Cơ sở lý thuyết:</strong> Dựa trên giả định rằng các tài sản đang có xu hướng tăng hoặc giảm mạnh trong quá khứ gần sẽ tiếp tục duy trì quán tính đó trong tương lai gần (tương tự định luật quán tính Newton), thường do nhà đầu tư phản ứng chậm (<em>underreaction</em>) với thông tin mới hoặc do hiệu ứng bầy đàn.</li>
-<li><strong>Cách thức triển khai:</strong>
+<li><strong>Theoretical Basis:</strong> Grounded in the assumption that assets experiencing strong upward or downward trends in the recent past will sustain that inertia in the near future (analogous to Newton’s law of inertia), often due to investor <em>underreaction</em> to new information or herding effects.</li>
+<li><strong>Implementation Approaches:</strong>
 <ul>
-<li><em>Động lượng chéo (Cross-sectional Momentum):</em> Xếp hạng cổ phiếu theo lợi suất quá khứ (ví dụ: lợi suất 12 tháng gần nhất trừ tháng cuối cùng theo đề xuất của AQR), mua nhóm cổ phiếu tăng mạnh nhất (<em>winners</em>) và bán khống nhóm kém nhất (<em>losers</em>).</li>
-<li><em>Theo xu hướng chuỗi thời gian (Trend Following):</em> Sử dụng các chỉ báo kỹ thuật định lượng như giao cắt đường trung bình động (SMA/EMA), MACD hoặc RSI để bắt sóng tăng/giảm.</li>
+<li><em>Cross-sectional Momentum:</em> Rank stocks by past returns (e.g., trailing 12-month return excluding the most recent month, as proposed by AQR), go long the top-performing <em>winners</em> and short-sell the worst-performing <em>losers</em>.</li>
+<li><em>Time-Series Trend Following:</em> Use quantitative technical indicators such as moving average crossovers (SMA/EMA), MACD, or RSI to capture upward or downward trends.</li>
 </ul></li>
-<li><strong>Điều kiện phù hợp:</strong> Hiệu quả nhất trong giai đoạn thị trường có niềm tin cao, vĩ mô ổn định và xu hướng rõ nét; dễ chịu tổn thất khi thị trường đi ngang biến động nhiễu.</li>
+<li><strong>Favorable Market Conditions:</strong> Most effective during high-conviction markets with stable macro trends and clear directional moves; prone to losses during choppy, sideways markets.</li>
 </ul>
 <section id="sec-python-momentum" class="level4 unnumbered">
-<h4 class="unnumbered anchored" data-anchor-id="sec-python-momentum">Minh họa Python: Chiến lược Động lượng chéo (Cross-Sectional Momentum 12–1)</h4>
-<p>Đối với danh mục nhiều cổ phiếu, tín hiệu động lượng chuẩn thường được xác định bằng lợi suất 12 tháng gần nhất trừ đi lợi suất của tháng cuối cùng (<code>annual_returns - monthly_returns</code>), từ đó mua nhóm <span class="math inline">\(n\)</span> cổ phiếu có điểm động lượng cao nhất và bán khống nhóm <span class="math inline">\(n\)</span> cổ phiếu thấp nhất.</p>
+<h4 class="unnumbered anchored" data-anchor-id="sec-python-momentum">Practical Python: Cross-Sectional Momentum (12–1)</h4>
+<p>For a multi-stock portfolio, the standard momentum signal is typically defined as the trailing 12-month return minus the most recent 1-month return (<code>annual_returns - monthly_returns</code>), going long the top <span class="math inline">\(n\)</span> highest-momentum stocks and shorting the bottom <span class="math inline">\(n\)</span> stocks.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> cross_sectional_momentum(monthly_prices, n_top<span class="op">=</span><span class="dv">2</span>):</span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Tính tín hiệu động lượng 12-1 tháng và xếp hạng cổ phiếu Mua/Bán.</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    monthly_returns <span class="op">=</span> monthly_prices.pct_change(<span class="dv">1</span>)</span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    annual_returns <span class="op">=</span> monthly_prices.pct_change(<span class="dv">12</span>)</span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    momentum_signal <span class="op">=</span> (annual_returns <span class="op">-</span> monthly_returns).dropna()</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Xếp hạng tại kỳ gần nhất</span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    latest_signal <span class="op">=</span> momentum_signal.iloc[<span class="op">-</span><span class="dv">1</span>].sort_values(ascending<span class="op">=</span><span class="va">False</span>)</span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>    long_tickers <span class="op">=</span> latest_signal.head(n_top).index.tolist()</span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>    short_tickers <span class="op">=</span> latest_signal.tail(n_top).index.tolist()</span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> momentum_signal, long_tickers, short_tickers</span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Ví dụ minh họa với 6 cổ phiếu trong 24 tháng</span></span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">42</span>)</span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>m_dates <span class="op">=</span> pd.date_range(<span class="st">'2024-01-31'</span>, periods<span class="op">=</span><span class="dv">24</span>, freq<span class="op">=</span><span class="st">'ME'</span>)</span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>tickers <span class="op">=</span> [<span class="st">'FPT'</span>, <span class="st">'VNM'</span>, <span class="st">'HPG'</span>, <span class="st">'MWG'</span>, <span class="st">'VCB'</span>, <span class="st">'SSI'</span>]</span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>m_prices <span class="op">=</span> pd.DataFrame(</span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>    <span class="dv">100</span> <span class="op">*</span> np.exp(np.cumsum(np.random.normal(<span class="fl">0.01</span>, <span class="fl">0.05</span>, size<span class="op">=</span>(<span class="dv">24</span>, <span class="dv">6</span>)), axis<span class="op">=</span><span class="dv">0</span>)),</span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>    index<span class="op">=</span>m_dates, columns<span class="op">=</span>tickers</span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>mom_sig, longs, shorts <span class="op">=</span> cross_sectional_momentum(m_prices, n_top<span class="op">=</span><span class="dv">2</span>)</span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Nhóm cổ phiếu Mua (Winners):"</span>, longs)</span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Nhóm cổ phiếu Bán (Losers):"</span>, shorts)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Compute the 12-1 month momentum signal and rank Long/Short stocks.</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">    Tính tín hiệu động lượng 12-1 tháng và xếp hạng cổ phiếu Mua/Bán.</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    monthly_returns <span class="op">=</span> monthly_prices.pct_change(<span class="dv">1</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    annual_returns <span class="op">=</span> monthly_prices.pct_change(<span class="dv">12</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    momentum_signal <span class="op">=</span> (annual_returns <span class="op">-</span> monthly_returns).dropna()</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Rank at the latest period</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Xếp hạng tại kỳ gần nhất</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>    latest_signal <span class="op">=</span> momentum_signal.iloc[<span class="op">-</span><span class="dv">1</span>].sort_values(ascending<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    long_tickers <span class="op">=</span> latest_signal.head(n_top).index.tolist()</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    short_tickers <span class="op">=</span> latest_signal.tail(n_top).index.tolist()</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> momentum_signal, long_tickers, short_tickers</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="co"># Illustrative example with 6 stocks over 24 months</span></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="co"># Ví dụ minh họa với 6 cổ phiếu trong 24 tháng</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">42</span>)</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>m_dates <span class="op">=</span> pd.date_range(<span class="st">'2024-01-31'</span>, periods<span class="op">=</span><span class="dv">24</span>, freq<span class="op">=</span><span class="st">'ME'</span>)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>tickers <span class="op">=</span> [<span class="st">'FPT'</span>, <span class="st">'VNM'</span>, <span class="st">'HPG'</span>, <span class="st">'MWG'</span>, <span class="st">'VCB'</span>, <span class="st">'SSI'</span>]</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>m_prices <span class="op">=</span> pd.DataFrame(</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>    <span class="dv">100</span> <span class="op">*</span> np.exp(np.cumsum(np.random.normal(<span class="fl">0.01</span>, <span class="fl">0.05</span>, size<span class="op">=</span>(<span class="dv">24</span>, <span class="dv">6</span>)), axis<span class="op">=</span><span class="dv">0</span>)),</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>    index<span class="op">=</span>m_dates, columns<span class="op">=</span>tickers</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>mom_sig, longs, shorts <span class="op">=</span> cross_sectional_momentum(m_prices, n_top<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Long Portfolio (Winners):"</span>, longs)</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Short Portfolio (Losers):"</span>, shorts)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="sec-python-sma" class="level4 unnumbered">
-<h4 class="unnumbered anchored" data-anchor-id="sec-python-sma">Minh họa Python: Chiến lược Giao cắt Đường trung bình động (SMA Crossover)</h4>
-<p>Thuật toán sử dụng hai đường trung bình động giản đơn ngắn hạn (<code>short_window = 40</code>) và dài hạn (<code>long_window = 100</code>) để nhận diện xu hướng. Tín hiệu mua (<code>1.0</code>) được kích hoạt khi đường trung bình ngắn hạn cắt lên trên đường trung bình dài hạn, và tín hiệu thoát/bán (<code>0.0</code>) khi cắt xuống dưới. Lưu ý sử dụng <code>.shift(1)</code> cho vị thế nắm giữ để tránh thiên kiến nhìn trước tương lai (<em>look-ahead bias</em>).</p>
+<h4 class="unnumbered anchored" data-anchor-id="sec-python-sma">Practical Python: Simple Moving Average (SMA) Crossover Strategy</h4>
+<p>The algorithm uses a short-term (<code>short_window = 40</code>) and a long-term (<code>long_window = 100</code>) simple moving average to identify trends. A buy signal (<code>1.0</code>) is triggered when the short-term moving average crosses above the long-term moving average, and an exit/sell signal (<code>0.0</code>) when it crosses below. Note the use of <code>.shift(1)</code> on the holding position to avoid <em>look-ahead bias</em>.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">42</span>)</span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Giả lập chuỗi giá cổ phiếu 300 ngày giao dịch có pha xu hướng</span></span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>dates <span class="op">=</span> pd.bdate_range(start<span class="op">=</span><span class="st">'2024-01-01'</span>, periods<span class="op">=</span><span class="dv">300</span>)</span>
-<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>drift <span class="op">=</span> np.concatenate([np.full(<span class="dv">100</span>, <span class="fl">0.0012</span>), np.full(<span class="dv">100</span>, <span class="op">-</span><span class="fl">0.0010</span>), np.full(<span class="dv">100</span>, <span class="fl">0.0015</span>)])</span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>prices <span class="op">=</span> <span class="fl">100.0</span> <span class="op">*</span> np.exp(np.cumsum(np.random.normal(drift, <span class="fl">0.012</span>, size<span class="op">=</span><span class="dv">300</span>)))</span>
-<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>data <span class="op">=</span> pd.DataFrame({<span class="st">'Close'</span>: prices}, index<span class="op">=</span>dates)</span>
-<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Tính SMA ngắn hạn (40 phiên) và SMA dài hạn (100 phiên)</span></span>
-<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>short_window, long_window <span class="op">=</span> <span class="dv">40</span>, <span class="dv">100</span></span>
-<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>signals <span class="op">=</span> pd.DataFrame(index<span class="op">=</span>data.index)</span>
-<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'Close'</span>] <span class="op">=</span> data[<span class="st">'Close'</span>]</span>
-<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'short_mavg'</span>] <span class="op">=</span> data[<span class="st">'Close'</span>].rolling(window<span class="op">=</span>short_window, min_periods<span class="op">=</span><span class="dv">1</span>).mean()</span>
-<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'long_mavg'</span>] <span class="op">=</span> data[<span class="st">'Close'</span>].rolling(window<span class="op">=</span>long_window, min_periods<span class="op">=</span><span class="dv">1</span>).mean()</span>
-<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Tạo tín hiệu và xác định điểm giao cắt mua/bán</span></span>
-<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'signal'</span>] <span class="op">=</span> <span class="fl">0.0</span></span>
-<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>signals.iloc[short_window:, signals.columns.get_loc(<span class="st">'signal'</span>)] <span class="op">=</span> np.where(</span>
-<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>    signals[<span class="st">'short_mavg'</span>].iloc[short_window:] <span class="op">&gt;</span> signals[<span class="st">'long_mavg'</span>].iloc[short_window:],</span>
-<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a>    <span class="fl">1.0</span>, <span class="fl">0.0</span></span>
-<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'orders'</span>] <span class="op">=</span> signals[<span class="st">'signal'</span>].diff()</span>
-<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Tính lợi suất chiến lược (dùng shift(1) tránh look-ahead bias)</span></span>
-<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'asset_ret'</span>] <span class="op">=</span> signals[<span class="st">'Close'</span>].pct_change().fillna(<span class="fl">0.0</span>)</span>
-<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'strat_ret'</span>] <span class="op">=</span> signals[<span class="st">'signal'</span>].shift(<span class="dv">1</span>).fillna(<span class="fl">0.0</span>) <span class="op">*</span> signals[<span class="st">'asset_ret'</span>]</span>
-<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a><span class="co"># 5. Trực quan hóa điểm vào/ra lệnh</span></span>
-<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">12</span>, <span class="dv">5</span>))</span>
-<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>plt.plot(signals[<span class="st">'Close'</span>], lw<span class="op">=</span><span class="fl">1.2</span>, color<span class="op">=</span><span class="st">'black'</span>, label<span class="op">=</span><span class="st">'Giá đóng cửa'</span>)</span>
-<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a>plt.plot(signals[<span class="st">'short_mavg'</span>], lw<span class="op">=</span><span class="fl">1.8</span>, color<span class="op">=</span><span class="st">'royalblue'</span>, label<span class="op">=</span><span class="ss">f'SMA </span><span class="sc">{</span>short_window<span class="sc">}</span><span class="ss">'</span>)</span>
-<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a>plt.plot(signals[<span class="st">'long_mavg'</span>], lw<span class="op">=</span><span class="fl">1.8</span>, color<span class="op">=</span><span class="st">'darkorange'</span>, label<span class="op">=</span><span class="ss">f'SMA </span><span class="sc">{</span>long_window<span class="sc">}</span><span class="ss">'</span>)</span>
-<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a>buy_pts <span class="op">=</span> signals[signals[<span class="st">'orders'</span>] <span class="op">==</span> <span class="fl">1.0</span>]</span>
-<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a>sell_pts <span class="op">=</span> signals[signals[<span class="st">'orders'</span>] <span class="op">==</span> <span class="op">-</span><span class="fl">1.0</span>]</span>
-<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a>plt.scatter(buy_pts.index, buy_pts[<span class="st">'Close'</span>], marker<span class="op">=</span><span class="st">'^'</span>, s<span class="op">=</span><span class="dv">110</span>, color<span class="op">=</span><span class="st">'green'</span>, zorder<span class="op">=</span><span class="dv">5</span>, label<span class="op">=</span><span class="st">'Mua (Buy)'</span>)</span>
-<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a>plt.scatter(sell_pts.index, sell_pts[<span class="st">'Close'</span>], marker<span class="op">=</span><span class="st">'v'</span>, s<span class="op">=</span><span class="dv">110</span>, color<span class="op">=</span><span class="st">'red'</span>, zorder<span class="op">=</span><span class="dv">5</span>, label<span class="op">=</span><span class="st">'Bán (Sell)'</span>)</span>
-<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">'Chiến lược Theo xu hướng: Giao cắt SMA (40/100)'</span>)</span>
-<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">'Giá'</span>)</span>
-<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
-<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a>plt.grid(<span class="va">True</span>, alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
-<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
-<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Simulate a 300-trading-day stock price series with trending regimes</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Giả lập chuỗi giá cổ phiếu 300 ngày giao dịch có pha xu hướng</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>dates <span class="op">=</span> pd.bdate_range(start<span class="op">=</span><span class="st">'2024-01-01'</span>, periods<span class="op">=</span><span class="dv">300</span>)</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>drift <span class="op">=</span> np.concatenate([np.full(<span class="dv">100</span>, <span class="fl">0.0012</span>), np.full(<span class="dv">100</span>, <span class="op">-</span><span class="fl">0.0010</span>), np.full(<span class="dv">100</span>, <span class="fl">0.0015</span>)])</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>prices <span class="op">=</span> <span class="fl">100.0</span> <span class="op">*</span> np.exp(np.cumsum(np.random.normal(drift, <span class="fl">0.012</span>, size<span class="op">=</span><span class="dv">300</span>)))</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>data <span class="op">=</span> pd.DataFrame({<span class="st">'Close'</span>: prices}, index<span class="op">=</span>dates)</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Compute short-term SMA (40 sessions) and long-term SMA (100 sessions)</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Tính SMA ngắn hạn (40 phiên) và SMA dài hạn (100 phiên)</span></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>short_window, long_window <span class="op">=</span> <span class="dv">40</span>, <span class="dv">100</span></span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>signals <span class="op">=</span> pd.DataFrame(index<span class="op">=</span>data.index)</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'Close'</span>] <span class="op">=</span> data[<span class="st">'Close'</span>]</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'short_mavg'</span>] <span class="op">=</span> data[<span class="st">'Close'</span>].rolling(window<span class="op">=</span>short_window, min_periods<span class="op">=</span><span class="dv">1</span>).mean()</span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'long_mavg'</span>] <span class="op">=</span> data[<span class="st">'Close'</span>].rolling(window<span class="op">=</span>long_window, min_periods<span class="op">=</span><span class="dv">1</span>).mean()</span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Generate signals and identify buy/sell crossover points</span></span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Tạo tín hiệu và xác định điểm giao cắt mua/bán</span></span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'signal'</span>] <span class="op">=</span> <span class="fl">0.0</span></span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>signals.iloc[short_window:, signals.columns.get_loc(<span class="st">'signal'</span>)] <span class="op">=</span> np.where(</span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a>    signals[<span class="st">'short_mavg'</span>].iloc[short_window:] <span class="op">&gt;</span> signals[<span class="st">'long_mavg'</span>].iloc[short_window:],</span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>    <span class="fl">1.0</span>, <span class="fl">0.0</span></span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'orders'</span>] <span class="op">=</span> signals[<span class="st">'signal'</span>].diff()</span>
+<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Compute strategy returns (using shift(1) to prevent look-ahead bias)</span></span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Tính lợi suất chiến lược (dùng shift(1) tránh look-ahead bias)</span></span>
+<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'asset_ret'</span>] <span class="op">=</span> signals[<span class="st">'Close'</span>].pct_change().fillna(<span class="fl">0.0</span>)</span>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>signals[<span class="st">'strat_ret'</span>] <span class="op">=</span> signals[<span class="st">'signal'</span>].shift(<span class="dv">1</span>).fillna(<span class="fl">0.0</span>) <span class="op">*</span> signals[<span class="st">'asset_ret'</span>]</span>
+<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a><span class="co"># 5. Visualize entry/exit points</span></span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a><span class="co"># 5. Trực quan hóa điểm vào/ra lệnh</span></span>
+<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">12</span>, <span class="dv">5</span>))</span>
+<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a>plt.plot(signals[<span class="st">'Close'</span>], lw<span class="op">=</span><span class="fl">1.2</span>, color<span class="op">=</span><span class="st">'black'</span>, label<span class="op">=</span><span class="st">'Giá đóng cửa'</span>)</span>
+<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a>plt.plot(signals[<span class="st">'short_mavg'</span>], lw<span class="op">=</span><span class="fl">1.8</span>, color<span class="op">=</span><span class="st">'royalblue'</span>, label<span class="op">=</span><span class="ss">f'SMA </span><span class="sc">{</span>short_window<span class="sc">}</span><span class="ss">'</span>)</span>
+<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a>plt.plot(signals[<span class="st">'long_mavg'</span>], lw<span class="op">=</span><span class="fl">1.8</span>, color<span class="op">=</span><span class="st">'darkorange'</span>, label<span class="op">=</span><span class="ss">f'SMA </span><span class="sc">{</span>long_window<span class="sc">}</span><span class="ss">'</span>)</span>
+<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a>buy_pts <span class="op">=</span> signals[signals[<span class="st">'orders'</span>] <span class="op">==</span> <span class="fl">1.0</span>]</span>
+<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a>sell_pts <span class="op">=</span> signals[signals[<span class="st">'orders'</span>] <span class="op">==</span> <span class="op">-</span><span class="fl">1.0</span>]</span>
+<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a>plt.scatter(buy_pts.index, buy_pts[<span class="st">'Close'</span>], marker<span class="op">=</span><span class="st">'^'</span>, s<span class="op">=</span><span class="dv">110</span>, color<span class="op">=</span><span class="st">'green'</span>, zorder<span class="op">=</span><span class="dv">5</span>, label<span class="op">=</span><span class="st">'Buy (Mua))'</span>)</span>
+<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a>plt.scatter(sell_pts.index, sell_pts[<span class="st">'Close'</span>], marker<span class="op">=</span><span class="st">'v'</span>, s<span class="op">=</span><span class="dv">110</span>, color<span class="op">=</span><span class="st">'red'</span>, zorder<span class="op">=</span><span class="dv">5</span>, label<span class="op">=</span><span class="st">'Sell (Bán))'</span>)</span>
+<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">'Trend Following Strategy: SMA Crossover (40/100)'</span>)</span>
+<span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">'Price (Giá)'</span>)</span>
+<span id="cb2-47"><a href="#cb2-47" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
+<span id="cb2-48"><a href="#cb2-48" aria-hidden="true" tabindex="-1"></a>plt.grid(<span class="va">True</span>, alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
+<span id="cb2-49"><a href="#cb2-49" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb2-50"><a href="#cb2-50" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
-<section id="chiến-lược-hồi-quy-về-trung-bình-mean-reversion" class="level3" data-number="3.2.2">
-<h3 data-number="3.2.2" class="anchored" data-anchor-id="chiến-lược-hồi-quy-về-trung-bình-mean-reversion"><span class="header-section-number">3.2.2</span> Chiến lược Hồi quy về trung bình (Mean Reversion)</h3>
+<section id="mean-reversion-strategies" class="level3" data-number="3.2.2">
+<h3 data-number="3.2.2" class="anchored" data-anchor-id="mean-reversion-strategies"><span class="header-section-number">3.2.2</span> Mean Reversion Strategies</h3>
 <ul>
-<li><strong>Cơ sở lý thuyết:</strong> Đối lập với động lượng, chiến lược này giả định rằng giá hoặc tỷ suất sinh lời của tài sản khi bị đẩy đi quá xa khỏi giá trị trung bình dài hạn (do phản ứng thái quá – <em>overreaction</em>) sẽ có xu hướng quay trở lại mức cân bằng.</li>
-<li><strong>Mô hình toán học (Quá trình Ornstein–Uhlenbeck):</strong> Trong thời gian liên tục, sự biến động của chênh lệch giá hồi quy về trung bình <span class="math inline">\(z(t)\)</span> được mô hình hóa bằng phương trình vi phân ngẫu nhiên: <span class="math display">\[dz(t) = -\theta \big(z(t) - \mu\big)\,dt + \sigma\,dW(t)\]</span> Trong đó <span class="math inline">\(\mu\)</span> là mức trung bình dài hạn, <span class="math inline">\(\theta &gt; 0\)</span> là tốc độ hồi quy, và chu kỳ bán rã (<em>half-life</em>) <span class="math inline">\(\frac{\ln(2)}{\theta}\)</span> cho biết thời gian kỳ vọng để độ lệch thu hẹp đi một nửa — cơ sở toán học để chọn thời gian nắm giữ vị thế tối ưu.</li>
-<li><strong>Công cụ phổ biến:</strong> Dải Bollinger (<em>Bollinger Bands</em>), chỉ số RSI, hoặc mô hình hồi quy ngưỡng trên chuỗi dừng <span class="math inline">\(I(0)\)</span>.</li>
+<li><strong>Theoretical Basis:</strong> In contrast to momentum, this strategy assumes that when an asset’s price or return is pushed too far from its long-run average (due to investor <em>overreaction</em>), it tends to revert toward equilibrium.</li>
+<li><strong>Mathematical Model (Ornstein–Uhlenbeck Process):</strong> In continuous time, the dynamics of a mean-reverting spread <span class="math inline">\(z(t)\)</span> are modeled by the stochastic differential equation: <span class="math display">\[dz(t) = -\theta \big(z(t) - \mu\big)\,dt + \sigma\,dW(t)\]</span> Where <span class="math inline">\(\mu\)</span> is the long-run mean, <span class="math inline">\(\theta &gt; 0\)</span> is the speed of mean reversion, and the half-life <span class="math inline">\(\frac{\ln(2)}{\theta}\)</span> indicates the expected time for a deviation to decay by half—providing the mathematical basis for selecting optimal holding periods.</li>
+<li><strong>Common Tools:</strong> <em>Bollinger Bands</em>, RSI, or threshold regression models on <span class="math inline">\(I(0)\)</span> stationary series.</li>
 </ul>
 <section id="sec-python-mr" class="level4 unnumbered">
-<h4 class="unnumbered anchored" data-anchor-id="sec-python-mr">Minh họa Python: Chiến lược Hồi quy về trung bình (Bollinger Bands &amp; Z-score)</h4>
-<p>Chiến lược sử dụng trung bình trượt và độ lệch chuẩn trượt (thông thường cửa sổ 20 phiên và biên độ <span class="math inline">\(2.0\)</span> độ lệch chuẩn) để xác định vùng quá mua/quá bán. Dựa trên chỉ số chuẩn hóa <span class="math inline">\(Z\text{-score}\)</span>, thuật toán mở vị thế mua khi <span class="math inline">\(Z &lt; -\text{entry\_threshold}\)</span>, mở vị thế bán khống khi <span class="math inline">\(Z &gt; \text{entry\_threshold}\)</span>, và đóng vị thế khi giá hồi quy về quanh mức trung bình.</p>
+<h4 class="unnumbered anchored" data-anchor-id="sec-python-mr">Practical Python: Mean Reversion Strategy (Bollinger Bands &amp; Z-score)</h4>
+<p>This strategy uses a rolling mean and rolling standard deviation (typically a 20-session window and a <span class="math inline">\(2.0\)</span> standard deviation band) to identify overbought/oversold zones. Based on the standardized <span class="math inline">\(Z\text{-score}\)</span>, the algorithm opens a long position when <span class="math inline">\(Z &lt; -\text{entry\_threshold}\)</span>, opens a short position when <span class="math inline">\(Z &gt; \text{entry\_threshold}\)</span>, and closes the position when the price reverts toward the mean.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">123</span>)</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Giả lập chuỗi giá dao động hồi quy quanh mức cân bằng 100</span></span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>n_days <span class="op">=</span> <span class="dv">250</span></span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>dates <span class="op">=</span> pd.bdate_range(<span class="st">'2025-01-01'</span>, periods<span class="op">=</span>n_days)</span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>price_mr <span class="op">=</span> np.zeros(n_days)</span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>price_mr[<span class="dv">0</span>] <span class="op">=</span> <span class="fl">100.0</span></span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n_days):</span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Quá trình Ornstein-Uhlenbeck rời rạc: kéo về 100 với tốc độ theta = 0.15</span></span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>    price_mr[t] <span class="op">=</span> price_mr[t<span class="op">-</span><span class="dv">1</span>] <span class="op">+</span> <span class="fl">0.15</span> <span class="op">*</span> (<span class="fl">100.0</span> <span class="op">-</span> price_mr[t<span class="op">-</span><span class="dv">1</span>]) <span class="op">+</span> np.random.normal(<span class="dv">0</span>, <span class="fl">1.8</span>)</span>
-<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>df_mr <span class="op">=</span> pd.DataFrame({<span class="st">'Close'</span>: price_mr}, index<span class="op">=</span>dates)</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Simulate a price series oscillating and reverting around equilibrium 100</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Giả lập chuỗi giá dao động hồi quy quanh mức cân bằng 100</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>n_days <span class="op">=</span> <span class="dv">250</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>dates <span class="op">=</span> pd.bdate_range(<span class="st">'2025-01-01'</span>, periods<span class="op">=</span>n_days)</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>price_mr <span class="op">=</span> np.zeros(n_days)</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>price_mr[<span class="dv">0</span>] <span class="op">=</span> <span class="fl">100.0</span></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n_days):</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Discrete Ornstein-Uhlenbeck process: pulls toward 100 with speed theta = 0.15</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Quá trình Ornstein-Uhlenbeck rời rạc: kéo về 100 với tốc độ theta = 0.15</span></span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>    price_mr[t] <span class="op">=</span> price_mr[t<span class="op">-</span><span class="dv">1</span>] <span class="op">+</span> <span class="fl">0.15</span> <span class="op">*</span> (<span class="fl">100.0</span> <span class="op">-</span> price_mr[t<span class="op">-</span><span class="dv">1</span>]) <span class="op">+</span> np.random.normal(<span class="dv">0</span>, <span class="fl">1.8</span>)</span>
 <span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Tính Dải Bollinger và Z-score trượt (cửa sổ 20 phiên)</span></span>
-<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>window <span class="op">=</span> <span class="dv">20</span></span>
-<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Rolling_Mean'</span>] <span class="op">=</span> df_mr[<span class="st">'Close'</span>].rolling(window).mean()</span>
-<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Rolling_Std'</span>] <span class="op">=</span> df_mr[<span class="st">'Close'</span>].rolling(window).std()</span>
-<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Upper_Band'</span>] <span class="op">=</span> df_mr[<span class="st">'Rolling_Mean'</span>] <span class="op">+</span> <span class="fl">2.0</span> <span class="op">*</span> df_mr[<span class="st">'Rolling_Std'</span>]</span>
-<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Lower_Band'</span>] <span class="op">=</span> df_mr[<span class="st">'Rolling_Mean'</span>] <span class="op">-</span> <span class="fl">2.0</span> <span class="op">*</span> df_mr[<span class="st">'Rolling_Std'</span>]</span>
-<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Z_score'</span>] <span class="op">=</span> (df_mr[<span class="st">'Close'</span>] <span class="op">-</span> df_mr[<span class="st">'Rolling_Mean'</span>]) <span class="op">/</span> df_mr[<span class="st">'Rolling_Std'</span>]</span>
-<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Quy tắc vào/ra lệnh theo trạng thái (Stateful Position)</span></span>
-<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>entry_th, exit_th <span class="op">=</span> <span class="fl">1.8</span>, <span class="fl">0.3</span></span>
-<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>positions <span class="op">=</span> np.zeros(n_days)</span>
-<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>curr_pos <span class="op">=</span> <span class="dv">0</span>  <span class="co"># 1: Long, -1: Short, 0: Đứng ngoài</span></span>
-<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(window, n_days):</span>
-<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a>    z <span class="op">=</span> df_mr[<span class="st">'Z_score'</span>].iloc[t]</span>
-<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> curr_pos <span class="op">==</span> <span class="dv">0</span>:</span>
-<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> z <span class="op">&lt;</span> <span class="op">-</span>entry_th:</span>
-<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>            curr_pos <span class="op">=</span> <span class="dv">1</span>    <span class="co"># Quá bán -&gt; Mua</span></span>
-<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> z <span class="op">&gt;</span> entry_th:</span>
-<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>            curr_pos <span class="op">=</span> <span class="op">-</span><span class="dv">1</span>   <span class="co"># Quá mua -&gt; Bán khống</span></span>
-<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> curr_pos <span class="op">==</span> <span class="dv">1</span> <span class="kw">and</span> z <span class="op">&gt;=</span> <span class="op">-</span>exit_th:</span>
-<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>        curr_pos <span class="op">=</span> <span class="dv">0</span>        <span class="co"># Thoát lệnh Long khi hồi quy về trung bình</span></span>
-<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> curr_pos <span class="op">==</span> <span class="op">-</span><span class="dv">1</span> <span class="kw">and</span> z <span class="op">&lt;=</span> exit_th:</span>
-<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a>        curr_pos <span class="op">=</span> <span class="dv">0</span>        <span class="co"># Thoát lệnh Short khi hồi quy về trung bình</span></span>
-<span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a>    positions[t] <span class="op">=</span> curr_pos</span>
-<span id="cb3-42"><a href="#cb3-42" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-43"><a href="#cb3-43" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Position'</span>] <span class="op">=</span> pd.Series(positions, index<span class="op">=</span>dates).shift(<span class="dv">1</span>).fillna(<span class="fl">0.0</span>)</span>
-<span id="cb3-44"><a href="#cb3-44" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Strat_Ret'</span>] <span class="op">=</span> df_mr[<span class="st">'Position'</span>] <span class="op">*</span> df_mr[<span class="st">'Close'</span>].pct_change().fillna(<span class="fl">0.0</span>)</span>
-<span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Tổng lợi suất chiến lược Mean Reversion: </span><span class="sc">{</span>((<span class="dv">1</span> <span class="op">+</span> df_mr[<span class="st">'Strat_Ret'</span>]).prod() <span class="op">-</span> <span class="dv">1</span>)<span class="op">*</span><span class="dv">100</span><span class="sc">:.2f}</span><span class="ss">%"</span>)</span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>df_mr <span class="op">=</span> pd.DataFrame({<span class="st">'Close'</span>: price_mr}, index<span class="op">=</span>dates)</span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Compute Bollinger Bands and rolling Z-score (20-session window)</span></span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Tính Dải Bollinger và Z-score trượt (cửa sổ 20 phiên)</span></span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>window <span class="op">=</span> <span class="dv">20</span></span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Rolling_Mean'</span>] <span class="op">=</span> df_mr[<span class="st">'Close'</span>].rolling(window).mean()</span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Rolling_Std'</span>] <span class="op">=</span> df_mr[<span class="st">'Close'</span>].rolling(window).std()</span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Upper_Band'</span>] <span class="op">=</span> df_mr[<span class="st">'Rolling_Mean'</span>] <span class="op">+</span> <span class="fl">2.0</span> <span class="op">*</span> df_mr[<span class="st">'Rolling_Std'</span>]</span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Lower_Band'</span>] <span class="op">=</span> df_mr[<span class="st">'Rolling_Mean'</span>] <span class="op">-</span> <span class="fl">2.0</span> <span class="op">*</span> df_mr[<span class="st">'Rolling_Std'</span>]</span>
+<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Z_score'</span>] <span class="op">=</span> (df_mr[<span class="st">'Close'</span>] <span class="op">-</span> df_mr[<span class="st">'Rolling_Mean'</span>]) <span class="op">/</span> df_mr[<span class="st">'Rolling_Std'</span>]</span>
+<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Stateful entry/exit position rules</span></span>
+<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Quy tắc vào/ra lệnh theo trạng thái (Stateful Position)</span></span>
+<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a>entry_th, exit_th <span class="op">=</span> <span class="fl">1.8</span>, <span class="fl">0.3</span></span>
+<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a>positions <span class="op">=</span> np.zeros(n_days)</span>
+<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>curr_pos <span class="op">=</span> <span class="dv">0</span>  <span class="co"># 1: Long, -1: Short, 0: Đứng ngoài</span></span>
+<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(window, n_days):</span>
+<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>    z <span class="op">=</span> df_mr[<span class="st">'Z_score'</span>].iloc[t]</span>
+<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> curr_pos <span class="op">==</span> <span class="dv">0</span>:</span>
+<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> z <span class="op">&lt;</span> <span class="op">-</span>entry_th:</span>
+<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>            curr_pos <span class="op">=</span> <span class="dv">1</span>    <span class="co"># Quá bán -&gt; Mua</span></span>
+<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> z <span class="op">&gt;</span> entry_th:</span>
+<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a>            curr_pos <span class="op">=</span> <span class="op">-</span><span class="dv">1</span>   <span class="co"># Quá mua -&gt; Bán khống</span></span>
+<span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> curr_pos <span class="op">==</span> <span class="dv">1</span> <span class="kw">and</span> z <span class="op">&gt;=</span> <span class="op">-</span>exit_th:</span>
+<span id="cb3-42"><a href="#cb3-42" aria-hidden="true" tabindex="-1"></a>        curr_pos <span class="op">=</span> <span class="dv">0</span>        <span class="co"># Thoát lệnh Long khi hồi quy về trung bình</span></span>
+<span id="cb3-43"><a href="#cb3-43" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> curr_pos <span class="op">==</span> <span class="op">-</span><span class="dv">1</span> <span class="kw">and</span> z <span class="op">&lt;=</span> exit_th:</span>
+<span id="cb3-44"><a href="#cb3-44" aria-hidden="true" tabindex="-1"></a>        curr_pos <span class="op">=</span> <span class="dv">0</span>        <span class="co"># Thoát lệnh Short khi hồi quy về trung bình</span></span>
+<span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a>    positions[t] <span class="op">=</span> curr_pos</span>
 <span id="cb3-46"><a href="#cb3-46" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Trực quan hóa Dải Bollinger và Điểm vào lệnh</span></span>
-<span id="cb3-48"><a href="#cb3-48" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">12</span>, <span class="dv">5</span>))</span>
-<span id="cb3-49"><a href="#cb3-49" aria-hidden="true" tabindex="-1"></a>plt.plot(df_mr[<span class="st">'Close'</span>], color<span class="op">=</span><span class="st">'black'</span>, lw<span class="op">=</span><span class="fl">1.2</span>, label<span class="op">=</span><span class="st">'Giá tài sản'</span>)</span>
-<span id="cb3-50"><a href="#cb3-50" aria-hidden="true" tabindex="-1"></a>plt.plot(df_mr[<span class="st">'Rolling_Mean'</span>], color<span class="op">=</span><span class="st">'blue'</span>, ls<span class="op">=</span><span class="st">'--'</span>, lw<span class="op">=</span><span class="fl">1.2</span>, label<span class="op">=</span><span class="st">'Trung bình trượt (SMA 20)'</span>)</span>
-<span id="cb3-51"><a href="#cb3-51" aria-hidden="true" tabindex="-1"></a>plt.fill_between(df_mr.index, df_mr[<span class="st">'Lower_Band'</span>], df_mr[<span class="st">'Upper_Band'</span>], color<span class="op">=</span><span class="st">'skyblue'</span>, alpha<span class="op">=</span><span class="fl">0.25</span>, label<span class="op">=</span><span class="st">'Bollinger Bands (±2σ)'</span>)</span>
-<span id="cb3-52"><a href="#cb3-52" aria-hidden="true" tabindex="-1"></a>orders <span class="op">=</span> pd.Series(positions, index<span class="op">=</span>dates).diff()</span>
-<span id="cb3-53"><a href="#cb3-53" aria-hidden="true" tabindex="-1"></a>plt.scatter(df_mr.index[orders <span class="op">==</span> <span class="dv">1</span>], df_mr[<span class="st">'Close'</span>][orders <span class="op">==</span> <span class="dv">1</span>], marker<span class="op">=</span><span class="st">'^'</span>, color<span class="op">=</span><span class="st">'green'</span>, s<span class="op">=</span><span class="dv">90</span>, zorder<span class="op">=</span><span class="dv">5</span>, label<span class="op">=</span><span class="st">'Mở Long'</span>)</span>
-<span id="cb3-54"><a href="#cb3-54" aria-hidden="true" tabindex="-1"></a>plt.scatter(df_mr.index[orders <span class="op">==</span> <span class="op">-</span><span class="dv">1</span>], df_mr[<span class="st">'Close'</span>][orders <span class="op">==</span> <span class="op">-</span><span class="dv">1</span>], marker<span class="op">=</span><span class="st">'v'</span>, color<span class="op">=</span><span class="st">'red'</span>, s<span class="op">=</span><span class="dv">90</span>, zorder<span class="op">=</span><span class="dv">5</span>, label<span class="op">=</span><span class="st">'Mở Short'</span>)</span>
-<span id="cb3-55"><a href="#cb3-55" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">'Chiến lược Hồi quy về trung bình (Bollinger Bands &amp; Z-score)'</span>)</span>
-<span id="cb3-56"><a href="#cb3-56" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
-<span id="cb3-57"><a href="#cb3-57" aria-hidden="true" tabindex="-1"></a>plt.grid(<span class="va">True</span>, alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
-<span id="cb3-58"><a href="#cb3-58" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
-<span id="cb3-59"><a href="#cb3-59" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Position'</span>] <span class="op">=</span> pd.Series(positions, index<span class="op">=</span>dates).shift(<span class="dv">1</span>).fillna(<span class="fl">0.0</span>)</span>
+<span id="cb3-48"><a href="#cb3-48" aria-hidden="true" tabindex="-1"></a>df_mr[<span class="st">'Strat_Ret'</span>] <span class="op">=</span> df_mr[<span class="st">'Position'</span>] <span class="op">*</span> df_mr[<span class="st">'Close'</span>].pct_change().fillna(<span class="fl">0.0</span>)</span>
+<span id="cb3-49"><a href="#cb3-49" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Total Mean Reversion Strategy Return: </span><span class="sc">{</span>((<span class="dv">1</span> <span class="op">+</span> df_mr[<span class="st">'Strat_Ret'</span>]).prod() <span class="op">-</span> <span class="dv">1</span>)<span class="op">*</span><span class="dv">100</span><span class="sc">:.2f}</span><span class="ss">%"</span>)</span>
+<span id="cb3-50"><a href="#cb3-50" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-51"><a href="#cb3-51" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Visualize Bollinger Bands and entry points</span></span>
+<span id="cb3-52"><a href="#cb3-52" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Trực quan hóa Dải Bollinger và Điểm vào lệnh</span></span>
+<span id="cb3-53"><a href="#cb3-53" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">12</span>, <span class="dv">5</span>))</span>
+<span id="cb3-54"><a href="#cb3-54" aria-hidden="true" tabindex="-1"></a>plt.plot(df_mr[<span class="st">'Close'</span>], color<span class="op">=</span><span class="st">'black'</span>, lw<span class="op">=</span><span class="fl">1.2</span>, label<span class="op">=</span><span class="st">'Giá tài sản'</span>)</span>
+<span id="cb3-55"><a href="#cb3-55" aria-hidden="true" tabindex="-1"></a>plt.plot(df_mr[<span class="st">'Rolling_Mean'</span>], color<span class="op">=</span><span class="st">'blue'</span>, ls<span class="op">=</span><span class="st">'--'</span>, lw<span class="op">=</span><span class="fl">1.2</span>, label<span class="op">=</span><span class="st">'Trung bình trượt (SMA 20)'</span>)</span>
+<span id="cb3-56"><a href="#cb3-56" aria-hidden="true" tabindex="-1"></a>plt.fill_between(df_mr.index, df_mr[<span class="st">'Lower_Band'</span>], df_mr[<span class="st">'Upper_Band'</span>], color<span class="op">=</span><span class="st">'skyblue'</span>, alpha<span class="op">=</span><span class="fl">0.25</span>, label<span class="op">=</span><span class="st">'Bollinger Bands (±2σ)'</span>)</span>
+<span id="cb3-57"><a href="#cb3-57" aria-hidden="true" tabindex="-1"></a>orders <span class="op">=</span> pd.Series(positions, index<span class="op">=</span>dates).diff()</span>
+<span id="cb3-58"><a href="#cb3-58" aria-hidden="true" tabindex="-1"></a>plt.scatter(df_mr.index[orders <span class="op">==</span> <span class="dv">1</span>], df_mr[<span class="st">'Close'</span>][orders <span class="op">==</span> <span class="dv">1</span>], marker<span class="op">=</span><span class="st">'^'</span>, color<span class="op">=</span><span class="st">'green'</span>, s<span class="op">=</span><span class="dv">90</span>, zorder<span class="op">=</span><span class="dv">5</span>, label<span class="op">=</span><span class="st">'Mở Long'</span>)</span>
+<span id="cb3-59"><a href="#cb3-59" aria-hidden="true" tabindex="-1"></a>plt.scatter(df_mr.index[orders <span class="op">==</span> <span class="op">-</span><span class="dv">1</span>], df_mr[<span class="st">'Close'</span>][orders <span class="op">==</span> <span class="op">-</span><span class="dv">1</span>], marker<span class="op">=</span><span class="st">'v'</span>, color<span class="op">=</span><span class="st">'red'</span>, s<span class="op">=</span><span class="dv">90</span>, zorder<span class="op">=</span><span class="dv">5</span>, label<span class="op">=</span><span class="st">'Mở Short'</span>)</span>
+<span id="cb3-60"><a href="#cb3-60" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">'Mean Reversion Strategy (Bollinger Bands &amp; Z-score)'</span>)</span>
+<span id="cb3-61"><a href="#cb3-61" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
+<span id="cb3-62"><a href="#cb3-62" aria-hidden="true" tabindex="-1"></a>plt.grid(<span class="va">True</span>, alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
+<span id="cb3-63"><a href="#cb3-63" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb3-64"><a href="#cb3-64" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
-<section id="giao-dịch-theo-cặp-pairs-trading-và-kinh-doanh-chênh-lệch-giá-thống-kê-statistical-arbitrage" class="level3" data-number="3.2.3">
-<h3 data-number="3.2.3" class="anchored" data-anchor-id="giao-dịch-theo-cặp-pairs-trading-và-kinh-doanh-chênh-lệch-giá-thống-kê-statistical-arbitrage"><span class="header-section-number">3.2.3</span> Giao dịch theo cặp (Pairs Trading) và Kinh doanh chênh lệch giá thống kê (Statistical Arbitrage)</h3>
-<p>Pairs Trading kết hợp kiểm định thống kê dài hạn (đồng tích hợp) với quy tắc giao dịch hồi quy dựa trên <span class="math inline">\(Z\text{-score}\)</span> trượt của phần bù giá (<em>spread</em>):</p>
-<div id="fig-pairs-trading" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Sơ đồ 2 giai đoạn của Pairs Trading gồm kiểm định đồng tích hợp và theo dõi chỉ số Z-score để mở vị thế, chốt lời hoặc cắt lỗ">
+<section id="pairs-trading-and-statistical-arbitrage" class="level3" data-number="3.2.3">
+<h3 data-number="3.2.3" class="anchored" data-anchor-id="pairs-trading-and-statistical-arbitrage"><span class="header-section-number">3.2.3</span> Pairs Trading and Statistical Arbitrage</h3>
+<p>Pairs Trading combines long-run statistical testing (cointegration) with a mean-reversion trading rule based on the rolling <span class="math inline">\(Z\text{-score}\)</span> of the price <em>spread</em>:</p>
+<div id="fig-pairs-trading" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2-stage diagram of Pairs Trading including cointegration testing and Z-score tracking to open positions, take profit, or stop loss">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-pairs-trading-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/hinh-3-5-co-che-pairs-trading.png" class="img-fluid figure-img" style="width:100.0%" alt="Sơ đồ 2 giai đoạn của Pairs Trading gồm kiểm định đồng tích hợp và theo dõi chỉ số Z-score để mở vị thế, chốt lời hoặc cắt lỗ">
+<img src="images/hinh-3-5-co-che-pairs-trading.png" class="img-fluid figure-img" style="width:100.0%" alt="2-stage diagram of Pairs Trading including cointegration testing and Z-score tracking to open positions, take profit, or stop loss">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pairs-trading-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.5: Quy trình kiểm định đồng tích hợp và cơ chế phát tín hiệu theo Rolling Z-score trong Pairs Trading.
@@ -677,12 +689,12 @@ Figure&nbsp;3.5: Quy trình kiểm định đồng tích hợp và cơ chế ph�
 </figure>
 </div>
 <ul>
-<li><strong>Giao dịch theo cặp (Pairs Trading):</strong> Ra đời tại nhóm định lượng của Morgan Stanley vào giữa thập niên 1980. Nhà đầu tư chọn hai cổ phiếu có mối liên hệ kinh tế chặt chẽ (ví dụ: Coca-Cola và Pepsi, hay ExxonMobil và Chevron) sao cho dù giá từng cổ phiếu không dừng (<em>non-stationary</em>), nhưng tổ hợp tuyến tính (chênh lệch giá – <em>spread</em>) của chúng là chuỗi dừng, tức là hai chuỗi có tính <strong>đồng tích hợp (cointegrated)</strong>. Khi chênh lệch giá vượt quá ngưỡng (ví dụ <span class="math inline">\(|Z\text{-score}| &gt; \text{ngưỡng}\)</span>), thuật toán mua (<em>long</em>) cổ phiếu đang bị định giá thấp tương đối và bán khống (<em>short</em>) cổ phiếu đang tăng vượt trội, thu lợi nhuận khi hai giá hội tụ trở lại. Đây là chiến lược trung lập thị trường (<em>market-neutral</em>) vì vị thế mua và bán đối ứng giúp triệt tiêu rủi ro biến động chung của thị trường.</li>
-<li><strong>Kinh doanh chênh lệch giá thống kê (Statistical Arbitrage – Stat Arb):</strong> Mở rộng nguyên lý của Pairs Trading từ một cặp lên danh mục gồm hàng trăm chứng khoán (hoặc mô hình nhân tố, copula). Dựa vào luật số lớn (<em>law of large numbers</em>), việc đặt hàng trăm vị thế nhỏ có kỳ vọng dương trong thời gian ngắn giúp tổng danh mục tạo ra lợi nhuận ổn định với rủi ro hệ thống bằng <span class="math inline">\(0\)</span>. Tuy nhiên, thuật ngữ “arbitrage” ở đây không hoàn toàn phi rủi ro vì vẫn tồn tại rủi ro mô hình (<em>model risk</em>) và rủi ro hai tài sản phân kỳ kéo dài hơn sức chịu đựng vốn của nhà đầu tư.</li>
+<li><strong>Pairs Trading:</strong> Pioneered by the quantitative group at Morgan Stanley in the mid-1980s. The investor selects two stocks with a tight economic relationship (e.g., Coca-Cola and Pepsi, or ExxonMobil and Chevron) such that even though each individual stock price series is <em>non-stationary</em>, a linear combination (the price <em>spread</em>) of the two is stationary—meaning the two series are <strong>cointegrated</strong>. When the spread widens beyond a threshold (e.g., <span class="math inline">\(|Z\text{-score}| &gt; \text{threshold}\)</span>), the algorithm goes long the relatively undervalued stock and goes short the outperforming stock, capturing profits when the two prices converge back together. This is a <em>market-neutral</em> strategy because the offsetting long and short positions cancel out broad market movement risk.</li>
+<li><strong>Statistical Arbitrage – Stat Arb:</strong> Extends the principle of Pairs Trading from a single pair to a portfolio of hundreds of securities (or factor models and copulas). Relying on the <em>law of large numbers</em>, placing hundreds of small positions with positive expected value over short horizons enables the aggregate portfolio to generate steady returns with zero systematic risk. However, the term “arbitrage” here is not strictly risk-free, as <em>model risk</em> and the risk that two assets diverge longer than the investor’s capital can sustain still remain.</li>
 </ul>
 <section id="sec-python-pairs" class="level4 unnumbered">
-<h4 class="unnumbered anchored" data-anchor-id="sec-python-pairs">Minh họa Python: Chiến lược Giao dịch theo cặp (Pairs Trading)</h4>
-<p>Quy trình triển khai chuẩn gồm 4 bước: (i) Kiểm định tính đồng tích hợp bằng phương pháp Engle–Granger (<code>coint</code>); (ii) Ước lượng tỷ lệ phòng hộ (<em>hedge ratio</em>) <span class="math inline">\(\beta\)</span> trên tập huấn luyện (<em>in-sample</em>) bằng hồi quy OLS để tránh nhìn trước tương lai; (iii) Tính chu kỳ bán rã (<strong><em>half-life</em></strong>) của chênh lệch giá theo quá trình Ornstein–Uhlenbeck; và (iv) Giao dịch cặp theo <span class="math inline">\(Z\text{-score}\)</span> với ngưỡng vào lệnh (<span class="math inline">\(\pm 2.0\)</span>), thoát lệnh (<span class="math inline">\(\pm 0.5\)</span>) và cắt lỗ (<span class="math inline">\(\pm 3.5\)</span>).</p>
+<h4 class="unnumbered anchored" data-anchor-id="sec-python-pairs">Practical Python: Pairs Trading Strategy</h4>
+<p>The standard implementation follows four steps: (i) Test for cointegration using the Engle–Granger method (<code>coint</code>); (ii) Estimate the <em>hedge ratio</em> <span class="math inline">\(\beta\)</span> on the in-sample training set via OLS regression to avoid look-ahead bias; (iii) Compute the <strong><em>half-life</em></strong> of the spread under an Ornstein–Uhlenbeck process; and (iv) Trade the pair using a <span class="math inline">\(Z\text{-score}\)</span> with entry (<span class="math inline">\(\pm 2.0\)</span>), exit (<span class="math inline">\(\pm 0.5\)</span>), and stop-loss (<span class="math inline">\(\pm 3.5\)</span>) thresholds.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
@@ -690,98 +702,105 @@ Figure&nbsp;3.5: Quy trình kiểm định đồng tích hợp và cơ chế ph�
 <span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> statsmodels.tsa.stattools <span class="im">import</span> coint</span>
 <span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">7</span>)</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Giả lập 2 chuỗi giá không dừng X và Y có quan hệ đồng tích hợp (Y ≈ 1.5*X + spread)</span></span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>n_total <span class="op">=</span> <span class="dv">400</span></span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>dates <span class="op">=</span> pd.bdate_range(<span class="st">'2024-06-01'</span>, periods<span class="op">=</span>n_total)</span>
-<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>price_x <span class="op">=</span> <span class="fl">50.0</span> <span class="op">+</span> np.cumsum(np.random.normal(<span class="fl">0.02</span>, <span class="fl">0.8</span>, n_total))</span>
-<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>spread_noise <span class="op">=</span> np.zeros(n_total)</span>
-<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n_total):</span>
-<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>    spread_noise[t] <span class="op">=</span> <span class="fl">0.85</span> <span class="op">*</span> spread_noise[t<span class="op">-</span><span class="dv">1</span>] <span class="op">+</span> np.random.normal(<span class="dv">0</span>, <span class="fl">0.9</span>)</span>
-<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>price_y <span class="op">=</span> <span class="fl">1.5</span> <span class="op">*</span> price_x <span class="op">+</span> spread_noise <span class="op">+</span> <span class="fl">10.0</span></span>
-<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>df_pair <span class="op">=</span> pd.DataFrame({<span class="st">'X'</span>: price_x, <span class="st">'Y'</span>: price_y}, index<span class="op">=</span>dates)</span>
-<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Chia tập Huấn luyện (In-sample: 200 ngày đầu) và Kiểm thử (Out-of-sample: 200 ngày sau)</span></span>
-<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>train <span class="op">=</span> df_pair.iloc[:<span class="dv">200</span>]</span>
-<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>test <span class="op">=</span> df_pair.iloc[<span class="dv">200</span>:]</span>
-<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Kiểm định đồng tích hợp Engle-Granger &amp; Ước lượng Hedge Ratio trên tập Train</span></span>
-<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>coint_t, pvalue, crit_vals <span class="op">=</span> coint(train[<span class="st">'Y'</span>], train[<span class="st">'X'</span>])</span>
-<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Engle-Granger p-value (In-sample): </span><span class="sc">{</span>pvalue<span class="sc">:.4f}</span><span class="ss">"</span>)</span>
-<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a>ols_model <span class="op">=</span> sm.OLS(train[<span class="st">'Y'</span>], sm.add_constant(train[<span class="st">'X'</span>])).fit()</span>
-<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>hedge_ratio <span class="op">=</span> ols_model.params[<span class="st">'X'</span>]</span>
-<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Hedge Ratio ước lượng (β): </span><span class="sc">{</span>hedge_ratio<span class="sc">:.4f}</span><span class="ss">"</span>)</span>
-<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Tính Spread và Chu kỳ bán rã (Half-life) trên tập Train</span></span>
-<span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a>spread_train <span class="op">=</span> train[<span class="st">'Y'</span>] <span class="op">-</span> hedge_ratio <span class="op">*</span> train[<span class="st">'X'</span>]</span>
-<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a>prev_z <span class="op">=</span> spread_train.shift(<span class="dv">1</span>).dropna()</span>
-<span id="cb4-32"><a href="#cb4-32" aria-hidden="true" tabindex="-1"></a>dz <span class="op">=</span> (spread_train <span class="op">-</span> spread_train.shift(<span class="dv">1</span>)).dropna()</span>
-<span id="cb4-33"><a href="#cb4-33" aria-hidden="true" tabindex="-1"></a>ou_fit <span class="op">=</span> sm.OLS(dz, sm.add_constant(prev_z <span class="op">-</span> prev_z.mean())).fit()</span>
-<span id="cb4-34"><a href="#cb4-34" aria-hidden="true" tabindex="-1"></a>theta <span class="op">=</span> <span class="op">-</span>ou_fit.params.iloc[<span class="dv">1</span>]</span>
-<span id="cb4-35"><a href="#cb4-35" aria-hidden="true" tabindex="-1"></a>half_life <span class="op">=</span> np.log(<span class="dv">2</span>) <span class="op">/</span> theta <span class="cf">if</span> theta <span class="op">&gt;</span> <span class="dv">0</span> <span class="cf">else</span> np.inf</span>
-<span id="cb4-36"><a href="#cb4-36" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Chu kỳ bán rã (Half-life): </span><span class="sc">{</span>half_life<span class="sc">:.2f}</span><span class="ss"> ngày"</span>)</span>
-<span id="cb4-37"><a href="#cb4-37" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Giao dịch trên toàn chuỗi bằng Rolling Z-score (tránh nhìn trước tương lai)</span></span>
-<span id="cb4-39"><a href="#cb4-39" aria-hidden="true" tabindex="-1"></a>spread_all <span class="op">=</span> df_pair[<span class="st">'Y'</span>] <span class="op">-</span> hedge_ratio <span class="op">*</span> df_pair[<span class="st">'X'</span>]</span>
-<span id="cb4-40"><a href="#cb4-40" aria-hidden="true" tabindex="-1"></a>lookback <span class="op">=</span> <span class="dv">30</span></span>
-<span id="cb4-41"><a href="#cb4-41" aria-hidden="true" tabindex="-1"></a>roll_mean <span class="op">=</span> spread_all.rolling(lookback).mean()</span>
-<span id="cb4-42"><a href="#cb4-42" aria-hidden="true" tabindex="-1"></a>roll_std <span class="op">=</span> spread_all.rolling(lookback).std()</span>
-<span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a>z_score <span class="op">=</span> (spread_all <span class="op">-</span> roll_mean) <span class="op">/</span> roll_std</span>
-<span id="cb4-44"><a href="#cb4-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-45"><a href="#cb4-45" aria-hidden="true" tabindex="-1"></a><span class="co"># Ngưỡng vào lệnh ±2.0, thoát lệnh ±0.5, cắt lỗ ±3.5</span></span>
-<span id="cb4-46"><a href="#cb4-46" aria-hidden="true" tabindex="-1"></a>entry_z, exit_z, stop_z <span class="op">=</span> <span class="fl">2.0</span>, <span class="fl">0.5</span>, <span class="fl">3.5</span></span>
-<span id="cb4-47"><a href="#cb4-47" aria-hidden="true" tabindex="-1"></a>pos_spread <span class="op">=</span> np.zeros(n_total)  <span class="co"># +1: Long spread (Mua Y, Bán β*X), -1: Short spread</span></span>
-<span id="cb4-48"><a href="#cb4-48" aria-hidden="true" tabindex="-1"></a>state <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Simulate 2 non-stationary price series X and Y with cointegration (Y ≈ 1.5*X + spread)</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Giả lập 2 chuỗi giá không dừng X và Y có quan hệ đồng tích hợp (Y ≈ 1.5*X + spread)</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>n_total <span class="op">=</span> <span class="dv">400</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>dates <span class="op">=</span> pd.bdate_range(<span class="st">'2024-06-01'</span>, periods<span class="op">=</span>n_total)</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>price_x <span class="op">=</span> <span class="fl">50.0</span> <span class="op">+</span> np.cumsum(np.random.normal(<span class="fl">0.02</span>, <span class="fl">0.8</span>, n_total))</span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>spread_noise <span class="op">=</span> np.zeros(n_total)</span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n_total):</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>    spread_noise[t] <span class="op">=</span> <span class="fl">0.85</span> <span class="op">*</span> spread_noise[t<span class="op">-</span><span class="dv">1</span>] <span class="op">+</span> np.random.normal(<span class="dv">0</span>, <span class="fl">0.9</span>)</span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>price_y <span class="op">=</span> <span class="fl">1.5</span> <span class="op">*</span> price_x <span class="op">+</span> spread_noise <span class="op">+</span> <span class="fl">10.0</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>df_pair <span class="op">=</span> pd.DataFrame({<span class="st">'X'</span>: price_x, <span class="st">'Y'</span>: price_y}, index<span class="op">=</span>dates)</span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="co"># Split into Training (In-sample: first 200 days) and Testing (Out-of-sample: last 200 days)</span></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a><span class="co"># Chia tập Huấn luyện (In-sample: 200 ngày đầu) và Kiểm thử (Out-of-sample: 200 ngày sau)</span></span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>train <span class="op">=</span> df_pair.iloc[:<span class="dv">200</span>]</span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>test <span class="op">=</span> df_pair.iloc[<span class="dv">200</span>:]</span>
+<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Engle-Granger cointegration test &amp; Hedge Ratio estimation on Train set</span></span>
+<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Kiểm định đồng tích hợp Engle-Granger &amp; Ước lượng Hedge Ratio trên tập Train</span></span>
+<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>coint_t, pvalue, crit_vals <span class="op">=</span> coint(train[<span class="st">'Y'</span>], train[<span class="st">'X'</span>])</span>
+<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Engle-Granger p-value (In-sample): </span><span class="sc">{</span>pvalue<span class="sc">:.4f}</span><span class="ss">"</span>)</span>
+<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a>ols_model <span class="op">=</span> sm.OLS(train[<span class="st">'Y'</span>], sm.add_constant(train[<span class="st">'X'</span>])).fit()</span>
+<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a>hedge_ratio <span class="op">=</span> ols_model.params[<span class="st">'X'</span>]</span>
+<span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Estimated Hedge Ratio (β): </span><span class="sc">{</span>hedge_ratio<span class="sc">:.4f}</span><span class="ss">"</span>)</span>
+<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-32"><a href="#cb4-32" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Compute Spread and Half-life on Train set</span></span>
+<span id="cb4-33"><a href="#cb4-33" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Tính Spread và Chu kỳ bán rã (Half-life) trên tập Train</span></span>
+<span id="cb4-34"><a href="#cb4-34" aria-hidden="true" tabindex="-1"></a>spread_train <span class="op">=</span> train[<span class="st">'Y'</span>] <span class="op">-</span> hedge_ratio <span class="op">*</span> train[<span class="st">'X'</span>]</span>
+<span id="cb4-35"><a href="#cb4-35" aria-hidden="true" tabindex="-1"></a>prev_z <span class="op">=</span> spread_train.shift(<span class="dv">1</span>).dropna()</span>
+<span id="cb4-36"><a href="#cb4-36" aria-hidden="true" tabindex="-1"></a>dz <span class="op">=</span> (spread_train <span class="op">-</span> spread_train.shift(<span class="dv">1</span>)).dropna()</span>
+<span id="cb4-37"><a href="#cb4-37" aria-hidden="true" tabindex="-1"></a>ou_fit <span class="op">=</span> sm.OLS(dz, sm.add_constant(prev_z <span class="op">-</span> prev_z.mean())).fit()</span>
+<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a>theta <span class="op">=</span> <span class="op">-</span>ou_fit.params.iloc[<span class="dv">1</span>]</span>
+<span id="cb4-39"><a href="#cb4-39" aria-hidden="true" tabindex="-1"></a>half_life <span class="op">=</span> np.log(<span class="dv">2</span>) <span class="op">/</span> theta <span class="cf">if</span> theta <span class="op">&gt;</span> <span class="dv">0</span> <span class="cf">else</span> np.inf</span>
+<span id="cb4-40"><a href="#cb4-40" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Half-life (Chu kỳ bán rã): </span><span class="sc">{</span>half_life<span class="sc">:.2f}</span><span class="ss"> days"</span>)</span>
+<span id="cb4-41"><a href="#cb4-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-42"><a href="#cb4-42" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Trade across the full series using Rolling Z-score (avoiding look-ahead bias)</span></span>
+<span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Giao dịch trên toàn chuỗi bằng Rolling Z-score (tránh nhìn trước tương lai)</span></span>
+<span id="cb4-44"><a href="#cb4-44" aria-hidden="true" tabindex="-1"></a>spread_all <span class="op">=</span> df_pair[<span class="st">'Y'</span>] <span class="op">-</span> hedge_ratio <span class="op">*</span> df_pair[<span class="st">'X'</span>]</span>
+<span id="cb4-45"><a href="#cb4-45" aria-hidden="true" tabindex="-1"></a>lookback <span class="op">=</span> <span class="dv">30</span></span>
+<span id="cb4-46"><a href="#cb4-46" aria-hidden="true" tabindex="-1"></a>roll_mean <span class="op">=</span> spread_all.rolling(lookback).mean()</span>
+<span id="cb4-47"><a href="#cb4-47" aria-hidden="true" tabindex="-1"></a>roll_std <span class="op">=</span> spread_all.rolling(lookback).std()</span>
+<span id="cb4-48"><a href="#cb4-48" aria-hidden="true" tabindex="-1"></a>z_score <span class="op">=</span> (spread_all <span class="op">-</span> roll_mean) <span class="op">/</span> roll_std</span>
 <span id="cb4-49"><a href="#cb4-49" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-50"><a href="#cb4-50" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(lookback, n_total):</span>
-<span id="cb4-51"><a href="#cb4-51" aria-hidden="true" tabindex="-1"></a>    z <span class="op">=</span> z_score.iloc[t]</span>
-<span id="cb4-52"><a href="#cb4-52" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> state <span class="op">==</span> <span class="dv">0</span>:</span>
-<span id="cb4-53"><a href="#cb4-53" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> z <span class="op">&lt;</span> <span class="op">-</span>entry_z <span class="kw">and</span> z <span class="op">&gt;</span> <span class="op">-</span>stop_z:</span>
-<span id="cb4-54"><a href="#cb4-54" aria-hidden="true" tabindex="-1"></a>            state <span class="op">=</span> <span class="dv">1</span></span>
-<span id="cb4-55"><a href="#cb4-55" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> z <span class="op">&gt;</span> entry_z <span class="kw">and</span> z <span class="op">&lt;</span> stop_z:</span>
-<span id="cb4-56"><a href="#cb4-56" aria-hidden="true" tabindex="-1"></a>            state <span class="op">=</span> <span class="op">-</span><span class="dv">1</span></span>
-<span id="cb4-57"><a href="#cb4-57" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> state <span class="op">==</span> <span class="dv">1</span>:</span>
-<span id="cb4-58"><a href="#cb4-58" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> z <span class="op">&gt;=</span> <span class="op">-</span>exit_z <span class="kw">or</span> z <span class="op">&lt;=</span> <span class="op">-</span>stop_z:  <span class="co"># Chốt lời khi hội tụ hoặc Cắt lỗ khi gãy</span></span>
-<span id="cb4-59"><a href="#cb4-59" aria-hidden="true" tabindex="-1"></a>            state <span class="op">=</span> <span class="dv">0</span></span>
-<span id="cb4-60"><a href="#cb4-60" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> state <span class="op">==</span> <span class="op">-</span><span class="dv">1</span>:</span>
-<span id="cb4-61"><a href="#cb4-61" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> z <span class="op">&lt;=</span> exit_z <span class="kw">or</span> z <span class="op">&gt;=</span> stop_z:</span>
-<span id="cb4-62"><a href="#cb4-62" aria-hidden="true" tabindex="-1"></a>            state <span class="op">=</span> <span class="dv">0</span></span>
-<span id="cb4-63"><a href="#cb4-63" aria-hidden="true" tabindex="-1"></a>    pos_spread[t] <span class="op">=</span> state</span>
-<span id="cb4-64"><a href="#cb4-64" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-65"><a href="#cb4-65" aria-hidden="true" tabindex="-1"></a><span class="co"># 5. Trực quan hóa Z-score và Trạng thái vị thế trên tập Out-of-Sample</span></span>
-<span id="cb4-66"><a href="#cb4-66" aria-hidden="true" tabindex="-1"></a>fig, (ax1, ax2) <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">1</span>, figsize<span class="op">=</span>(<span class="dv">12</span>, <span class="dv">6</span>), sharex<span class="op">=</span><span class="va">True</span>, gridspec_kw<span class="op">=</span>{<span class="st">'height_ratios'</span>: [<span class="dv">2</span>, <span class="dv">1</span>]})</span>
-<span id="cb4-67"><a href="#cb4-67" aria-hidden="true" tabindex="-1"></a>ax1.plot(z_score.iloc[<span class="dv">200</span>:], color<span class="op">=</span><span class="st">'navy'</span>, label<span class="op">=</span><span class="st">'Rolling Z-score (Out-of-Sample)'</span>)</span>
-<span id="cb4-68"><a href="#cb4-68" aria-hidden="true" tabindex="-1"></a>ax1.axhline(entry_z, color<span class="op">=</span><span class="st">'red'</span>, ls<span class="op">=</span><span class="st">'--'</span>, label<span class="op">=</span><span class="ss">f'Ngưỡng Short (+</span><span class="sc">{</span>entry_z<span class="sc">}</span><span class="ss">)'</span>)</span>
-<span id="cb4-69"><a href="#cb4-69" aria-hidden="true" tabindex="-1"></a>ax1.axhline(<span class="op">-</span>entry_z, color<span class="op">=</span><span class="st">'green'</span>, ls<span class="op">=</span><span class="st">'--'</span>, label<span class="op">=</span><span class="ss">f'Ngưỡng Long (-</span><span class="sc">{</span>entry_z<span class="sc">}</span><span class="ss">)'</span>)</span>
-<span id="cb4-70"><a href="#cb4-70" aria-hidden="true" tabindex="-1"></a>ax1.axhline(stop_z, color<span class="op">=</span><span class="st">'darkred'</span>, ls<span class="op">=</span><span class="st">':'</span>, label<span class="op">=</span><span class="ss">f'Cắt lỗ (±</span><span class="sc">{</span>stop_z<span class="sc">}</span><span class="ss">)'</span>)</span>
-<span id="cb4-71"><a href="#cb4-71" aria-hidden="true" tabindex="-1"></a>ax1.axhline(<span class="op">-</span>stop_z, color<span class="op">=</span><span class="st">'darkred'</span>, ls<span class="op">=</span><span class="st">':'</span>)</span>
-<span id="cb4-72"><a href="#cb4-72" aria-hidden="true" tabindex="-1"></a>ax1.axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">'gray'</span>, lw<span class="op">=</span><span class="fl">0.8</span>)</span>
-<span id="cb4-73"><a href="#cb4-73" aria-hidden="true" tabindex="-1"></a>ax1.set_title(<span class="st">'Chiến lược Pairs Trading: Tín hiệu Z-score trên tập Out-of-Sample'</span>)</span>
-<span id="cb4-74"><a href="#cb4-74" aria-hidden="true" tabindex="-1"></a>ax1.set_ylabel(<span class="st">'Z-score'</span>)</span>
-<span id="cb4-75"><a href="#cb4-75" aria-hidden="true" tabindex="-1"></a>ax1.legend(loc<span class="op">=</span><span class="st">'upper right'</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
-<span id="cb4-76"><a href="#cb4-76" aria-hidden="true" tabindex="-1"></a>ax1.grid(<span class="va">True</span>, alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
-<span id="cb4-77"><a href="#cb4-77" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-78"><a href="#cb4-78" aria-hidden="true" tabindex="-1"></a>ax2.step(dates[<span class="dv">200</span>:], pos_spread[<span class="dv">200</span>:], where<span class="op">=</span><span class="st">'post'</span>, color<span class="op">=</span><span class="st">'purple'</span>, label<span class="op">=</span><span class="st">'Vị thế Spread (+1 Long / -1 Short)'</span>)</span>
-<span id="cb4-79"><a href="#cb4-79" aria-hidden="true" tabindex="-1"></a>ax2.set_yticks([<span class="op">-</span><span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">1</span>])</span>
-<span id="cb4-80"><a href="#cb4-80" aria-hidden="true" tabindex="-1"></a>ax2.set_ylabel(<span class="st">'Vị thế'</span>)</span>
-<span id="cb4-81"><a href="#cb4-81" aria-hidden="true" tabindex="-1"></a>ax2.set_xlabel(<span class="st">'Thời gian'</span>)</span>
-<span id="cb4-82"><a href="#cb4-82" aria-hidden="true" tabindex="-1"></a>ax2.legend(loc<span class="op">=</span><span class="st">'upper right'</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
-<span id="cb4-83"><a href="#cb4-83" aria-hidden="true" tabindex="-1"></a>ax2.grid(<span class="va">True</span>, alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
-<span id="cb4-84"><a href="#cb4-84" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
-<span id="cb4-85"><a href="#cb4-85" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb4-50"><a href="#cb4-50" aria-hidden="true" tabindex="-1"></a><span class="co"># Entry threshold ±2.0, exit ±0.5, stop-loss ±3.5</span></span>
+<span id="cb4-51"><a href="#cb4-51" aria-hidden="true" tabindex="-1"></a><span class="co"># Ngưỡng vào lệnh ±2.0, thoát lệnh ±0.5, cắt lỗ ±3.5</span></span>
+<span id="cb4-52"><a href="#cb4-52" aria-hidden="true" tabindex="-1"></a>entry_z, exit_z, stop_z <span class="op">=</span> <span class="fl">2.0</span>, <span class="fl">0.5</span>, <span class="fl">3.5</span></span>
+<span id="cb4-53"><a href="#cb4-53" aria-hidden="true" tabindex="-1"></a>pos_spread <span class="op">=</span> np.zeros(n_total)  <span class="co"># +1: Long spread (Mua Y, Bán β*X), -1: Short spread</span></span>
+<span id="cb4-54"><a href="#cb4-54" aria-hidden="true" tabindex="-1"></a>state <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb4-55"><a href="#cb4-55" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-56"><a href="#cb4-56" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(lookback, n_total):</span>
+<span id="cb4-57"><a href="#cb4-57" aria-hidden="true" tabindex="-1"></a>    z <span class="op">=</span> z_score.iloc[t]</span>
+<span id="cb4-58"><a href="#cb4-58" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> state <span class="op">==</span> <span class="dv">0</span>:</span>
+<span id="cb4-59"><a href="#cb4-59" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> z <span class="op">&lt;</span> <span class="op">-</span>entry_z <span class="kw">and</span> z <span class="op">&gt;</span> <span class="op">-</span>stop_z:</span>
+<span id="cb4-60"><a href="#cb4-60" aria-hidden="true" tabindex="-1"></a>            state <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb4-61"><a href="#cb4-61" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> z <span class="op">&gt;</span> entry_z <span class="kw">and</span> z <span class="op">&lt;</span> stop_z:</span>
+<span id="cb4-62"><a href="#cb4-62" aria-hidden="true" tabindex="-1"></a>            state <span class="op">=</span> <span class="op">-</span><span class="dv">1</span></span>
+<span id="cb4-63"><a href="#cb4-63" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> state <span class="op">==</span> <span class="dv">1</span>:</span>
+<span id="cb4-64"><a href="#cb4-64" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> z <span class="op">&gt;=</span> <span class="op">-</span>exit_z <span class="kw">or</span> z <span class="op">&lt;=</span> <span class="op">-</span>stop_z:  <span class="co"># Chốt lời khi hội tụ hoặc Cắt lỗ khi gãy</span></span>
+<span id="cb4-65"><a href="#cb4-65" aria-hidden="true" tabindex="-1"></a>            state <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb4-66"><a href="#cb4-66" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> state <span class="op">==</span> <span class="op">-</span><span class="dv">1</span>:</span>
+<span id="cb4-67"><a href="#cb4-67" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> z <span class="op">&lt;=</span> exit_z <span class="kw">or</span> z <span class="op">&gt;=</span> stop_z:</span>
+<span id="cb4-68"><a href="#cb4-68" aria-hidden="true" tabindex="-1"></a>            state <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb4-69"><a href="#cb4-69" aria-hidden="true" tabindex="-1"></a>    pos_spread[t] <span class="op">=</span> state</span>
+<span id="cb4-70"><a href="#cb4-70" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-71"><a href="#cb4-71" aria-hidden="true" tabindex="-1"></a><span class="co"># 5. Visualize Z-score and Position State on the Out-of-Sample set</span></span>
+<span id="cb4-72"><a href="#cb4-72" aria-hidden="true" tabindex="-1"></a><span class="co"># 5. Trực quan hóa Z-score và Trạng thái vị thế trên tập Out-of-Sample</span></span>
+<span id="cb4-73"><a href="#cb4-73" aria-hidden="true" tabindex="-1"></a>fig, (ax1, ax2) <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">1</span>, figsize<span class="op">=</span>(<span class="dv">12</span>, <span class="dv">6</span>), sharex<span class="op">=</span><span class="va">True</span>, gridspec_kw<span class="op">=</span>{<span class="st">'height_ratios'</span>: [<span class="dv">2</span>, <span class="dv">1</span>]})</span>
+<span id="cb4-74"><a href="#cb4-74" aria-hidden="true" tabindex="-1"></a>ax1.plot(z_score.iloc[<span class="dv">200</span>:], color<span class="op">=</span><span class="st">'navy'</span>, label<span class="op">=</span><span class="st">'Rolling Z-score (Out-of-Sample)'</span>)</span>
+<span id="cb4-75"><a href="#cb4-75" aria-hidden="true" tabindex="-1"></a>ax1.axhline(entry_z, color<span class="op">=</span><span class="st">'red'</span>, ls<span class="op">=</span><span class="st">'--'</span>, label<span class="op">=</span><span class="ss">f'Short Threshold (Ngưỡng) (+</span><span class="sc">{</span>entry_z<span class="sc">}</span><span class="ss">)'</span>)</span>
+<span id="cb4-76"><a href="#cb4-76" aria-hidden="true" tabindex="-1"></a>ax1.axhline(<span class="op">-</span>entry_z, color<span class="op">=</span><span class="st">'green'</span>, ls<span class="op">=</span><span class="st">'--'</span>, label<span class="op">=</span><span class="ss">f'Long Threshold (Ngưỡng) (-</span><span class="sc">{</span>entry_z<span class="sc">}</span><span class="ss">)'</span>)</span>
+<span id="cb4-77"><a href="#cb4-77" aria-hidden="true" tabindex="-1"></a>ax1.axhline(stop_z, color<span class="op">=</span><span class="st">'darkred'</span>, ls<span class="op">=</span><span class="st">':'</span>, label<span class="op">=</span><span class="ss">f' Stop-loss (Cắt lỗ) (±</span><span class="sc">{</span>stop_z<span class="sc">}</span><span class="ss">)'</span>)</span>
+<span id="cb4-78"><a href="#cb4-78" aria-hidden="true" tabindex="-1"></a>ax1.axhline(<span class="op">-</span>stop_z, color<span class="op">=</span><span class="st">'darkred'</span>, ls<span class="op">=</span><span class="st">':'</span>)</span>
+<span id="cb4-79"><a href="#cb4-79" aria-hidden="true" tabindex="-1"></a>ax1.axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">'gray'</span>, lw<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb4-80"><a href="#cb4-80" aria-hidden="true" tabindex="-1"></a>ax1.set_title(<span class="st">'Pairs Trading Strategy: Z-score Signals on Out-of-Sample Set'</span>)</span>
+<span id="cb4-81"><a href="#cb4-81" aria-hidden="true" tabindex="-1"></a>ax1.set_ylabel(<span class="st">'Z-score'</span>)</span>
+<span id="cb4-82"><a href="#cb4-82" aria-hidden="true" tabindex="-1"></a>ax1.legend(loc<span class="op">=</span><span class="st">'upper right'</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb4-83"><a href="#cb4-83" aria-hidden="true" tabindex="-1"></a>ax1.grid(<span class="va">True</span>, alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
+<span id="cb4-84"><a href="#cb4-84" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-85"><a href="#cb4-85" aria-hidden="true" tabindex="-1"></a>ax2.step(dates[<span class="dv">200</span>:], pos_spread[<span class="dv">200</span>:], where<span class="op">=</span><span class="st">'post'</span>, color<span class="op">=</span><span class="st">'purple'</span>, label<span class="op">=</span><span class="st">'Spread Position (Vị thế) (+1 Long / -1 Short)'</span>)</span>
+<span id="cb4-86"><a href="#cb4-86" aria-hidden="true" tabindex="-1"></a>ax2.set_yticks([<span class="op">-</span><span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">1</span>])</span>
+<span id="cb4-87"><a href="#cb4-87" aria-hidden="true" tabindex="-1"></a>ax2.set_ylabel(<span class="st">'Position (Vị thế)'</span>)</span>
+<span id="cb4-88"><a href="#cb4-88" aria-hidden="true" tabindex="-1"></a>ax2.set_xlabel(<span class="st">'Time (Thời gian)'</span>)</span>
+<span id="cb4-89"><a href="#cb4-89" aria-hidden="true" tabindex="-1"></a>ax2.legend(loc<span class="op">=</span><span class="st">'upper right'</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb4-90"><a href="#cb4-90" aria-hidden="true" tabindex="-1"></a>ax2.grid(<span class="va">True</span>, alpha<span class="op">=</span><span class="fl">0.3</span>)</span>
+<span id="cb4-91"><a href="#cb4-91" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb4-92"><a href="#cb4-92" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
-<section id="các-chiến-lược-định-lượng-phổ-biến-khác" class="level3" data-number="3.2.4">
-<h3 data-number="3.2.4" class="anchored" data-anchor-id="các-chiến-lược-định-lượng-phổ-biến-khác"><span class="header-section-number">3.2.4</span> Các chiến lược định lượng phổ biến khác</h3>
+<section id="other-popular-quantitative-strategies" class="level3" data-number="3.2.4">
+<h3 data-number="3.2.4" class="anchored" data-anchor-id="other-popular-quantitative-strategies"><span class="header-section-number">3.2.4</span> Other Popular Quantitative Strategies</h3>
 <ul>
-<li><strong>Mô hình đa nhân tố (Factor Models):</strong> Mô hình hóa lợi suất cổ phiếu theo các nhân tố cơ bản mang lại phần bù rủi ro dài hạn, tiêu biểu như Mô hình 5 nhân tố Fama–French giải thích lợi suất vượt trội thông qua nhân tố thị trường, quy mô (<span class="math inline">\(\text{SMB}\)</span>), giá trị sổ sách/thị trường (<span class="math inline">\(\text{HML}\)</span>), khả năng sinh lời (<span class="math inline">\(\text{RMW}\)</span>) và mức độ đầu tư (<span class="math inline">\(\text{CMW}\)</span>).</li>
-<li><strong>Tạo lập thị trường (Market Making) &amp; Chênh lệch giá đa sàn:</strong> Liên tục yết đồng thời giá mua (<em>bid</em>) và giá bán (<em>ask</em>) để cung cấp thanh khoản và hưởng phần chênh lệch (<em>bid-ask spread</em>), hoặc khai thác chênh lệch giá tức thời của cùng một tài sản niêm yết trên nhiều sàn.</li>
-<li><strong>Phân tích tâm lý thị trường (Sentiment Analysis):</strong> Dùng xử lý ngôn ngữ tự nhiên (NLP) và học máy khai thác dữ liệu phi cấu trúc từ tin tức tài chính, mạng xã hội (như Twitter/X), báo cáo doanh nghiệp để dự báo biến động giá ngắn hạn.</li>
+<li><strong>Factor Models:</strong> Model stock returns using fundamental factors that earn long-term risk premia—most notably the Fama–French 5-Factor Model, which explains excess returns through market risk, size (<span class="math inline">\(\text{SMB}\)</span>), book-to-market value (<span class="math inline">\(\text{HML}\)</span>), profitability (<span class="math inline">\(\text{RMW}\)</span>), and investment (<span class="math inline">\(\text{CMW}\)</span>).</li>
+<li><strong>Market Making &amp; Cross-Exchange Arbitrage:</strong> Continuously quote simultaneous (<em>bid</em>) and <em>ask</em> prices to provide liquidity and earn the <em>bid-ask spread</em>, or exploit instantaneous price discrepancies for the same asset listed across multiple exchanges.</li>
+<li><strong>Sentiment Analysis:</strong> Apply Natural Language Processing (NLP) and machine learning to extract signals from unstructured data such as financial news, social media (e.g., Twitter/X), and corporate filings to forecast short-term price movements.</li>
 </ul>
-<p>Các chiến lược định lượng không hoạt động hiệu quả như nhau trong mọi bối cảnh; việc nhận diện <strong>chế độ thị trường (Market Regime)</strong> giúp lựa chọn đúng chiến lược hoặc điều chỉnh tham số phù hợp:</p>
-<div id="fig-che-do-thi-truong" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Bảng đối chiếu lựa chọn chiến lược và quản trị rủi ro giữa Chế độ thị trường có xu hướng và Chế độ dao động cân bằng">
+<p>Quantitative strategies do not perform equally well in all environments; identifying the <strong>Market Regime</strong> helps select the right strategy or adjust parameters appropriately:</p>
+<div id="fig-che-do-thi-truong" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Comparison matrix for strategy selection and risk management between Trending Market Regime and Mean-Reverting / Range-Bound Regime">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-che-do-thi-truong-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/hinh-3-6-che-do-thi-truong.png" class="img-fluid figure-img" style="width:100.0%" alt="Bảng đối chiếu lựa chọn chiến lược và quản trị rủi ro giữa Chế độ thị trường có xu hướng và Chế độ dao động cân bằng">
+<img src="images/hinh-3-6-che-do-thi-truong.png" class="img-fluid figure-img" style="width:100.0%" alt="Comparison matrix for strategy selection and risk management between Trending Market Regime and Mean-Reverting / Range-Bound Regime">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-che-do-thi-truong-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.6: Khung lựa chọn chiến lược định lượng và quản trị rủi ro theo chế độ thị trường.
@@ -792,50 +811,50 @@ Figure&nbsp;3.6: Khung lựa chọn chiến lược định lượng và quản 
 </section>
 </section>
 <section id="sec-3-3" class="level2" data-number="3.3">
-<h2 data-number="3.3" class="anchored" data-anchor-id="sec-3-3"><span class="header-section-number">3.3</span> Kiểm định chiến lược</h2>
-<section id="khái-niệm-kiểm-thử-và-dữ-liệu-kiểm-thử" class="level3" data-number="3.3.1">
-<h3 data-number="3.3.1" class="anchored" data-anchor-id="khái-niệm-kiểm-thử-và-dữ-liệu-kiểm-thử"><span class="header-section-number">3.3.1</span> Khái niệm kiểm thử và dữ liệu kiểm thử</h3>
-<section id="a.-khái-niệm-kiểm-thử-lịch-sử-backtesting" class="level4 unnumbered">
-<h4 class="unnumbered anchored" data-anchor-id="a.-khái-niệm-kiểm-thử-lịch-sử-backtesting">a. Khái niệm kiểm thử lịch sử (Backtesting)</h4>
-<p><strong>Backtesting</strong> là quá trình mô phỏng cách thức một chiến lược giao dịch sẽ hoạt động nếu được triển khai trong quá khứ bằng cách áp dụng các quy tắc định lượng của thuật toán lên dữ liệu lịch sử. Mục tiêu của backtesting là cầu nối giữa mô hình lý thuyết và thực tiễn: sàng lọc các chiến lược kém hiệu quả, đánh giá lợi nhuận – rủi ro, và kiểm tra sức chịu đựng của hệ thống qua các pha thị trường khác nhau (thị trường tăng giá, giảm giá, biến động mạnh) trước khi đưa vốn thật vào giao dịch.</p>
+<h2 data-number="3.3" class="anchored" data-anchor-id="sec-3-3"><span class="header-section-number">3.3</span> Strategy Backtesting</h2>
+<section id="concept-of-backtesting-and-data-requirements" class="level3" data-number="3.3.1">
+<h3 data-number="3.3.1" class="anchored" data-anchor-id="concept-of-backtesting-and-data-requirements"><span class="header-section-number">3.3.1</span> Concept of Backtesting and Data Requirements</h3>
+<section id="a.-concept-of-historical-backtesting" class="level4 unnumbered">
+<h4 class="unnumbered anchored" data-anchor-id="a.-concept-of-historical-backtesting">a. Concept of Historical Backtesting</h4>
+<p><strong>Backtesting</strong> is the process of simulating how a trading strategy would have performed in the past by applying the algorithm’s quantitative rules to historical data. Its goal is to bridge theoretical modeling and live practice: filtering out ineffective strategies, evaluating return–risk profiles, and stress-testing the system across diverse market regimes (bull markets, bear markets, high-volatility episodes) before committing real capital.</p>
 </section>
-<section id="b.-yêu-cầu-về-dữ-liệu-kiểm-thử-và-các-cạm-bẫy-phổ-biến-cần-tránh" class="level4 unnumbered">
-<h4 class="unnumbered anchored" data-anchor-id="b.-yêu-cầu-về-dữ-liệu-kiểm-thử-và-các-cạm-bẫy-phổ-biến-cần-tránh">b. Yêu cầu về dữ liệu kiểm thử và các “cạm bẫy” phổ biến cần tránh</h4>
-<p>Chất lượng dữ liệu lịch sử là xương sống của kiểm thử. Dữ liệu cần đủ dài để bao phủ nhiều chu kỳ thị trường, sạch lỗi (đã xử lý giá trị thiếu, điểm ngoại lai) và đã được điều chỉnh chia tách cổ phiếu cũng như cổ tức. Khi kiểm thử, nhà nghiên cứu định lượng phải đặc biệt đề phòng 5 cạm bẫy nghiêm trọng sau:</p>
+<section id="b.-data-requirements-and-common-pitfalls-to-avoid" class="level4 unnumbered">
+<h4 class="unnumbered anchored" data-anchor-id="b.-data-requirements-and-common-pitfalls-to-avoid">b. Data Requirements and Common “Pitfalls” to Avoid</h4>
+<p>Historical data quality is the backbone of backtesting. Data must span a sufficiently long horizon covering multiple market cycles, be thoroughly cleaned (handling missing values and outliers), and be properly adjusted for stock splits and dividends. When backtesting, quantitative researchers must guard against five critical pitfalls:</p>
 <div class="callout callout-style-default callout-warning no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Warning</span>5 Cạm bẫy chí tử trong Backtesting cần phòng tránh
+<span class="screen-reader-only">Warning</span>5 Fatal Pitfalls to Avoid in Backtesting
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <ol type="1">
-<li><strong>Thiên kiến sống sót (Survivorship Bias):</strong> Cơ sở dữ liệu lịch sử chỉ bao gồm các công ty còn tồn tại đến hiện tại mà loại bỏ các công ty đã phá sản, hủy niêm yết hoặc sáp nhập, làm thổi phồng giả tạo hiệu suất kiểm thử.
+<li><strong>Survivorship Bias:</strong> Historical databases include only companies that still exist today while excluding firms that went bankrupt, delisted, or merged, artificially inflating backtest performance.
 <ul>
-<li><em>Ví dụ thực nghiệm từ Ernest <span class="citation" data-cites="chan2021">Chan (<a href="#ref-chan2021" role="doc-biblioref">2021</a>)</span>:</em> Với chiến lược mua 10 cổ phiếu giá thấp nhất trong top <span class="math inline">\(1{,}000\)</span> mã vốn hóa lớn năm 2001, nếu dùng dữ liệu có thiên kiến sống sót thì lợi suất giả lập lên tới <span class="math inline">\(+388\%\)</span>, nhưng khi kiểm thử trên dữ liệu không thiên kiến sống sót (<em>point-in-time</em>) có tính cả các mã đã hủy niêm yết sau bong bóng dot-com, lợi suất thực tế mà nhà đầu tư gánh chịu là <span class="math inline">\(-42\%\)</span>.</li>
+<li><em>Empirical example from Ernest <span class="citation" data-cites="chan2021">Chan (<a href="#ref-chan2021" role="doc-biblioref">2021</a>)</span>:</em> For a strategy buying the 10 lowest-priced stocks among the top <span class="math inline">\(1,000\)</span> largest-cap stocks in 2001, using survivorship-biased data yielded a simulated return of <span class="math inline">\(+388\%\)</span>, whereas testing on survivorship-bias-free (<em>point-in-time</em>) data—including stocks delisted after the dot-com bubble—produced an actual return of <span class="math inline">\(-42\%\)</span>.</li>
 </ul></li>
-<li><strong>Thiên kiến nhìn trước tương lai (Look-Ahead Bias):</strong> Lỗi sử dụng thông tin vốn chỉ xuất hiện sau thời điểm ra quyết định giao dịch (ví dụ: đặt quy tắc <em>“Mua khi giá nằm trong vùng <span class="math inline">\(1\%\)</span> tính từ giá thấp nhất ngày”</em> khi thực tế phải hết phiên mới biết giá thấp nhất ngày).
+<li><strong>Look-Ahead Bias:</strong> Using information that only becomes available after the trading decision timestamp (e.g., setting a rule <em>“Buy when price is within <span class="math inline">\(1\%\)</span> of the daily low”</em> when the daily low is only known after market close).
 <ul>
-<li><em>Cách phòng tránh:</em> Luôn sử dụng dữ liệu có độ trễ (<code>lag</code> / <code>.shift(1)</code>) tính đến hết phiên trước đó, và kiểm tra bằng phép cắt dữ liệu (<em>truncation check</em>): chạy backtest trên toàn bộ dữ liệu thu được tệp vị thế A, sau đó cắt bỏ <span class="math inline">\(N\)</span> ngày gần nhất chạy lại thu được tệp B; nếu vị thế của A và B trong giai đoạn trùng nhau không giống hệt nhau thì chương trình chắc chắn đang bị rò rỉ dữ liệu tương lai.</li>
+<li><em>How to prevent it:</em> Always lag data (<code>lag</code> / <code>.shift(1)</code>) up to the prior session’s close, and perform a <em>truncation check</em>: run the backtest on the full dataset to obtain position file A, then truncate the most recent <span class="math inline">\(N\)</span> days and rerun to obtain file B; if positions in A and B over the overlapping period are not identical, the program is leaking future data.</li>
 </ul></li>
-<li><strong>Quá khớp / Thiên kiến dò dữ liệu (Overfitting / Data-Snooping Bias):</strong> Mô hình có quá nhiều tham số hoặc tinh chỉnh quá nhiều cấu hình trên cùng một tập dữ liệu quá khứ khiến mô hình “học thuộc lòng” nhiễu ngẫu nhiên thay vì quy luật thực. <span class="citation" data-cites="bailey2014">Bailey et al. (<a href="#ref-bailey2014" role="doc-biblioref">2014</a>)</span> đề xuất chỉ số <strong>Deflated Sharpe Ratio</strong> nhằm chiết khấu Tỷ số Sharpe dựa trên số lần thử nghiệm chiến lược.</li>
-<li><strong>Giả định thực thi phi thực tế (Chi phí giao dịch, Trượt giá và Thanh khoản):</strong> Bỏ qua phí môi giới, thuế, chênh lệch mua–bán (<em>bid-ask spread</em>), chi phí vay cổ phiếu bán khống hoặc độ trượt giá (<em>slippage</em>). Một chiến lược tần suất cao có thể đạt Sharpe <span class="math inline">\(4.43\)</span> trước phí nhưng rớt xuống còn <span class="math inline">\(0.78\)</span> (thậm chí âm nặng) ngay khi cộng thêm <span class="math inline">\(5\text{ bps}\)</span> (<span class="math inline">\(0.05\%\)</span>) chi phí cho mỗi chiều giao dịch.</li>
-<li><strong>Nhiễu của dữ liệu giá Cao nhất/Thấp nhất (High/Low Noise):</strong> Dữ liệu giá High/Low trong ngày thường nhiễu hơn nhiều so với giá Open/Close (do lệnh khớp lô nhỏ hoặc lỗi tích giá), khiến các chiến lược kiểm thử dựa trên lệnh giới hạn chạm đỉnh/đáy dễ bị ảo tưởng khớp lệnh.</li>
+<li><strong>Overfitting / Data-Snooping Bias:</strong> Having too many parameters or tuning too many configurations on the same historical dataset causes the model to “memorize” random noise rather than true underlying patterns. <span class="citation" data-cites="bailey2014">Bailey et al. (<a href="#ref-bailey2014" role="doc-biblioref">2014</a>)</span> proposed the <strong>Deflated Sharpe Ratio</strong> to discount the Sharpe Ratio based on the number of strategy trials conducted.</li>
+<li><strong>Unrealistic Execution Assumptions (Transaction Costs, Slippage, and Liquidity):</strong> Ignoring brokerage commissions, taxes, <em>bid-ask spread</em>, short-borrow costs, or slippage. A high-frequency strategy can achieve a Sharpe Ratio of <span class="math inline">\(4.43\)</span> before costs yet drop to <span class="math inline">\(0.78\)</span> (or even deeply negative) as soon as <span class="math inline">\(5\text{ bps}\)</span> (<span class="math inline">\(0.05\%\)</span>) per side in transaction costs is added.</li>
+<li><strong>High/Low Price Noise:</strong> Intraday High/Low prices are far noisier than Open/Close prices (due to odd-lot trades or tick errors), causing backtests that rely on limit orders touching intraday extremes to suffer from illusory fill assumptions.</li>
 </ol>
 </div>
 </div>
 </section>
 </section>
-<section id="các-loại-kiểm-thử" class="level3" data-number="3.3.2">
-<h3 data-number="3.3.2" class="anchored" data-anchor-id="các-loại-kiểm-thử"><span class="header-section-number">3.3.2</span> Các loại kiểm thử</h3>
-<p>Để bảo đảm chiến lược có khả năng tổng quát hóa (<em>generalization</em>) trong tương lai, quy trình kiểm định kết hợp 4 phương pháp từ tĩnh đến động:</p>
-<div id="fig-walk-forward" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Biểu đồ minh họa kiểm thử cuộn tiến Walk-Forward qua 3 chu kỳ trượt In-Sample và ghép nối các đoạn Out-of-Sample">
+<section id="type-of-testing" class="level3" data-number="3.3.2">
+<h3 data-number="3.3.2" class="anchored" data-anchor-id="type-of-testing"><span class="header-section-number">3.3.2</span> Type of Testing</h3>
+<p>To ensure a strategy’s future <em>generalization</em> capability, the validation workflow combines four methods ranging from static to dynamic:</p>
+<div id="fig-walk-forward" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram illustrating Walk-Forward rolling testing across 3 sliding In-Sample cycles and stitched Out-of-Sample segments">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-walk-forward-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/hinh-3-7-walk-forward-testing.png" class="img-fluid figure-img" style="width:100.0%" alt="Biểu đồ minh họa kiểm thử cuộn tiến Walk-Forward qua 3 chu kỳ trượt In-Sample và ghép nối các đoạn Out-of-Sample">
+<img src="images/hinh-3-7-walk-forward-testing.png" class="img-fluid figure-img" style="width:100.0%" alt="Diagram illustrating Walk-Forward rolling testing across 3 sliding In-Sample cycles and stitched Out-of-Sample segments">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-walk-forward-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.7: Cơ chế trượt cửa sổ huấn luyện (In-Sample) và kiểm thử (Out-of-Sample) trong phương pháp Walk-Forward.
@@ -843,10 +862,10 @@ Figure&nbsp;3.7: Cơ chế trượt cửa sổ huấn luyện (In-Sample) và ki
 </figure>
 </div>
 <ol type="1">
-<li><strong>Kiểm thử Trong mẫu và Ngoài mẫu (In-Sample &amp; Out-of-Sample Testing):</strong> Chia dữ liệu lịch sử theo trình tự thời gian thành hai phần tách biệt: tập <em>In-sample</em> (Training set) dùng để ước lượng và tối ưu tham số, và tập <em>Out-of-sample</em> (Test set — dữ liệu mới hơn, chưa từng dùng để chỉnh sửa mô hình) để kiểm chứng khả năng sinh lời thực sự. Nếu hiệu suất trên Out-of-sample suy giảm nghiêm trọng so với In-sample, mô hình đã bị <em>overfitting</em>.</li>
-<li><strong>Kiểm thử Cuộn tiến (Walk-Forward Testing / Optimization):</strong> Thuật toán tối ưu hóa tham số trên một cửa sổ dữ liệu trượt In-sample (ví dụ 2 năm), sau đó đem bộ tham số đó kiểm thử trên đoạn Out-of-sample kế tiếp (ví dụ 6 tháng); tiếp theo dịch chuyển cả hai cửa sổ về phía trước và lặp lại đến hết chuỗi dữ liệu, cuối cùng ghép nối toàn bộ kết quả Out-of-sample để đánh giá.</li>
-<li><strong>Kiểm thử Tự tái mẫu / Mô phỏng Monte Carlo (Bootstrapping / Monte Carlo Testing):</strong> Theo quy trình của Brock, Lakonishok và LeBaron (BLL) được trình bày trong <span class="citation" data-cites="fusai2008">Fusai and Roncoroni (<a href="#ref-fusai2008" role="doc-biblioref">2008</a>)</span>, nhà nghiên cứu giả định một mô hình sinh lợi suất gốc (như Random Walk, <span class="math inline">\(\text{AR}(1)\)</span> hay <span class="math inline">\(\text{GARCH}\)</span>), lấy mẫu lặp lại có hoàn lại (<em>bootstrap</em>) các phần dư chuẩn hóa để tạo ra <span class="math inline">\(n\)</span> chuỗi giá giả lập (ví dụ <span class="math inline">\(n = 500\)</span> chuỗi). Nếu xác suất (<em>p-value</em>) mà mô hình ngẫu nhiên tạo ra lợi nhuận cao hơn chiến lược gốc rất nhỏ (ví dụ <span class="math inline">\(&lt; 1\%\)</span>), ta có bằng chứng thống kê rằng lợi nhuận chiến lược không phải do may mắn ngẫu nhiên.</li>
-<li><strong>Giao dịch giả lập thời gian thực (Paper Trading / Forward Testing):</strong> Là bài kiểm thử Out-of-sample cuối cùng trước khi bỏ vốn thật: kết nối thuật toán với luồng dữ liệu thị trường trực tiếp để phát lệnh ảo. Paper trading giúp phát hiện các lỗi kỹ thuật ẩn, kiểm tra tốc độ thực thi, ước lượng chính xác hơn trượt giá và xác nhận không còn <em>look-ahead bias</em>.</li>
+<li><strong>In-Sample &amp; Out-of-Sample Testing:</strong> Split historical data chronologically into two separate parts: an <em>In-sample</em> (Training) set for parameter estimation and optimization, and an <em>Out-of-sample</em> (Test) set — newer data never used to tune the model—to verify genuine profitability. If Out-of-sample performance degrades sharply relative to In-sample, the model is <em>overfitted</em>.</li>
+<li><strong>Walk-Forward Testing / Optimization:</strong> The algorithm optimizes parameters over a sliding In-sample window (e.g., 2 years), then tests that parameter set on the immediately following Out-of-sample segment (e.g., 6 months); next, both windows shift forward and repeat until the end of the series, stitching together all Out-of-sample segments for final evaluation.</li>
+<li><strong>Bootstrapping / Monte Carlo Testing:</strong> Following the Brock, Lakonishok, and LeBaron (BLL) procedure presented in <span class="citation" data-cites="fusai2008">Fusai and Roncoroni (<a href="#ref-fusai2008" role="doc-biblioref">2008</a>)</span>, the researcher specifies a baseline return-generating model (such as Random Walk, <span class="math inline">\(\text{AR}(1)\)</span>, or <span class="math inline">\(\text{GARCH}\)</span>), resamples standardized residuals with replacement (<em>bootstrap</em>) to generate <span class="math inline">\(n\)</span> synthetic price paths (e.g., <span class="math inline">\(n = 500\)</span> paths). If the probability (<em>p-value</em>) that the random model outperforms the original strategy is very small (e.g., <span class="math inline">\(&lt; 1\%\)</span>), there is statistical evidence that the strategy’s profits are not due to random luck.</li>
+<li><strong>Paper Trading / Forward Testing:</strong> The final Out-of-sample test before deploying real capital: connecting the algorithm to a live market data feed to generate simulated orders. Paper trading uncovers hidden technical bugs, checks execution speed, provides more realistic slippage estimates, and confirms the absence of <em>look-ahead bias</em>.</li>
 </ol>
 </section>
 <section id="các-tiêu-chí-kiểm-thử" class="level3" data-number="3.3.3">
