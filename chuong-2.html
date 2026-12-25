@@ -62,26 +62,7 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -232,13 +213,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./chuong-3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3: Quantitative Finance in Investing{#sec-chuong-3}</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3: Quantitative Finance in Investing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./chuong-4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chương 4: Mô phỏng Monte Carlo</span></span></a>
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chapter 4: Monte Carlo Simulation</span></span></a>
   </div>
 </li>
       </ul>
@@ -310,7 +291,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Last modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">23/12/2026</p>
+      <p class="date-modified">25/12/2026</p>
     </div>
   </div>
     
@@ -335,10 +316,10 @@ window.Quarto = {
 <section id="the-concept-of-portfolio-management" class="level3" data-number="2.1.1">
 <h3 data-number="2.1.1" class="anchored" data-anchor-id="the-concept-of-portfolio-management"><span class="header-section-number">2.1.1</span> The Concept of Portfolio Management</h3>
 <ul>
-<li><strong>According to Harry <span class="citation" data-cites="markowitz1952">Markowitz (<a href="#ref-markowitz1952" role="doc-biblioref">1952</a>)</span>, (1959) in <em>Portfolio Selection: Efficient Diversification of Investments</em>:</strong> Portfolio management is the process of selecting and allocating financial resources across a set of risky assets to maximize expected return for a given level of acceptable risk, or minimize risk (measured by variance) for a target return, through the principle of diversification based on the covariance structure among assets.</li>
-<li><strong>According to William F. <span class="citation" data-cites="sharpe1964">Sharpe (<a href="#ref-sharpe1964" role="doc-biblioref">1964</a>)</span>, (1970) in <em>Portfolio Theory and Capital Markets</em>:</strong> Portfolio management is the art and science of balancing risky assets with a risk-free asset along the Capital Allocation Line (CAL), while reducing parameter estimation dimensionality by regressing asset returns on common market factors, aiming to maximize the excess return per unit of total volatility (the Sharpe Ratio).</li>
-<li><strong>According to <span class="citation" data-cites="fabozzi2006">Fabozzi et al. (<a href="#ref-fabozzi2006" role="doc-biblioref">2006</a>)</span>:</strong> Modern quantitative portfolio management is a closed-loop mathematical process comprising: modeling expected returns and the covariance matrix, solving constrained portfolio optimization problems (<em>portfolio optimization under constraints</em>), controlling transaction costs, and performing periodic dynamic rebalancing; it also integrates Bayesian prior frameworks such as the Black–Litterman model to stabilize portfolio weights.</li>
-<li><strong>According to Robert R. <span class="citation" data-cites="reitano2010">Reitano (<a href="#ref-reitano2010" role="doc-biblioref">2010</a>)</span> in <em>Introduction to Quantitative Finance</em>:</strong> Formally, portfolio management is the problem of mapping a space of random asset variables onto an optimal point along the convex boundary of the <em>Mean-Variance space</em> using matrix linear algebra and constrained optimization.</li>
+<li><strong>According to Harry <span class="citation" data-cites="markowitz1952">Markowitz (1952)</span>, (1959) in <em>Portfolio Selection: Efficient Diversification of Investments</em>:</strong> Portfolio management is the process of selecting and allocating financial resources across a set of risky assets to maximize expected return for a given level of acceptable risk, or minimize risk (measured by variance) for a target return, through the principle of diversification based on the covariance structure among assets.</li>
+<li><strong>According to William F. <span class="citation" data-cites="sharpe1964">Sharpe (1964)</span>, (1970) in <em>Portfolio Theory and Capital Markets</em>:</strong> Portfolio management is the art and science of balancing risky assets with a risk-free asset along the Capital Allocation Line (CAL), while reducing parameter estimation dimensionality by regressing asset returns on common market factors, aiming to maximize the excess return per unit of total volatility (the Sharpe Ratio).</li>
+<li><strong>According to <span class="citation" data-cites="fabozzi2006">Fabozzi et al. (2006)</span>:</strong> Modern quantitative portfolio management is a closed-loop mathematical process comprising: modeling expected returns and the covariance matrix, solving constrained portfolio optimization problems (<em>portfolio optimization under constraints</em>), controlling transaction costs, and performing periodic dynamic rebalancing; it also integrates Bayesian prior frameworks such as the Black–Litterman model to stabilize portfolio weights.</li>
+<li><strong>According to Robert R. <span class="citation" data-cites="reitano2010">Reitano (2010)</span> in <em>Introduction to Quantitative Finance</em>:</strong> Formally, portfolio management is the problem of mapping a space of random asset variables onto an optimal point along the convex boundary of the <em>Mean-Variance space</em> using matrix linear algebra and constrained optimization.</li>
 </ul>
 <div class="callout callout-style-default callout-important no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -459,7 +440,7 @@ Table&nbsp;2.1: Historical evolution of algorithms in portfolio management
 <tr class="odd">
 <td style="text-align: left;"><strong>1990s–Present</strong></td>
 <td style="text-align: left;">Meta-heuristics (GA, SA, Tabu Search)</td>
-<td style="text-align: left;">John <span class="citation" data-cites="holland1975">Holland (<a href="#ref-holland1975" role="doc-biblioref">1975</a>)</span>, David <span class="citation" data-cites="goldberg1989">Goldberg (<a href="#ref-goldberg1989" role="doc-biblioref">1989</a>)</span>, <span class="citation" data-cites="chang2000ga">Chang et al. (<a href="#ref-chang2000ga" role="doc-biblioref">2000</a>)</span>, Wilding (2003)</td>
+<td style="text-align: left;">John <span class="citation" data-cites="holland1975">Holland (1975)</span>, David <span class="citation" data-cites="goldberg1989">Goldberg (1989)</span>, <span class="citation" data-cites="chang2000ga">Chang et al. (2000)</span>, Wilding (2003)</td>
 <td style="text-align: left;">Simulates biological evolution (GA) or physical annealing (SA) for global search in discrete, non-convex spaces.</td>
 <td style="text-align: left;">Handles Cardinality constraints, weight thresholds, and nonlinear transaction costs.</td>
 <td style="text-align: left;">Does not guarantee a 100% exact global optimum, but finds high-quality near-optimal solutions; slower than QP.</td>
@@ -551,7 +532,7 @@ Table&nbsp;2.1: Historical evolution of algorithms in portfolio management
 <h3 data-number="2.2.1" class="anchored" data-anchor-id="the-original-markowitz-model-mean-variance-optimization"><span class="header-section-number">2.2.1</span> The Original Markowitz Model (Mean-Variance Optimization)</h3>
 <section id="a.-historical-context-of-the-original-markowitz-model-1952" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="a.-historical-context-of-the-original-markowitz-model-1952">a. Historical Context of the Original Markowitz Model (1952)</h4>
-<p>Prior to 1952, financial investment decisions were dominated by two separate camps: speculators relying on intuition (Keynes’s “animal spirits”) and fundamental analysts valuing individual stocks in isolation while ignoring their interaction when combined into a portfolio. In his landmark paper <em>“Portfolio Selection”</em> published in the <em>Journal of Finance</em> in 1952, Harry M. <span class="citation" data-cites="markowitz1952">Markowitz (<a href="#ref-markowitz1952" role="doc-biblioref">1952</a>)</span> transformed portfolio selection into a quantitative science by using expectation (<span class="math inline">\(\boldsymbol{\mu}\)</span>) to measure reward, variance (<span class="math inline">\(\sigma^2\)</span>) to measure risk, and the covariance matrix (<span class="math inline">\(\mathbf{\Sigma}\)</span>) as the structural backbone. This work earned him the 1990 Nobel Prize in Economics.</p>
+<p>Prior to 1952, financial investment decisions were dominated by two separate camps: speculators relying on intuition (Keynes’s “animal spirits”) and fundamental analysts valuing individual stocks in isolation while ignoring their interaction when combined into a portfolio. In his landmark paper <em>“Portfolio Selection”</em> published in the <em>Journal of Finance</em> in 1952, Harry M. <span class="citation" data-cites="markowitz1952">Markowitz (1952)</span> transformed portfolio selection into a quantitative science by using expectation (<span class="math inline">\(\boldsymbol{\mu}\)</span>) to measure reward, variance (<span class="math inline">\(\sigma^2\)</span>) to measure risk, and the covariance matrix (<span class="math inline">\(\mathbf{\Sigma}\)</span>) as the structural backbone. This work earned him the 1990 Nobel Prize in Economics.</p>
 </section>
 <section id="b.-formal-optimization-problem-formulation" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="b.-formal-optimization-problem-formulation">b. Formal Optimization Problem Formulation</h4>
@@ -585,7 +566,7 @@ Figure&nbsp;2.3: Đường biên hiệu quả Markowitz, điểm phương sai t�
 <li><strong>Advantages:</strong> Establishes a rigorous mathematical foundation for modern finance and is fast to solve via Quadratic Programming (QP) when the problem is smooth and convex.</li>
 <li><strong>Practical Limitations:</strong>
 <ol type="1">
-<li><strong>“Error Maximizer”:</strong> According to <span class="citation" data-cites="michaud1989">Michaud (<a href="#ref-michaud1989" role="doc-biblioref">1989</a>)</span>, sample covariance matrices <span class="math inline">\(\mathbf{\Sigma}\)</span> and expected return vectors <span class="math inline">\(\boldsymbol{\mu}\)</span> estimated from historical data inevitably contain estimation error. Markowitz optimization tends to concentrate extreme weights on assets with abnormally high historical returns or artificially low variance, causing <em>out-of-sample</em> performance to collapse.</li>
+<li><strong>“Error Maximizer”:</strong> According to <span class="citation" data-cites="michaud1989">Michaud (1989)</span>, sample covariance matrices <span class="math inline">\(\mathbf{\Sigma}\)</span> and expected return vectors <span class="math inline">\(\boldsymbol{\mu}\)</span> estimated from historical data inevitably contain estimation error. Markowitz optimization tends to concentrate extreme weights on assets with abnormally high historical returns or artificially low variance, causing <em>out-of-sample</em> performance to collapse.</li>
 <li><strong>Symmetric Normality Assumption:</strong> Ignores <em>fat tails</em> and <em>negative skewness</em>.</li>
 <li><strong>Failure Under Real-World Non-Convex Constraints (Discrete Non-Convex Constraints):</strong> In practice, investment funds typically impose:
 <ul>
@@ -612,7 +593,7 @@ Figure&nbsp;2.4: Minh họa sự đứt gãy và phi lồi của Đường biên
 <h3 data-number="2.2.2" class="anchored" data-anchor-id="genetic-algorithms-ga-in-portfolio-optimization"><span class="header-section-number">2.2.2</span> Genetic Algorithms (GA) in Portfolio Optimization</h3>
 <section id="a.-why-genetic-algorithms" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="a.-why-genetic-algorithms">a. Why Genetic Algorithms?</h4>
-<p>Invented by <span class="citation" data-cites="holland1975">Holland (<a href="#ref-holland1975" role="doc-biblioref">1975</a>)</span> and popularized by <span class="citation" data-cites="goldberg1989">Goldberg (<a href="#ref-goldberg1989" role="doc-biblioref">1989</a>)</span>, Genetic Algorithms (GA) are guided stochastic search algorithms modeled on Darwinian natural evolution. In portfolio management, GA excels due to three key properties:</p>
+<p>Invented by <span class="citation" data-cites="holland1975">Holland (1975)</span> and popularized by <span class="citation" data-cites="goldberg1989">Goldberg (1989)</span>, Genetic Algorithms (GA) are guided stochastic search algorithms modeled on Darwinian natural evolution. In portfolio management, GA excels due to three key properties:</p>
 <ol type="1">
 <li><strong>Global Optimization Capability, Escaping Local Optima:</strong> Unlike Gradient Descent, which climbs from a single starting point and easily gets trapped in a <em>local optimum</em>, GA initializes a population of candidate solutions in parallel, continuously exchanging information through crossover and using mutation to jump toward the <em>global optimum</em> (<a href="#fig-so-sanh-ga" class="quarto-xref">Figure&nbsp;<span>2.5</span></a>).</li>
 </ol>
@@ -646,9 +627,9 @@ Figure&nbsp;2.5: So sánh cơ chế tìm kiếm giữa thuật toán dựa trên
 <section id="b.-historical-development-and-applications-of-genetic-algorithms" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="b.-historical-development-and-applications-of-genetic-algorithms">b. Historical Development and Applications of Genetic Algorithms</h4>
 <ul>
-<li><strong>1950s–1975:</strong> Evolved from early evolutionary simulations by A.S. Fraser to the breakthrough by Professor John H. <span class="citation" data-cites="holland1975">Holland (<a href="#ref-holland1975" role="doc-biblioref">1975</a>)</span> at the University of Michigan, introducing the <em>crossover</em> operator and <em>Schema Theory</em>.</li>
-<li><strong>1975–1989:</strong> Kenneth De Jong standardized test suites; David E. <span class="citation" data-cites="goldberg1989">Goldberg (<a href="#ref-goldberg1989" role="doc-biblioref">1989</a>)</span> successfully applied GA to gas pipeline control and published the classic textbook that popularized GA worldwide (with major applications in aerospace at General Electric, telecommunications, chip design at Texas Instruments, and the Traveling Salesman Problem).</li>
-<li><strong>1988–Present (Transition into Finance):</strong> Richard J. Bauer and Gunar Liepins (1988/1992) pioneered GA in asset allocation strategies and published <em>Genetic Algorithms and Investment Strategies</em> (<span class="citation" data-cites="bauer1994">Bauer (<a href="#ref-bauer1994" role="doc-biblioref">1994</a>)</span>). Subsequently, Shapcott (1992), <span class="citation" data-cites="chang2000ga">Chang et al. (<a href="#ref-chang2000ga" role="doc-biblioref">2000</a>)</span> and Wilding (2003) applied GA to <em>Index Tracking</em> and Cardinality-constrained portfolio optimization. Empirical tests showed that when selecting <span class="math inline">\(35\)</span> stocks from a <span class="math inline">\(500\)</span>-stock universe, random portfolios averaged a tracking error of <span class="math inline">\(6.12\%\)</span>, whereas GA found a portfolio with only <span class="math inline">\(3.2\%\)</span> tracking error (a random-search probability of just <span class="math inline">\(1/10^{12}\)</span>).</li>
+<li><strong>1950s–1975:</strong> Evolved from early evolutionary simulations by A.S. Fraser to the breakthrough by Professor John H. <span class="citation" data-cites="holland1975">Holland (1975)</span> at the University of Michigan, introducing the <em>crossover</em> operator and <em>Schema Theory</em>.</li>
+<li><strong>1975–1989:</strong> Kenneth De Jong standardized test suites; David E. <span class="citation" data-cites="goldberg1989">Goldberg (1989)</span> successfully applied GA to gas pipeline control and published the classic textbook that popularized GA worldwide (with major applications in aerospace at General Electric, telecommunications, chip design at Texas Instruments, and the Traveling Salesman Problem).</li>
+<li><strong>1988–Present (Transition into Finance):</strong> Richard J. Bauer and Gunar Liepins (1988/1992) pioneered GA in asset allocation strategies and published <em>Genetic Algorithms and Investment Strategies</em> (<span class="citation" data-cites="bauer1994">Bauer (1994)</span>). Subsequently, Shapcott (1992), <span class="citation" data-cites="chang2000ga">Chang et al. (2000)</span> and Wilding (2003) applied GA to <em>Index Tracking</em> and Cardinality-constrained portfolio optimization. Empirical tests showed that when selecting <span class="math inline">\(35\)</span> stocks from a <span class="math inline">\(500\)</span>-stock universe, random portfolios averaged a tracking error of <span class="math inline">\(6.12\%\)</span>, whereas GA found a portfolio with only <span class="math inline">\(3.2\%\)</span> tracking error (a random-search probability of just <span class="math inline">\(1/10^{12}\)</span>).</li>
 </ul>
 </section>
 <section id="c.-detailed-7-step-mechanism-of-ga-in-portfolio-management" class="level4 unnumbered">
@@ -1001,8 +982,8 @@ Figure&nbsp;2.7: Minh họa trực quan quy trình mã hóa nhiễm sắc thể,
 <li><strong>Nature of Quantitative Portfolio Management:</strong> Transforms investment allocation into a mathematical programming problem in <em>Mean–Variance</em> space, optimizing the return–risk trade-off through a closed-loop 5-step process.</li>
 <li><strong>Diversification Effect:</strong> Markowitz diversification completely eliminates idiosyncratic risk as the number of assets grows large (<span class="math inline">\(N \to \infty\)</span>), with portfolio risk converging to the average covariance (systematic risk).</li>
 <li><strong>Performance Evaluation Metrics:</strong> Metrics including <span class="math inline">\(\text{Sharpe}\)</span>, <span class="math inline">\(\text{Treynor}\)</span>, <span class="math inline">\(\text{Jensen's Alpha}\)</span>, <span class="math inline">\(\text{Sortino}\)</span>, and <span class="math inline">\(\text{Maximum Drawdown}\)</span> quantify return generation after adjusting for distinct dimensions of risk.</li>
-<li><strong>The Markowitz Model and Practical Limitations:</strong> <span class="citation" data-cites="markowitz1952">Markowitz (<a href="#ref-markowitz1952" role="doc-biblioref">1952</a>)</span> laid the theoretical foundation of modern finance; solving via Lagrange multipliers or quadratic programming yields a convex optimum, yet it suffers from estimation error sensitivity (<em>Error Maximizer</em>) and fails under discrete, non-convex constraints.</li>
-<li><strong>Genetic Algorithms (GA) and Extended Models:</strong> Modern frameworks (<span class="citation" data-cites="black1992">Black and Litterman (<a href="#ref-black1992" role="doc-biblioref">1992</a>)</span>, Risk Parity) and especially Genetic Algorithms (<span class="citation" data-cites="holland1975">Holland (<a href="#ref-holland1975" role="doc-biblioref">1975</a>)</span>; <span class="citation" data-cites="goldberg1989">Goldberg (<a href="#ref-goldberg1989" role="doc-biblioref">1989</a>)</span>; <span class="citation" data-cites="chang2000ga">Chang et al. (<a href="#ref-chang2000ga" role="doc-biblioref">2000</a>)</span>) provide flexible global search tools for non-convex portfolio optimization with <em>Cardinality</em> constraints, weight thresholds, and discontinuous transaction costs without requiring differentiable objective functions.</li>
+<li><strong>The Markowitz Model and Practical Limitations:</strong> <span class="citation" data-cites="markowitz1952">Markowitz (1952)</span> laid the theoretical foundation of modern finance; solving via Lagrange multipliers or quadratic programming yields a convex optimum, yet it suffers from estimation error sensitivity (<em>Error Maximizer</em>) and fails under discrete, non-convex constraints.</li>
+<li><strong>Genetic Algorithms (GA) and Extended Models:</strong> Modern frameworks (<span class="citation" data-cites="black1992">Black and Litterman (1992)</span>, Risk Parity) and especially Genetic Algorithms (<span class="citation" data-cites="holland1975">Holland (1975)</span>; <span class="citation" data-cites="goldberg1989">Goldberg (1989)</span>; <span class="citation" data-cites="chang2000ga">Chang et al. (2000)</span>) provide flexible global search tools for non-convex portfolio optimization with <em>Cardinality</em> constraints, weight thresholds, and discontinuous transaction costs without requiring differentiable objective functions.</li>
 </ul>
 </section>
 <section id="references" class="level3" data-number="2.4.2">
@@ -1150,7 +1131,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 2:</strong> As the number of equally weighted assets in a portfolio grows very large (<span class="math inline">\(N \to \infty\)</span>), what value does the portfolio variance converge to?
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q2" value="A"> A. Bằng 0.</label> <label style="display:block;"><input type="radio" name="c2q2" value="B"> B. Phương sai bình quân của các tài sản riêng lẻ.</label> <label style="display:block;"><input type="radio" name="c2q2" value="C"> C. Hiệp phương sai bình quân giữa các cặp tài sản (Rủi ro hệ thống).</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q2" value="D"> D. Vô cùng lớn.</label> <button type="button" onclick="checkQuiz('c2q2', 'C', 'Thành phần (1/N)*sigma^2 tiến về 0, chỉ còn lại hiệp phương sai bình quân (rủi ro hệ thống).')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q2" value="A"> A. Zero.</label> <label style="display:block;"><input type="radio" name="c2q2" value="B"> B. The average variance of individual assets.</label> <label style="display:block;"><input type="radio" name="c2q2" value="C"> C. The average covariance between pairs of assets (Systematic risk).</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q2" value="D"> D. Infinity.</label> <button type="button" onclick="checkQuiz('c2q2', 'C', 'Thành phần (1/N)*sigma^2 tiến về 0, chỉ còn lại hiệp phương sai bình quân (rủi ro hệ thống).')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q2-feedback">
 
@@ -1159,7 +1140,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 3:</strong> In Expected Return – Standard Deviation space, the set of portfolios offering the highest expected return for each given level of risk is called the:
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q3" value="A"> A. Đường phân bổ vốn (CAL).</label> <label style="display:block;"><input type="radio" name="c2q3" value="B"> B. Đường thị trường chứng khoán (SML).</label> <label style="display:block;"><input type="radio" name="c2q3" value="C"> C. Đường biên hiệu quả (Efficient Frontier).</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q3" value="D"> D. Đường hồi quy OLS.</label> <button type="button" onclick="checkQuiz('c2q3', 'C', 'Đường biên hiệu quả là phần biên trên của tập danh mục khả thi.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q3" value="A"> A. Capital Allocation Line (CAL).</label> <label style="display:block;"><input type="radio" name="c2q3" value="B"> B. Security Market Line (SML).</label> <label style="display:block;"><input type="radio" name="c2q3" value="C"> C. Efficient Frontier.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q3" value="D"> D. OLS Regression Line.</label> <button type="button" onclick="checkQuiz('c2q3', 'C', 'Đường biên hiệu quả là phần biên trên của tập danh mục khả thi.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q3-feedback">
 
@@ -1168,7 +1149,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 4:</strong> What does the <em>Sharpe Ratio</em> measure for an investment portfolio?
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q4" value="A"> A. Phần bù lợi nhuận vượt trội trên một đơn vị tổng rủi ro (độ lệch chuẩn).</label> <label style="display:block;"><input type="radio" name="c2q4" value="B"> B. Phần bù lợi nhuận trên một đơn vị rủi ro hệ thống Beta.</label> <label style="display:block;"><input type="radio" name="c2q4" value="C"> C. Mức sụt giảm sâu nhất của danh mục.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q4" value="D"> D. Tỷ lệ cổ tức nhận được hàng năm.</label> <button type="button" onclick="checkQuiz('c2q4', 'A', 'SR = (mu_p - R_f) / sigma_p.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q4" value="A"> A. Excess return premium per unit of total risk (standard deviation).</label> <label style="display:block;"><input type="radio" name="c2q4" value="B"> B. Return premium per unit of systematic Beta risk.</label> <label style="display:block;"><input type="radio" name="c2q4" value="C"> C. The deepest drawdown of the portfolio.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q4" value="D"> D. The annual dividend yield received.</label> <button type="button" onclick="checkQuiz('c2q4', 'A', 'SR = (mu_p - R_f) / sigma_p.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q4-feedback">
 
@@ -1177,7 +1158,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 6:</strong> The <em>Tangency</em> Portfolio in the Markowitz model is located at:
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q6" value="A"> A. Điểm có phương sai thấp nhất toàn cầu (GMVP).</label> <label style="display:block;"><input type="radio" name="c2q6" value="B"> B. Điểm tiếp xúc giữa Đường phân bổ vốn (CAL) và Đường biên hiệu quả, có Tỷ số Sharpe cực đại.</label> <label style="display:block;"><input type="radio" name="c2q6" value="C"> C. Điểm có tỷ trọng phân bổ đều vào mọi tài sản.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q6" value="D"> D. Điểm chỉ chứa tài sản phi rủi ro.</label> <button type="button" onclick="checkQuiz('c2q6', 'B', 'Tiếp điểm giữa CAL xuất phát từ R_f và Đường biên hiệu quả có độ dốc (Tỷ số Sharpe) lớn nhất.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q6" value="A"> A. The Global Minimum Variance Portfolio (GMVP).</label> <label style="display:block;"><input type="radio" name="c2q6" value="B"> B. The point of tangency between the Capital Allocation Line (CAL) and the Efficient Frontier, achieving the maximum Sharpe Ratio.</label> <label style="display:block;"><input type="radio" name="c2q6" value="C"> C. The point with equal weights allocated across all assets.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q6" value="D"> D. The point containing only the risk-free asset.</label> <button type="button" onclick="checkQuiz('c2q6', 'B', 'Tiếp điểm giữa CAL xuất phát từ R_f và Đường biên hiệu quả có độ dốc (Tỷ số Sharpe) lớn nhất.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q6-feedback">
 
@@ -1204,7 +1185,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 11:</strong> In GA-based portfolio optimization, each individual (<em>Chromosome</em>) represents:
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q11" value="A"> A. Một mã cổ phiếu riêng lẻ trên sàn.</label> <label style="display:block;"><input type="radio" name="c2q11" value="B"> B. Vectơ tỷ trọng phân bổ vốn vào các tài sản trong danh mục.</label> <label style="display:block;"><input type="radio" name="c2q11" value="C"> C. Mức lợi suất kỳ vọng của thị trường.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q11" value="D"> D. Số lượng phiên giao dịch trong năm.</label> <button type="button" onclick="checkQuiz('c2q11', 'B', 'Mỗi cá thể mã hóa một phương án phân bổ tỷ trọng w = (w_1, ..., w_N).')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q11" value="A"> A. An individual stock listed on the exchange.</label> <label style="display:block;"><input type="radio" name="c2q11" value="B"> B. The vector of capital allocation weights across assets in the portfolio.</label> <label style="display:block;"><input type="radio" name="c2q11" value="C"> C. The expected market return.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q11" value="D"> D. The number of trading sessions in a year.</label> <button type="button" onclick="checkQuiz('c2q11', 'B', 'Mỗi cá thể mã hóa một phương án phân bổ tỷ trọng w = (w_1, ..., w_N).')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q11-feedback">
 
@@ -1213,7 +1194,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 12:</strong> In GA, which operator ensures that the best-performing individuals from the previous generation are not lost during crossover and mutation?
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q12" value="A"> A. Lai ghép số học (Arithmetic Crossover).</label> <label style="display:block;"><input type="radio" name="c2q12" value="B"> B. Chiến lược Bảo tồn Tinh anh (Elitism).</label> <label style="display:block;"><input type="radio" name="c2q12" value="C"> C. Đột biến đảo bit (Bit-flip Mutation).</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q12" value="D"> D. Chọn lọc ngẫu nhiên đồng đều.</label> <button type="button" onclick="checkQuiz('c2q12', 'B', 'Elitism sao chép nguyên vẹn top cá thể tốt nhất sang thế hệ tiếp theo.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q12" value="A"> A. Arithmetic Crossover.</label> <label style="display:block;"><input type="radio" name="c2q12" value="B"> B. Elitism.</label> <label style="display:block;"><input type="radio" name="c2q12" value="C"> C. Bit-flip Mutation.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q12" value="D"> D. Uniform random selection.</label> <button type="button" onclick="checkQuiz('c2q12', 'B', 'Elitism sao chép nguyên vẹn top cá thể tốt nhất sang thế hệ tiếp theo.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q12-feedback">
 
@@ -1231,7 +1212,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 14:</strong> What is the core purpose of the <em>Mutation</em> operator in a Genetic Algorithm?
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q14" value="A"> A. Làm cho mọi cá thể trong quần thể trở nên giống hệt nhau.</label> <label style="display:block;"><input type="radio" name="c2q14" value="B"> B. Duy trì tính đa dạng di truyền và giúp thuật toán thoát khỏi các điểm cực trị địa phương (local optima).</label> <label style="display:block;"><input type="radio" name="c2q14" value="C"> C. Đảm bảo tỷ trọng các cổ phiếu luôn bằng nhau.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q14" value="D"> D. Tăng tốc độ giải phương trình ma trận.</label> <button type="button" onclick="checkQuiz('c2q14', 'B', 'Đột biến tạo ra các biến dị ngẫu nhiên giúp GA nhảy qua rào cản cực trị địa phương.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q14" value="A"> A. To make all individuals in the population identical.</label> <label style="display:block;"><input type="radio" name="c2q14" value="B"> B. To maintain genetic diversity and help the algorithm escape local optima.</label> <label style="display:block;"><input type="radio" name="c2q14" value="C"> C. To ensure all stock weights remain equal.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q14" value="D"> D. To speed up matrix equation solving.</label> <button type="button" onclick="checkQuiz('c2q14', 'B', 'Đột biến tạo ra các biến dị ngẫu nhiên giúp GA nhảy qua rào cản cực trị địa phương.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q14-feedback">
 
@@ -1240,7 +1221,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 15:</strong> To force GA to find portfolios satisfying “Expected return <span class="math inline">\(\ge 1.5\%/\text{month}\)</span>”, quantitative programmers typically use which technique in the Fitness function?
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q15" value="A"> A. Tăng kích thước quần thể lên gấp đôi.</label> <label style="display:block;"><input type="radio" name="c2q15" value="B"> B. Bổ sung Hàm phạt (Penalty Function) trừ điểm thích nghi tương ứng với mức độ vi phạm.</label> <label style="display:block;"><input type="radio" name="c2q15" value="C"> C. Loại bỏ hoàn toàn toán tử lai ghép.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q15" value="D"> D. Đặt lãi suất phi rủi ro bằng 0.</label> <button type="button" onclick="checkQuiz('c2q15', 'B', 'Hàm phạt mềm trừ điểm theo mức độ vi phạm để hướng quần thể về vùng nghiệm hợp lệ.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q15" value="A"> A. Doubling the population size.</label> <label style="display:block;"><input type="radio" name="c2q15" value="B"> B. Adding a Penalty Function that deducts fitness points proportional to the degree of violation.</label> <label style="display:block;"><input type="radio" name="c2q15" value="C"> C. Completely removing the crossover operator.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q15" value="D"> D. Setting the risk-free rate to 0.</label> <button type="button" onclick="checkQuiz('c2q15', 'B', 'Hàm phạt mềm trừ điểm theo mức độ vi phạm để hướng quần thể về vùng nghiệm hợp lệ.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q15-feedback">
 
@@ -1258,7 +1239,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 17:</strong> The concept of <em>Adaptive Probabilities</em> in GA portfolio management refers to:
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q17" value="A"> A. Giữ cố định xác suất lai ghép và đột biến suốt quá trình chạy.</label> <label style="display:block;"><input type="radio" name="c2q17" value="B"> B. Điều chỉnh xác suất theo thời gian: tăng dần áp lực hội tụ (crossover) và giảm dần xác suất tìm kiếm ngẫu nhiên (mutation) khi số thế hệ tăng lên.</label> <label style="display:block;"><input type="radio" name="c2q17" value="C"> C. Chọn xác suất tỷ lệ thuận với giá cổ phiếu.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q17" value="D"> D. Ngừng chạy thuật toán nếu gặp thị trường giảm.</label> <button type="button" onclick="checkQuiz('c2q17', 'B', 'Giúp ưu tiên khám phá ở giai đoạn đầu và khai thác hội tụ sâu ở giai đoạn cuối.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q17" value="A"> A. Keeping crossover and mutation probabilities fixed throughout the run.</label> <label style="display:block;"><input type="radio" name="c2q17" value="B"> B. Adjusting probabilities over time: gradually increasing convergence pressure (crossover) and decreasing random search probability (mutation) as the number of generations increases.</label> <label style="display:block;"><input type="radio" name="c2q17" value="C"> C. Selecting probabilities proportional to stock prices.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q17" value="D"> D. Halting the algorithm if a bear market occurs.</label> <button type="button" onclick="checkQuiz('c2q17', 'B', 'Giúp ưu tiên khám phá ở giai đoạn đầu và khai thác hội tụ sâu ở giai đoạn cuối.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q17-feedback">
 
@@ -1267,7 +1248,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 18:</strong> A portfolio’s Maximum Drawdown (<span class="math inline">\(\text{MDD}\)</span>) of <span class="math inline">\(35\%\)</span> means that:
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q18" value="A"> A. Danh mục lỗ trung bình 35% mỗi năm.</label> <label style="display:block;"><input type="radio" name="c2q18" value="B"> B. Mức sụt giảm giá trị lớn nhất từ đỉnh cao nhất xuống đáy thấp nhất trong giai đoạn quan sát là 35%.</label> <label style="display:block;"><input type="radio" name="c2q18" value="C"> C. Danh mục có 35% xác suất bị phá sản.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q18" value="D"> D. Tỷ lệ cổ phiếu giảm giá chiếm 35% danh mục.</label> <button type="button" onclick="checkQuiz('c2q18', 'B', 'MDD đo lường tổn thất đỉnh-xuống-đáy lớn nhất trước khi tài sản lập đỉnh mới.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q18" value="A"> A. The portfolio loses an average of 35% per year.</label> <label style="display:block;"><input type="radio" name="c2q18" value="B"> B. The largest decline in value from the highest peak to the lowest trough during the observation period is 35%.</label> <label style="display:block;"><input type="radio" name="c2q18" value="C"> C. The portfolio has a 35% probability of bankruptcy.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q18" value="D"> D. Declining stocks account for 35% of the portfolio.</label> <button type="button" onclick="checkQuiz('c2q18', 'B', 'MDD đo lường tổn thất đỉnh-xuống-đáy lớn nhất trước khi tài sản lập đỉnh mới.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q18-feedback">
 
@@ -1285,7 +1266,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 23:</strong> Prior to 1952, the biggest limitation of traditional investment schools was:
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q23" value="A"> A. Quá phụ thuộc vào máy tính.</label> <label style="display:block;"><input type="radio" name="c2q23" value="B"> B. Chỉ định giá từng tài sản riêng lẻ mà bỏ qua mối tương quan giữa chúng.</label> <label style="display:block;"><input type="radio" name="c2q23" value="C"> C. Chỉ giao dịch phái sinh.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q23" value="D"> D. Dùng Giải thuật Di truyền quá nhiều.</label> <button type="button" onclick="checkQuiz('c2q23', 'B', 'Markowitz khắc phục điều này bằng cách đưa ma trận hiệp phương sai vào làm trụ cột.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q23" value="A"> A. Over-reliance on computers.</label> <label style="display:block;"><input type="radio" name="c2q23" value="B"> B. Valuing each asset in isolation while ignoring correlations between them.</label> <label style="display:block;"><input type="radio" name="c2q23" value="C"> C. Trading only derivatives.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q23" value="D"> D. Overusing Genetic Algorithms.</label> <button type="button" onclick="checkQuiz('c2q23', 'B', 'Markowitz khắc phục điều này bằng cách đưa ma trận hiệp phương sai vào làm trụ cột.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q23-feedback">
 
@@ -1312,7 +1293,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 29:</strong> What is the function of <em>Elitism</em> in GA?
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q29" value="A"> A. Xóa bỏ các cá thể tốt nhất.</label> <label style="display:block;"><input type="radio" name="c2q29" value="B"> B. Sao chép trực tiếp các cá thể xuất sắc nhất sang thế hệ mới để không mất nghiệm tốt đã tìm được.</label> <label style="display:block;"><input type="radio" name="c2q29" value="C"> C. Tăng tỷ lệ đột biến lên 100%.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q29" value="D"> D. Cấm lai ghép.</label> <button type="button" onclick="checkQuiz('c2q29', 'B', 'Elitism đảm bảo đường cong Best Fitness luôn đơn điệu không giảm qua các thế hệ.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q29" value="A"> A. Deleting the best individuals.</label> <label style="display:block;"><input type="radio" name="c2q29" value="B"> B. Directly copying the top-performing individuals into the new generation so the good solutions found so far are not lost.</label> <label style="display:block;"><input type="radio" name="c2q29" value="C"> C. Increasing the mutation rate to 100%.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q29" value="D"> D. Prohibiting crossover.</label> <button type="button" onclick="checkQuiz('c2q29', 'B', 'Elitism đảm bảo đường cong Best Fitness luôn đơn điệu không giảm qua các thế hệ.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q29-feedback">
 
@@ -1321,7 +1302,7 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 <div class="qf-exercise">
 <strong>Question 30:</strong> Maximum Drawdown (<span class="math inline">\(\text{MDD}\)</span>) measures:
 <form style="margin: 0.6rem 0;">
-<label style="display:block;"><input type="radio" name="c2q30" value="A"> A. Lợi suất trung bình năm.</label> <label style="display:block;"><input type="radio" name="c2q30" value="B"> B. Mức sụt giảm giá trị lớn nhất từ đỉnh cao nhất xuống đáy thấp nhất trước khi lập đỉnh mới.</label> <label style="display:block;"><input type="radio" name="c2q30" value="C"> C. Độ biến động ngày.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q30" value="D"> D. Chi phí giao dịch.</label> <button type="button" onclick="checkQuiz('c2q30', 'B', 'MDD đo lường tổn thất đỉnh-xuống-đáy lớn nhất của đường cong vốn.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
+<label style="display:block;"><input type="radio" name="c2q30" value="A"> A. Average annual return.</label> <label style="display:block;"><input type="radio" name="c2q30" value="B"> B. The largest decline in value from the highest peak to the lowest trough before reaching a new peak.</label> <label style="display:block;"><input type="radio" name="c2q30" value="C"> C. Daily volatility.</label> <label style="display:block; margin-bottom:0.5rem;"><input type="radio" name="c2q30" value="D"> D. Transaction costs.</label> <button type="button" onclick="checkQuiz('c2q30', 'B', 'MDD đo lường tổn thất đỉnh-xuống-đáy lớn nhất của đường cong vốn.')" style="background:#142A43; color:#fff; border:none; padding:0.35rem 0.85rem; border-radius:4px; cursor:pointer; font-weight:600;">Kiểm tra đáp án</button>
 </form>
 <div id="c2q30-feedback">
 
@@ -1329,38 +1310,6 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 </div>
 
 
-<div id="refs" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-bauer1994" class="csl-entry" role="listitem">
-Bauer, Richard J. 1994. <em>Genetic Algorithms and Investment Strategies</em>. John Wiley &amp; Sons.
-</div>
-<div id="ref-black1992" class="csl-entry" role="listitem">
-Black, Fischer, and Robert Litterman. 1992. <span>“Global Portfolio Optimization.”</span> <em>Financial Analysts Journal</em> 48 (5): 28–43.
-</div>
-<div id="ref-chang2000ga" class="csl-entry" role="listitem">
-Chang, T.-J., N. Meade, J. E. Beasley, and Y. M. Sharaiha. 2000. <span>“Heuristics for Cardinality Constrained Portfolio Optimization.”</span> <em>Computers &amp; Operations Research</em> 27 (13): 1271–302.
-</div>
-<div id="ref-fabozzi2006" class="csl-entry" role="listitem">
-Fabozzi, Frank J., Sergio M. Focardi, and Petter N. Kolm. 2006. <em>Trends in Quantitative Finance</em>. CFA Institute Research Foundation.
-</div>
-<div id="ref-goldberg1989" class="csl-entry" role="listitem">
-Goldberg, David E. 1989. <em>Genetic Algorithms in Search, Optimization, and Machine Learning</em>. Addison-Wesley.
-</div>
-<div id="ref-holland1975" class="csl-entry" role="listitem">
-Holland, John H. 1975. <em>Adaptation in Natural and Artificial Systems</em>. University of Michigan Press.
-</div>
-<div id="ref-markowitz1952" class="csl-entry" role="listitem">
-Markowitz, Harry. 1952. <span>“Portfolio Selection.”</span> <em>The Journal of Finance</em> 7 (1): 77–91.
-</div>
-<div id="ref-michaud1989" class="csl-entry" role="listitem">
-Michaud, Richard O. 1989. <span>“The Markowitz Optimization Enigma: Is <span>‘Optimized’</span> Optimal?”</span> <em>Financial Analysts Journal</em> 45 (1): 31–42.
-</div>
-<div id="ref-reitano2010" class="csl-entry" role="listitem">
-Reitano, Robert R. 2010. <em>Introduction to Quantitative Finance: A Math Tool Kit</em>. MIT Press.
-</div>
-<div id="ref-sharpe1964" class="csl-entry" role="listitem">
-Sharpe, William F. 1964. <span>“Capital Asset Prices: A Theory of Market Equilibrium Under Conditions of Risk.”</span> <em>The Journal of Finance</em> 19 (3): 425–42.
-</div>
-</div>
 </section>
 </section>
 
@@ -1374,41 +1323,19 @@ function isAllowedTarget(target) {
   );
 }
 
-function isSelectionInCode() {
-  const sel = window.getSelection();
-  if (!sel || !sel.anchorNode) return false;
-  const el = sel.anchorNode.nodeType === Node.ELEMENT_NODE
-    ? sel.anchorNode
-    : sel.anchorNode.parentElement;
-  return isAllowedTarget(el);
-}
-
-// 1. Chặn chuột phải trên lý thuyết, nhưng cho phép chuột phải -> Copy trong khung code
+// 1. Chặn chuột phải trên lý thuyết, nhưng cho phép chuột phải -> Copy trong khung code (giữ nguyên)
 document.addEventListener('contextmenu', function (e) {
   if (!isAllowedTarget(e.target)) {
     e.preventDefault();
   }
 });
 
-// 2. Chặn sự kiện copy trên lý thuyết, nhưng cho phép copy code (kể cả bấm nút Copy của Quarto)
-document.addEventListener('copy', function (e) {
-  if (!isAllowedTarget(e.target) && !isSelectionInCode()) {
-    e.preventDefault();
-  }
-});
+// 2. ĐÃ MỞ LẠI copy lý thuyết (đã xóa chặn sự kiện copy và chặn phím tắt c, x, a)
 
-// 3. Chặn phím tắt sao chép/lưu/in trên lý thuyết, nhưng cho phép Ctrl+C / Cmd+C / Ctrl+A trong khung code
+// 3. Chặn phím tắt lưu/xem nguồn/in và DevTools (giữ nguyên)
 document.addEventListener('keydown', function (e) {
   const key = e.key.toLowerCase();
   const isMod = e.ctrlKey || e.metaKey;
-
-  if (isMod && ['c', 'x', 'a'].includes(key)) {
-    if (isAllowedTarget(e.target) || isSelectionInCode()) {
-      return; // Cho phép copy / chọn toàn bộ bên trong khung code hoặc ô nhập mật khẩu
-    }
-    e.preventDefault();
-    alert('Tài liệu học tập chỉ phục vụ mục đích đọc và tương tác trực tuyến trên lớp.');
-  }
 
   if (isMod && ['s', 'u', 'p'].includes(key)) {
     e.preventDefault();
@@ -1420,7 +1347,7 @@ document.addEventListener('keydown', function (e) {
   }
 });
 
-// 4. Hàm mở khóa lời giải chi tiết bằng mật khẩu giảng viên cấp trên lớp
+// 4. Hàm mở khóa lời giải chi tiết bằng mật khẩu giảng viên cấp trên lớp (giữ nguyên)
 function unlockSolution(btn, expectedPass) {
   const container = btn.closest('.qf-solution-lock');
   const input = container.querySelector('input');
@@ -1434,7 +1361,7 @@ function unlockSolution(btn, expectedPass) {
   }
 }
 
-// 5. Hàm kiểm tra đáp án trắc nghiệm tương tác trực tiếp
+// 5. Hàm kiểm tra đáp án trắc nghiệm tương tác trực tiếp (giữ nguyên)
 function checkQuiz(quizId, correctOption, explanation) {
   const selected = document.querySelector(`input[name="${quizId}"]:checked`);
   const feedback = document.getElementById(`${quizId}-feedback`);
@@ -1932,8 +1859,8 @@ function checkQuiz(quizId, correctOption, explanation) {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./chuong-3.html" class="pagination-link" aria-label="Chapter 3: Quantitative Finance in Investing{#sec-chuong-3}">
-        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3: Quantitative Finance in Investing{#sec-chuong-3}</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./chuong-3.html" class="pagination-link" aria-label="Chapter 3: Quantitative Finance in Investing">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3: Quantitative Finance in Investing</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

@@ -213,13 +213,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./chuong-3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3: Quantitative Finance in Investing{#sec-chuong-3}</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3: Quantitative Finance in Investing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./chuong-4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chương 4: Mô phỏng Monte Carlo</span></span></a>
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chapter 4: Monte Carlo Simulation</span></span></a>
   </div>
 </li>
       </ul>
@@ -435,41 +435,19 @@ function isAllowedTarget(target) {
   );
 }
 
-function isSelectionInCode() {
-  const sel = window.getSelection();
-  if (!sel || !sel.anchorNode) return false;
-  const el = sel.anchorNode.nodeType === Node.ELEMENT_NODE
-    ? sel.anchorNode
-    : sel.anchorNode.parentElement;
-  return isAllowedTarget(el);
-}
-
-// 1. Chặn chuột phải trên lý thuyết, nhưng cho phép chuột phải -> Copy trong khung code
+// 1. Chặn chuột phải trên lý thuyết, nhưng cho phép chuột phải -> Copy trong khung code (giữ nguyên)
 document.addEventListener('contextmenu', function (e) {
   if (!isAllowedTarget(e.target)) {
     e.preventDefault();
   }
 });
 
-// 2. Chặn sự kiện copy trên lý thuyết, nhưng cho phép copy code (kể cả bấm nút Copy của Quarto)
-document.addEventListener('copy', function (e) {
-  if (!isAllowedTarget(e.target) && !isSelectionInCode()) {
-    e.preventDefault();
-  }
-});
+// 2. ĐÃ MỞ LẠI copy lý thuyết (đã xóa chặn sự kiện copy và chặn phím tắt c, x, a)
 
-// 3. Chặn phím tắt sao chép/lưu/in trên lý thuyết, nhưng cho phép Ctrl+C / Cmd+C / Ctrl+A trong khung code
+// 3. Chặn phím tắt lưu/xem nguồn/in và DevTools (giữ nguyên)
 document.addEventListener('keydown', function (e) {
   const key = e.key.toLowerCase();
   const isMod = e.ctrlKey || e.metaKey;
-
-  if (isMod && ['c', 'x', 'a'].includes(key)) {
-    if (isAllowedTarget(e.target) || isSelectionInCode()) {
-      return; // Cho phép copy / chọn toàn bộ bên trong khung code hoặc ô nhập mật khẩu
-    }
-    e.preventDefault();
-    alert('Tài liệu học tập chỉ phục vụ mục đích đọc và tương tác trực tuyến trên lớp.');
-  }
 
   if (isMod && ['s', 'u', 'p'].includes(key)) {
     e.preventDefault();
@@ -481,7 +459,7 @@ document.addEventListener('keydown', function (e) {
   }
 });
 
-// 4. Hàm mở khóa lời giải chi tiết bằng mật khẩu giảng viên cấp trên lớp
+// 4. Hàm mở khóa lời giải chi tiết bằng mật khẩu giảng viên cấp trên lớp (giữ nguyên)
 function unlockSolution(btn, expectedPass) {
   const container = btn.closest('.qf-solution-lock');
   const input = container.querySelector('input');
@@ -495,7 +473,7 @@ function unlockSolution(btn, expectedPass) {
   }
 }
 
-// 5. Hàm kiểm tra đáp án trắc nghiệm tương tác trực tiếp
+// 5. Hàm kiểm tra đáp án trắc nghiệm tương tác trực tiếp (giữ nguyên)
 function checkQuiz(quizId, correctOption, explanation) {
   const selected = document.querySelector(`input[name="${quizId}"]:checked`);
   const feedback = document.getElementById(`${quizId}-feedback`);

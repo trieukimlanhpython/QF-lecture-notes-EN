@@ -9,18 +9,6 @@
   --qf-bg-subtle: #f8fafc;
 }
 
-/* Chống bôi đen văn bản & dãn dòng 1.3 toàn trang */
-body {
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-  font-family: 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 1rem;
-  line-height: 1.3;
-  color: #1f2937;
-}
-
 /* ==========================================================================
    2. CANH LỀ TRÁI PHẢI (JUSTIFY) CHO VĂN BẢN, TIÊU ĐỀ & DÃN DÒNG 1.3
    ========================================================================== */
