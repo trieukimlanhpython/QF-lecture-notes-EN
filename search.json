@@ -4,89 +4,89 @@
     "href": "index.html",
     "title": "Quantitative Finance",
     "section": "",
-    "text": "Giới thiệu học phần QF",
+    "text": "Course Introduction",
     "crumbs": [
-      "Giới thiệu học phần QF"
+      "Course Introduction"
     ]
   },
   {
-    "objectID": "index.html#thông-tin-chung-về-học-phần",
-    "href": "index.html#thông-tin-chung-về-học-phần",
+    "objectID": "index.html#general-information",
+    "href": "index.html#general-information",
     "title": "Quantitative Finance",
-    "section": "Thông tin chung về học phần",
-    "text": "Thông tin chung về học phần\n\n\n\n\n\n\n\nThông tin\nChi tiết\n\n\n\n\nTên học phần\nTài chính định lượng (Quantitative Finance)\n\n\nMã số học phần\nFIN702\n\n\nSố tín chỉ\n3 tín chỉ (150 giờ: 45 giờ trên lớp, 0 giờ phòng máy/mô phỏng, 105 giờ tự học & nghiên cứu)\n\n\nTrình độ / Ngành áp dụng\nĐại học — Ngành Tài chính - Ngân hàng\n\n\nKhoa quản lý\nKhoa Tài chính — Trường Đại học Ngân hàng TP.HCM\n\n\nHọc phần trước\nLập trình Python cho phân tích dữ liệu (DAT708) hoặc học phần tương đương\n\n\nHình thức giảng dạy\nTrực tiếp hoặc kết hợp trực tuyến (tỷ lệ trực tuyến không quá 30% tổng thời gian giảng dạy trực tiếp)\n\n\nBan hành kèm theo\nQuyết định số 1497/QĐ-ĐHNH ngày 13/05/2026 của Hiệu trưởng Trường ĐH Ngân hàng TP.HCM",
+    "section": "General Information",
+    "text": "General Information\n\n\n\n\n\n\n\nInformation\nDetails\n\n\n\n\nCourse Name\nQuantitative Finance (Tài chính định lượng)\n\n\nCourse Code\nFIN715\n\n\nNumber of Credits\n3 credits (150 hours: 45 class hours, 0 lab/simulation room hours, 105 self-study & research hours)\n\n\nLevel / Major\nUndergraduate — Finance - Banking\n\n\nFaculty\nFaculty of Finance — Ho Chi Minh University of Banking (HUB)\n\n\nPrerequisite\nPython Programming for Data Analysis (BAF724) or equivalent\n\n\nTeaching Format\nFace-to-face or blended (online teaching shall not exceed 30% of total face-to-face teaching time)\n\n\nIssued Under\nDecision No. 1497/QĐ-ĐHNH dated 13/05/2026 of the Rector of Ho Chi Minh University of Banking",
     "crumbs": [
-      "Giới thiệu học phần QF"
+      "Course Introduction"
     ]
   },
   {
-    "objectID": "index.html#mô-tả-học-phần",
-    "href": "index.html#mô-tả-học-phần",
+    "objectID": "index.html#course-description",
+    "href": "index.html#course-description",
     "title": "Quantitative Finance",
-    "section": "Mô tả học phần",
-    "text": "Mô tả học phần\nHọc phần Tài chính định lượng (FIN702) gồm 4 chương, trang bị cho sinh viên hệ thống kiến thức cơ bản về tài chính định lượng và kỹ năng sử dụng ngôn ngữ lập trình Python để xây dựng các mô hình thuật toán trong tài chính định lượng, bao gồm:\n\nGiải thuật di truyền để tìm kiếm danh mục đầu tư tối ưu;\nXây dựng mô hình dự báo giá cổ phiếu, đo lường độ biến động thị trường và hành vi bầy đàn của nhà đầu tư;\nXây dựng robot giao dịch bán tự động với tần suất thấp;\nLựa chọn danh mục đầu tư tối ưu, mô phỏng Monte Carlo và quyền chọn (options).\n\nTừ đó, sinh viên có thể vận dụng trong hoạt động đầu tư tại bộ phận tự doanh của công ty chứng khoán, bộ phận đầu tư của quỹ đầu tư (đặc biệt là các quỹ đầu tư bị động), các doanh nghiệp khác, cũng như phục vụ cho việc tự đầu tư hoặc tư vấn đầu tư.",
+    "section": "Course Description",
+    "text": "Course Description\nThe course Quantitative Finance (FIN715) consists of 4 chapters, equipping students with basic knowledge of quantitative finance and using the Python programming language to build algorithmic models in quantitative finance, specifically:\n\nGenetic algorithms to find optimal investment portfolios;\nBuilding a stock price prediction model, measuring market volatility, and investor herd behavior;\nBuilding semi-automatic trading robots with low frequency;\nSelecting optimal investment portfolios, Monte Carlo simulation, and options.\n\nFrom there, students can apply these skills in investment activities at the proprietary trading departments of securities companies, investment departments of investment funds (especially passive investment funds), or other businesses, as well as for self-investment or investment consulting.",
     "crumbs": [
-      "Giới thiệu học phần QF"
+      "Course Introduction"
     ]
   },
   {
-    "objectID": "index.html#mục-tiêu-và-chuẩn-đầu-ra-học-phần",
-    "href": "index.html#mục-tiêu-và-chuẩn-đầu-ra-học-phần",
+    "objectID": "index.html#course-objectives-and-learning-outcomes",
+    "href": "index.html#course-objectives-and-learning-outcomes",
     "title": "Quantitative Finance",
-    "section": "Mục tiêu và chuẩn đầu ra học phần",
-    "text": "Mục tiêu và chuẩn đầu ra học phần\nSau khi hoàn thành học phần, sinh viên đạt được các chuẩn đầu ra học phần (CLO) ở mức độ 3 (Áp dụng):\n\n\n\n\n\n\n\n\n\nKý hiệu CLO\nNội dung Chuẩn đầu ra học phần (CLO)\nMục tiêu (CO)\nCĐR CTĐT (PLO)\n\n\n\n\nCLO1\nÁp dụng các vấn đề cơ bản về tài chính định lượng, các mô hình định lượng và ứng dụng định lượng trong tài chính vào thực tiễn.\nCO1\nPLO6 (PI 6.1)\n\n\nCLO2\nTính toán danh mục đầu tư cổ phiếu theo thuật toán di truyền bằng ngôn ngữ lập trình trên R/Python.\nCO2\nPLO7 (PI 7.1)\n\n\nCLO3\nÁp dụng kỹ thuật định lượng để giao dịch cổ phiếu.\nCO2\nPLO7 (PI 7.1)\n\n\nCLO4\nÁp dụng kỹ thuật định lượng để thực hiện mô phỏng Monte Carlo.\nCO3\nPLO8 (PI 8.1)\n\n\nCLO5\nDự đoán rủi ro giá cổ phiếu.\nCO3\nPLO8 (PI 8.2)",
+    "section": "Course Objectives and Learning Outcomes",
+    "text": "Course Objectives and Learning Outcomes\nUpon completing the course, students are expected to achieve the following Course Learning Outcomes (CLOs) at Level 3 (Apply):\n\n\n\n\n\n\n\n\n\nCLO\nCourse Learning Outcome Content\nCO\nPLO / PI\n\n\n\n\nCLO1\nApply fundamental concepts of quantitative finance, quantitative models, and quantitative applications in finance into practice.\nCO1\nPLO6 (PI 6.1)\n\n\nCLO2\nUse programming languages such as R/Python to implement a genetic algorithm for calculating a stock portfolio.\nCO2\nPLO7 (PI 7.1)\n\n\nCLO3\nApply quantitative techniques and Monte Carlo simulations to forecast and trade stocks.\nCO2\nPLO7 (PI 7.2)\n\n\nCLO4\nWrite a report and prepare presentation slides.\nCO3\nPLO8 (PI 8.1)",
     "crumbs": [
-      "Giới thiệu học phần QF"
+      "Course Introduction"
     ]
   },
   {
-    "objectID": "index.html#cấu-trúc-học-liệu-4-chương",
-    "href": "index.html#cấu-trúc-học-liệu-4-chương",
+    "objectID": "index.html#course-structure-4-chapters",
+    "href": "index.html#course-structure-4-chapters",
     "title": "Quantitative Finance",
-    "section": "Cấu trúc học liệu 4 chương",
-    "text": "Cấu trúc học liệu 4 chương\n\nGiới thiệu học phần – Course Introduction: Thông tin chung, mô tả học phần, mục tiêu & chuẩn đầu ra, phương thức đánh giá và hướng dẫn tương tác.\nHướng dẫn cài đặt Python & VS Code – Installation Guide: Các bước cài đặt môi trường Python và VS Code phục vụ thực hành.\nChương 1 (15 giờ) – Giới thiệu về Tài chính định lượng: Khái niệm và lịch sử phát triển; ứng dụng trong đầu tư (đo lường hành vi bầy đàn, độ biến động thị trường, đầu tư thuật toán); quản lý danh mục đầu tư; phái sinh và các lĩnh vực khác (định giá bảo hiểm, định giá chứng khoán, quản trị rủi ro, tài chính doanh nghiệp). (CLO1, CLO5)\nChương 2 (10 giờ) – Tài chính định lượng trong quản lý danh mục đầu tư: Cơ sở lý thuyết về quản lý danh mục đầu tư; sử dụng thuật toán để lựa chọn danh mục tối ưu; thực hành Python xây dựng mô hình tối ưu hóa danh mục bằng giải thuật di truyền. (CLO2)\nChương 3 (10 giờ) – Tài chính định lượng trong lĩnh vực đầu tư: Hệ thống giao dịch thuật toán; các chiến lược giao dịch định lượng; kiểm định chiến lược (backtesting, tính drawdown/maximum drawdown trên Excel và chạy tiêu chí kiểm thử trên Python); giới thiệu hệ thống Robot trading (tự động, bán tự động; tần suất cao, trung bình, thấp). (CLO3, CLO5)\nChương 4 (10 giờ) – Mô phỏng Monte Carlo: Khái niệm, lịch sử, vai trò và ứng dụng của mô phỏng Monte Carlo; phân phối đều và tạo biến ngẫu nhiên; giả lập sự di chuyển của giá cổ phiếu; tính VaR của danh mục đầu tư và thực hành trên Python. (CLO4)",
+    "section": "Course Structure (4 Chapters)",
+    "text": "Course Structure (4 Chapters)\n\nCourse Introduction: General information, course description, objectives & CLOs, assessment methods, and interactive study guidelines.\nInstallation Guide: Step-by-step setup for Python and VS Code environment for practical exercises.\nChapter 1 (15 hours) – Introduction to Quantitative Finance: Concept and history of quantitative finance; applications in investment (measuring herd behavior, market volatility, quantitative/algorithmic investing); portfolio management; derivatives; and other fields (insurance valuation, securities valuation, risk management, corporate finance). (CLO1)\nChapter 2 (10 hours) – Quantitative Finance in Portfolio Management: Theoretical basis of investment portfolio management; using Genetic Algorithms to select optimal investment portfolios; and practice on Python. (CLO2)\nChapter 3 (10 hours) – Quantitative Finance in Investment: Algorithmic trading systems (concepts, history, basic components, development steps, distinguishing two groups of algorithms); quantitative trading strategies; strategy backtesting (concepts, data, types, criteria, Python practice); and Robot trading systems (automatic/semi-automatic; high, medium, and low frequency trading). (CLO3)\nChapter 4 (10 hours) – Monte Carlo Simulation: Importance of Monte Carlo simulation (concept, history, role, application); Monte Carlo method (uniform distribution, random variable generation, estimating Pi value, simulating stock price movements, calculating options contract prices, calculating portfolio VaR); and practice on Python. (CLO3)",
     "crumbs": [
-      "Giới thiệu học phần QF"
+      "Course Introduction"
     ]
   },
   {
-    "objectID": "index.html#phương-thức-đánh-giá-học-phần",
-    "href": "index.html#phương-thức-đánh-giá-học-phần",
+    "objectID": "index.html#course-assessment-methods",
+    "href": "index.html#course-assessment-methods",
     "title": "Quantitative Finance",
-    "section": "Phương thức đánh giá học phần",
-    "text": "Phương thức đánh giá học phần\n\n\n\n\n\n\n\n\n\n\nLoại hình\nPhương pháp đánh giá\nTrọng số\nHình thức & Phạm vi\nCLO đánh giá\n\n\n\n\n1. Đánh giá quá trình\n1.1. Chuyên cần\n10%\nĐiểm danh sự hiện diện tại mỗi buổi học trên lớp.\n—\n\n\n\n1.2. Đánh giá quá trình 1\n20%\nTự luận (không sử dụng tài liệu), sau khi kết thúc Chương 3 (nội dung Chương 1 & Chương 3).\nCLO1, CLO3, CLO5\n\n\n\n1.3. Đánh giá quá trình 2\n20%\nBài luận kết hợp thuyết trình nhóm (từ buổi thứ 2; nộp tiểu luận tổng hợp vào buổi cuối).\nCLO2\n\n\n2. Đánh giá cuối kỳ\n2.1. Bài đánh giá cuối kỳ\n50%\nTrắc nghiệm khách quan (50 câu / 60 phút, không sử dụng tài liệu), phạm vi từ Chương 1 đến Chương 4.\nCLO1–CLO5",
+    "section": "Course Assessment Methods",
+    "text": "Course Assessment Methods\n\n\n\n\n\n\n\n\n\n\nComponent\nAssessment Method\nWeight\nFormat & Scope\nCLOs Assessed\n\n\n\n\n1. Process Assessment\n1.1. Class Participation\n10%\nAttendance taken once per class session throughout the course.\n—\n\n\n\n1.2. Process Assessment 1\n20%\nMultiple-choice test (45 questions / 60 minutes, closed-book), after Chapter 3 (covering Chapters 1–3).\nCLO1, CLO2, CLO3\n\n\n\n1.3. Process Assessment 2\n20%\nGroup essay & presentation (groups of 4–6 students), after Chapter 4 (Monte Carlo, Genetic Algorithm, or semi-automatic trading system in Python).\nCLO4\n\n\n2. Final Assessment\n2.1. Final Exam\n50%\nMultiple-choice test (50 questions / 60 minutes, closed-book), covering Chapters 1–4.\nCLO1, CLO2, CLO3",
     "crumbs": [
-      "Giới thiệu học phần QF"
+      "Course Introduction"
     ]
   },
   {
-    "objectID": "index.html#tài-liệu-học-tập",
-    "href": "index.html#tài-liệu-học-tập",
+    "objectID": "index.html#course-materials",
+    "href": "index.html#course-materials",
     "title": "Quantitative Finance",
-    "section": "Tài liệu học tập",
-    "text": "Tài liệu học tập\nTài liệu bắt buộc:\n\nMauricio Garita (2021). Applied Quantitative Finance. Palgrave Macmillan.\nMaria Cristina Mariani & Ionut Florescu (2020). Quantitative Finance. John Wiley & Sons.\n\nTài liệu tham khảo:\n\nStephen Blyth (2014). An Introduction to Quantitative Finance. Oxford University Press.\nHayden Van Der Post (2024). Pythonic Quant: A Comprehensive Guide to Python in Finance.",
+    "section": "Course Materials",
+    "text": "Course Materials\nTextbooks:\n\nMauricio Garita (2021). Applied Quantitative Finance. Palgrave Macmillan.\nMaria Cristina Mariani & Ionut Florescu (2020). Quantitative Finance. John Wiley & Sons.\n\nReferences:\n\nStephen Blyth (2014). An Introduction to Quantitative Finance. Oxford University Press.\nHayden Van Der Post (2024). Pythonic Quant: A Comprehensive Guide to Python in Finance.",
     "crumbs": [
-      "Giới thiệu học phần QF"
+      "Course Introduction"
     ]
   },
   {
-    "objectID": "index.html#tiện-ích-học-tập-tích-hợp",
-    "href": "index.html#tiện-ích-học-tập-tích-hợp",
+    "objectID": "index.html#integrated-learning-features",
+    "href": "index.html#integrated-learning-features",
     "title": "Quantitative Finance",
-    "section": "Tiện ích học tập tích hợp",
-    "text": "Tiện ích học tập tích hợp\n\n\n🔍 Tìm kiếm bài giảng Tra cứu nhanh định nghĩa, công thức toán học và thuật ngữ song ngữ Việt – Anh ngay trên thanh công cụ bên trái.\n\n\n📈 Đồ thị & Sơ đồ trực quan Hệ thống sơ đồ tư duy tài chính và biểu đồ mô phỏng kết quả định lượng tối ưu hóa hiển thị trên cả máy tính và điện thoại.\n\n\n💻 Thực hành Python & Excel Tích hợp sẵn mã nguồn chuẩn hóa kèm liên kết mở trực tiếp trên Google Colab và hướng dẫn Excel để thực hành.\n\n\n📝 Quiz & Bài tập phân cấp Hệ thống câu hỏi tự đánh giá theo thang Bloom với cơ chế mở Gợi ý từng bước và kiểm tra đáp án tức thì.",
+    "section": "Integrated Learning Features",
+    "text": "Integrated Learning Features\n\n\n🔍 Lecture Search Quickly look up definitions, mathematical formulas, and key quantitative finance terms from the left navigation bar.\n\n\n📈 Visual Diagrams & Charts Financial flowcharts and simulation charts optimized for both desktop and mobile screens.\n\n\n💻 Python & Excel Practice Standardized source code with direct links to Open in Colab and step-by-step practical guides.\n\n\n📝 Questions, Exercises & Quizzes Self-assessment questions, exercises and quizzes, featuring step-by-step hints and instant answer checking.",
     "crumbs": [
-      "Giới thiệu học phần QF"
+      "Course Introduction"
     ]
   },
   {
-    "objectID": "index.html#phương-thức-tương-tác-theo-3-nhóm-nội-dung",
-    "href": "index.html#phương-thức-tương-tác-theo-3-nhóm-nội-dung",
+    "objectID": "index.html#interactive-study-mode-3-content-groups",
+    "href": "index.html#interactive-study-mode-3-content-groups",
     "title": "Quantitative Finance",
-    "section": "Phương thức tương tác theo 3 nhóm nội dung",
-    "text": "Phương thức tương tác theo 3 nhóm nội dung\nĐể đảm bảo hiệu quả tự học và tính chủ động trên giảng đường, toàn bộ nội dung trong giáo trình được tổ chức theo 3 hình thức tương tác chuyên biệt:\n\n\n\n\n\n\n\n\nLoại nội dung\nCách thức tương tác trên Website\nQuy định khai thác\n\n\n\n\n1. Lý thuyết và Công thức\nĐọc trực tiếp trên website với mục lục điều hướng 2 bên, công thức \\(\\LaTeX\\) sắc nét và ví dụ minh họa trực quan.\nChỉ xem trực tuyến, không hỗ trợ tải tệp hay in ấn.\n\n\n2. Thực hành Python\nĐọc cấu trúc thuật toán trên web và nhấn nút Open in Colab để chạy thử nghiệm, thay đổi tham số trên môi trường đám mây.\nSinh viên tạo bản sao trên Google Drive cá nhân để thực hành và nộp bài.\n\n\n3. Câu hỏi, Bài tập và Trắc nghiệm\nMột số bài tự giải, mở hộp Gợi ý khi gặp vướng mắc, và kiểm tra kết quả ngay trên web.\nTrắc nghiệm chấm điểm tự động; Lời giải chi tiết bài tự luận chỉ mở khóa bằng mã giảng viên cấp trên lớp.",
+    "section": "Interactive Study Mode (3 Content Groups)",
+    "text": "Interactive Study Mode (3 Content Groups)\nTo support active learning both in class and during self-study, all materials on this website are organized into three interactive modes:\n\n\n\n\n\n\n\n\nContent Type\nHow to Interact on the Website\nUsage Policy\n\n\n\n\n1. Theory & Formulas\nRead directly online with dual-side navigation, crisp \\(\\LaTeX\\) equations, and visual examples.\nOnline viewing only; downloading and printing are disabled.\n\n\n2. Python Practice\nReview algorithmic structures on the web and click Open in Colab to run and tweak parameters in the cloud.\nSave a personal copy to your Google Drive for practice and submission.\n\n\n3. Questions, Exercises & Quizzes\nSolve practice exercises directly, expand Hint boxes when needed, and check quiz answers immediately.\nQuizzes are auto-graded; Detailed Solutions for essay/coding problems unlock only with the passcode provided by the lecturer in class.",
     "crumbs": [
-      "Giới thiệu học phần QF"
+      "Course Introduction"
     ]
   },
   {
