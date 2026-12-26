@@ -372,3 +372,43 @@ pre, code, .sourceCode, div.sourceCode {
   -ms-user-select: text !important;
   user-select: text !important;
 }
+
+/* 1. Canh giữa toàn bộ nội dung trong banner */
+.qf-hero-banner {
+  text-align: center !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 2. Xóa nền trắng, viền, bóng mờ của khung .qf-icon cũ */
+.qf-hero-banner .qf-icon {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 auto 0.75rem auto !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+/* 3. Giữ logo trong suốt và chỉnh kích thước cân đối */
+.qf-hero-banner .qf-icon img,
+.qf-hero-banner img.qf-logo {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  max-width: 50px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* 4. Canh giữa riêng dòng tagline dưới cùng */
+.qf-hero-banner .qf-tagline {
+  text-align: center !important;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
