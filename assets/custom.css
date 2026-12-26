@@ -414,3 +414,21 @@ main.content .qf-hero-banner p {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* Tự động giãn độ rộng cột theo lượng chữ thực tế trong ô */
+main.content table {
+  table-layout: auto !important;
+  width: 100% !important;
+}
+
+main.content table col {
+  width: auto !important;
+}
+
+/* Cho phép chữ tự xuống dòng mượt, tránh tràn ngang */
+main.content table th,
+main.content table td {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  vertical-align: top;
+}
