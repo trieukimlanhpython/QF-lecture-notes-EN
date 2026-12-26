@@ -399,14 +399,16 @@ pre, code, .sourceCode, div.sourceCode {
   background: transparent !important;
   border: none !important;
   box-shadow: none !important;
-  max-width: 50px;
+  max-width: 90px;
   height: auto;
   display: block;
   margin: 0 auto;
 }
 
-/* 4. Canh giữa riêng dòng tagline dưới cùng */
-.qf-hero-banner .qf-tagline {
+/* 4. Canh giữa riêng dòng tagline dưới cùng (ghi đè main.content p) */
+.qf-hero-banner .qf-tagline,
+.qf-hero-banner .qf-tagline p,
+main.content .qf-hero-banner p {
   text-align: center !important;
   width: 100%;
   margin-left: auto;
