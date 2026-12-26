@@ -62,7 +62,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -251,16 +270,16 @@ window.Quarto = {
   <li><a href="#sec-4-2-6" id="toc-sec-4-2-6" class="nav-link" data-scroll-target="#sec-4-2-6"><span class="header-section-number">4.2.6</span> Advantages of Monte Carlo Simulation</a></li>
   </ul></li>
   <li><a href="#sec-4-3" id="toc-sec-4-3" class="nav-link" data-scroll-target="#sec-4-3"><span class="header-section-number">4.3</span> Python Practice</a></li>
-  <li><a href="#sec-4-4" id="toc-sec-4-4" class="nav-link" data-scroll-target="#sec-4-4"><span class="header-section-number">4.4</span> Chapter Summary and References</a>
+  <li><a href="#sec-4-4" id="toc-sec-4-4" class="nav-link" data-scroll-target="#sec-4-4"><span class="header-section-number">4.4</span> Chapter Summary</a>
   <ul class="collapse">
-  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">4.4.1</span> Summary</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">4.4.2</span> References</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">4.4.1</span> References</a></li>
   </ul></li>
-  <li><a href="#sec-4-5" id="toc-sec-4-5" class="nav-link" data-scroll-target="#sec-4-5"><span class="header-section-number">4.5</span> End-of-Chapter Review and Assessment System</a>
+  <li><a href="#sec-4-5" id="toc-sec-4-5" class="nav-link" data-scroll-target="#sec-4-5"><span class="header-section-number">4.5</span> Review: Questions and Quizzes</a>
   <ul class="collapse">
   <li><a href="#sec-4-5-1" id="toc-sec-4-5-1" class="nav-link" data-scroll-target="#sec-4-5-1"><span class="header-section-number">4.5.1</span> Questions</a></li>
-  <li><a href="#sec-4-5-2" id="toc-sec-4-5-2" class="nav-link" data-scroll-target="#sec-4-5-2"><span class="header-section-number">4.5.2</span> Online Review Multiple Choices Test</a></li>
+  <li><a href="#sec-4-5-2" id="toc-sec-4-5-2" class="nav-link" data-scroll-target="#sec-4-5-2"><span class="header-section-number">4.5.2</span> Quizzes</a></li>
   </ul></li>
+  <li><a href="#sec-4-6" id="toc-sec-4-6" class="nav-link" data-scroll-target="#sec-4-6"><span class="header-section-number">4.6</span> References</a></li>
   </ul>
 </nav>
     </div>
@@ -293,7 +312,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Last modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">25/12/2026</p>
+      <p class="date-modified">26/12/2026</p>
     </div>
   </div>
     
@@ -333,15 +352,15 @@ window.Quarto = {
 <p>Beyond this core definition, specialized literature systematizes several important concepts and variants:</p>
 <ul>
 <li><strong>The “Probability–Volume Analogy” (Glasserman):</strong> In measure-theoretic geometry, the probability of an event is the “volume” (measure) of the set of favorable outcomes divided by the total volume of the sample space. The Monte Carlo method uses this identity in reverse: to compute a complex integral (i.e., a “volume”), it reformulates the integral as a probability or expectation problem solved via random sampling.</li>
-<li><strong>Monte Carlo as a Stochastic Process (<span class="citation" data-cites="kalos2008">Kalos and Whitlock (2008)</span>):</strong> Not every random number generation task (such as generating synthetic test data for software or video games) constitutes Monte Carlo. A method is only called Monte Carlo when it deliberately uses random numbers within a structured calculation of a stochastic process to produce quantitative numerical results.</li>
+<li><strong>Monte Carlo as a Stochastic Process (<span class="citation" data-cites="kalos2008">Kalos and Whitlock (<a href="#ref-kalos2008" role="doc-biblioref">2008</a>)</span>):</strong> Not every random number generation task (such as generating synthetic test data for software or video games) constitutes Monte Carlo. A method is only called Monte Carlo when it deliberately uses random numbers within a structured calculation of a stochastic process to produce quantitative numerical results.</li>
 <li><strong>Crude / Standard Monte Carlo:</strong> The most basic form: drawing completely random and independent (i.i.d.) samples on the unit hypercube <span class="math inline">\([0, 1)^d\)</span> and taking the arithmetic mean to approximate the expectation <span class="math inline">\(\mathbb{E}[g(X)]\)</span>.</li>
 <li><strong>Quasi-Monte Carlo (QMC) and Randomized QMC (RQMC):</strong> Instead of pseudorandom numbers, QMC uses deterministic <em>low-discrepancy sequences</em> (such as Sobol or Halton sequences) to cover the sample space evenly, accelerating convergence from <span class="math inline">\(O(1/\sqrt{N})\)</span> to nearly <span class="math inline">\(O(1/N)\)</span> for smooth functions. However, because deterministic points do not yield a statistical standard error, randomly shifting these sequences produces <em>Randomized QMC</em> (RQMC) preserving fast convergence while enabling confidence interval estimation.</li>
 <li><strong>Hybrid Monte Carlo:</strong> Combines both worlds: using low-discrepancy sequences (QMC) for the first most important dimensions/variables and pseudorandom numbers (traditional MC) for the remaining dimensions, mitigating QMC quality degradation when dimensionality <span class="math inline">\(d\)</span> is very large.</li>
 <li><strong>Markov Chain Monte Carlo (MCMC):</strong> Instead of direct independent sampling, MCMC constructs a Markov chain (where the next state <span class="math inline">\(s_t\)</span> depends only on the current state <span class="math inline">\(s_{t-1}\)</span>, e.g., Metropolis–Hastings or Gibbs Sampler) to converge to a complex posterior distribution. In finance, MCMC is particularly useful for estimating multidimensional stochastic volatility models and forecasting <span class="math inline">\(\text{VaR}\)</span> distributions.</li>
 <li><strong>Specialized Variants in Financial Engineering:</strong>
 <ul>
-<li><em>Multilevel Monte Carlo (MLMC – <span class="citation" data-cites="giles2008">Giles (2008)</span>):</em> Combines simulation paths across multiple time-step sizes <span class="math inline">\(\Delta t\)</span> from coarse to fine to dramatically reduce computational cost when solving stochastic differential equations (SDEs).</li>
-<li><em>Least-Squares Monte Carlo (LSM – <span class="citation" data-cites="longstaff2001">Longstaff and Schwartz (2001)</span>):</em> Combines forward path simulation with backward least-squares regression to price American/Bermudan options with early-exercise features.</li>
+<li><em>Multilevel Monte Carlo (MLMC – <span class="citation" data-cites="giles2008">Giles (<a href="#ref-giles2008" role="doc-biblioref">2008</a>)</span>):</em> Combines simulation paths across multiple time-step sizes <span class="math inline">\(\Delta t\)</span> from coarse to fine to dramatically reduce computational cost when solving stochastic differential equations (SDEs).</li>
+<li><em>Least-Squares Monte Carlo (LSM – <span class="citation" data-cites="longstaff2001">Longstaff and Schwartz (<a href="#ref-longstaff2001" role="doc-biblioref">2001</a>)</span>):</em> Combines forward path simulation with backward least-squares regression to price American/Bermudan options with early-exercise features.</li>
 <li><em>Weighted Monte Carlo (Avellaneda et al.):</em> Calibrates the weights of simulated scenarios to match the exact market prices of benchmark derivatives.</li>
 <li><em>Quantum Monte Carlo:</em> Applies quantum algorithms to achieve exponential speedup when simulating millions of scenarios for CVA, PFE, and VaR calculations.</li>
 </ul></li>
@@ -388,7 +407,7 @@ Figure&nbsp;4.1: Tiến trình lịch sử phát triển của mô phỏng Monte
 </figure>
 </div>
 <blockquote class="blockquote">
-<p><strong>Intuition:</strong> Imagine wanting to calculate <span class="math inline">\(\pi\)</span> without remembering the formula: you draw a square of side <span class="math inline">\(2\)</span> (area <span class="math inline">\(4\)</span>) and an inscribed circle of radius <span class="math inline">\(1\)</span> (area <span class="math inline">\(\pi\)</span>). If you throw darts completely at random into the square <span class="math inline">\(N\)</span> times and count how many land inside the circle, the hit ratio approximates <span class="math inline">\(\pi/4\)</span>. However, to be accurate to 6 decimal places, you would need roughly <span class="math inline">\(10^{12}\)</span> throws—which is why the method is slow yet extraordinarily versatile. In 1977, financial mathematician <span class="citation" data-cites="boyle1977">Boyle (1977)</span> realized that an option’s price is simply the present value of its expected future payoff; instead of solving complex partial differential equations (PDEs), one can simply have a computer generate tens of thousands of future stock price scenarios, average the option payoffs, and discount back to the present.</p>
+<p><strong>Intuition:</strong> Imagine wanting to calculate <span class="math inline">\(\pi\)</span> without remembering the formula: you draw a square of side <span class="math inline">\(2\)</span> (area <span class="math inline">\(4\)</span>) and an inscribed circle of radius <span class="math inline">\(1\)</span> (area <span class="math inline">\(\pi\)</span>). If you throw darts completely at random into the square <span class="math inline">\(N\)</span> times and count how many land inside the circle, the hit ratio approximates <span class="math inline">\(\pi/4\)</span>. However, to be accurate to 6 decimal places, you would need roughly <span class="math inline">\(10^{12}\)</span> throws—which is why the method is slow yet extraordinarily versatile. In 1977, financial mathematician <span class="citation" data-cites="boyle1977">Boyle (<a href="#ref-boyle1977" role="doc-biblioref">1977</a>)</span> realized that an option’s price is simply the present value of its expected future payoff; instead of solving complex partial differential equations (PDEs), one can simply have a computer generate tens of thousands of future stock price scenarios, average the option payoffs, and discount back to the present.</p>
 </blockquote>
 <p>Key milestones are systematized in <a href="#tbl-lich-su-mc" class="quarto-xref">Table&nbsp;<span>4.1</span></a>:</p>
 <div id="tbl-lich-su-mc" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -433,7 +452,7 @@ Table&nbsp;4.1: Historical evolution of Monte Carlo simulation from physics to f
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>1990s–Present</strong></td>
-<td style="text-align: left;"><span class="citation" data-cites="barrett1992">Barrett et al. (1992)</span>, <span class="citation" data-cites="joy1996">Joy et al. (1996)</span>, <span class="citation" data-cites="longstaff2001">Longstaff and Schwartz (2001)</span>, <span class="citation" data-cites="giles2008">Giles (2008)</span></td>
+<td style="text-align: left;"><span class="citation" data-cites="barrett1992">Barrett et al. (<a href="#ref-barrett1992" role="doc-biblioref">1992</a>)</span>, <span class="citation" data-cites="joy1996">Joy et al. (<a href="#ref-joy1996" role="doc-biblioref">1996</a>)</span>, <span class="citation" data-cites="longstaff2001">Longstaff and Schwartz (<a href="#ref-longstaff2001" role="doc-biblioref">2001</a>)</span>, <span class="citation" data-cites="giles2008">Giles (<a href="#ref-giles2008" role="doc-biblioref">2008</a>)</span></td>
 <td style="text-align: left;">Developed Quasi-Monte Carlo with low-discrepancy sequences (Sobol, Halton, Faure) to accelerate convergence; the Longstaff–Schwartz (LSM) algorithm for pricing American options via least-squares regression; and Multilevel Monte Carlo to cut computational cost.</td>
 </tr>
 </tbody>
@@ -636,7 +655,7 @@ Figure&nbsp;4.6: Chu trình 5 bước khép kín vận hành mô phỏng Monte C
 <h3 data-number="4.2.4" class="anchored" data-anchor-id="sec-4-2-4"><span class="header-section-number">4.2.4</span> Simulating Stock Price Movements</h3>
 <section id="a.-geometric-brownian-motion-gbm-model" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="a.-geometric-brownian-motion-gbm-model">a. Geometric Brownian Motion (GBM) Model</h4>
-<p>Proposed by Paul <span class="citation" data-cites="samuelson1965">Samuelson (1965)</span> to ensure stock prices remain strictly positive and serving as the foundation of the Black–Scholes model, continuous-time stock price dynamics <span class="math inline">\(S_t\)</span> are described by the stochastic differential equation (SDE): <span class="math display">\[dS_t = \mu S_t\,dt + \sigma S_t\,dW_t \quad \Longleftrightarrow \quad \frac{dS_t}{S_t} = \underbrace{\mu\,dt}_{\text{Expected drift}} + \underbrace{\sigma\,dW_t}_{\text{Random noise}}\]</span></p>
+<p>Proposed by Paul <span class="citation" data-cites="samuelson1965">Samuelson (<a href="#ref-samuelson1965" role="doc-biblioref">1965</a>)</span> to ensure stock prices remain strictly positive and serving as the foundation of the Black–Scholes model, continuous-time stock price dynamics <span class="math inline">\(S_t\)</span> are described by the stochastic differential equation (SDE): <span class="math display">\[dS_t = \mu S_t\,dt + \sigma S_t\,dW_t \quad \Longleftrightarrow \quad \frac{dS_t}{S_t} = \underbrace{\mu\,dt}_{\text{Expected drift}} + \underbrace{\sigma\,dW_t}_{\text{Random noise}}\]</span></p>
 <ul>
 <li><span class="math inline">\(\mu\)</span>: annualized expected return (<em>drift</em> — in risk-neutral derivatives pricing <span class="math inline">\(\mathbb{Q}\)</span>, <span class="math inline">\(\mu\)</span> is replaced by the risk-free rate <span class="math inline">\(r\)</span>).</li>
 <li><span class="math inline">\(\sigma\)</span>: annualized <em>volatility</em>.</li>
@@ -984,18 +1003,15 @@ Figure&nbsp;4.8: Quy trình 5 bước ước lượng VaR và CVaR danh mục đ
 <hr>
 </section>
 <section id="sec-4-4" class="level2" data-number="4.4">
-<h2 data-number="4.4" class="anchored" data-anchor-id="sec-4-4"><span class="header-section-number">4.4</span> Chapter Summary and References</h2>
-<section id="summary" class="level3" data-number="4.4.1">
-<h3 data-number="4.4.1" class="anchored" data-anchor-id="summary"><span class="header-section-number">4.4.1</span> Summary</h3>
+<h2 data-number="4.4" class="anchored" data-anchor-id="sec-4-4"><span class="header-section-number">4.4</span> Chapter Summary</h2>
 <ul>
 <li><strong>Nature and Convergence Foundations::</strong> Monte Carlo simulation uses repeated random trials grounded in the Law of Large Numbers (LLN) and Central Limit Theorem (CLT) to estimate expectations, multidimensional integrals, and risk distributions with <span class="math inline">\(O(1/\sqrt{N})\)</span> convergence independent of dimensionality <span class="math inline">\(d\)</span>.</li>
 <li><strong>Random Number Generation and Distribution Transformations:</strong> Random generation starts from uniform pseudorandom sequences <span class="math inline">\(U(0, 1)\)</span> (such as LCG or Mersenne Twister) and transforms them into target distributions via Inverse Transform, Box–Muller, Marsaglia Polar, or Acceptance–Rejection methods.</li>
 <li><strong>Simulating Stock Prices under GBM:</strong> Can be implemented via Euler–Maruyama discretization or the exact Lognormal analytical solution (incorporating the <span class="math inline">\(-\frac{1}{2}\sigma^2\)</span> Itô correction term to eliminate time-step discretization error and guarantee strictly positive prices).</li>
 <li><strong>Multi-Asset Portfolio Risk Management:</strong> Computing multi-asset portfolio <span class="math inline">\(\text{VaR}\)</span> and <span class="math inline">\(\text{CVaR}\)</span> via Monte Carlo uses Cholesky Decomposition (<span class="math inline">\(\mathbf{\Sigma} = \mathbf{L}\mathbf{L}^T\)</span>) to reproduce asset correlation structures, then extracts loss quantiles at <span class="math inline">\(95\%\)</span> or <span class="math inline">\(99\%\)</span> confidence levels.</li>
 </ul>
-</section>
-<section id="references" class="level3" data-number="4.4.2">
-<h3 data-number="4.4.2" class="anchored" data-anchor-id="references"><span class="header-section-number">4.4.2</span> References</h3>
+<section id="references" class="level3" data-number="4.4.1">
+<h3 data-number="4.4.1" class="anchored" data-anchor-id="references"><span class="header-section-number">4.4.1</span> References</h3>
 <ol type="1">
 <li>Barrett, J. W., Moore, G., &amp; Müller, S. (1992). Quasi-Monte Carlo methods in finance.</li>
 <li>Boyle, P. P. (1977). Options: A Monte Carlo approach. <em>Journal of Financial Economics</em>, 4(3), 323–338.</li>
@@ -1018,7 +1034,7 @@ Figure&nbsp;4.8: Quy trình 5 bước ước lượng VaR và CVaR danh mục đ
 </section>
 </section>
 <section id="sec-4-5" class="level2" data-number="4.5">
-<h2 data-number="4.5" class="anchored" data-anchor-id="sec-4-5"><span class="header-section-number">4.5</span> End-of-Chapter Review and Assessment System</h2>
+<h2 data-number="4.5" class="anchored" data-anchor-id="sec-4-5"><span class="header-section-number">4.5</span> Review: Questions and Quizzes</h2>
 <section id="sec-4-5-1" class="level3" data-number="4.5.1">
 <h3 data-number="4.5.1" class="anchored" data-anchor-id="sec-4-5-1"><span class="header-section-number">4.5.1</span> Questions</h3>
 <div class="qf-exercise">
@@ -1062,7 +1078,7 @@ Figure&nbsp;4.8: Quy trình 5 bước ước lượng VaR và CVaR danh mục đ
 <hr>
 </section>
 <section id="sec-4-5-2" class="level3" data-number="4.5.2">
-<h3 data-number="4.5.2" class="anchored" data-anchor-id="sec-4-5-2"><span class="header-section-number">4.5.2</span> Online Review Multiple Choices Test</h3>
+<h3 data-number="4.5.2" class="anchored" data-anchor-id="sec-4-5-2"><span class="header-section-number">4.5.2</span> Quizzes</h3>
 <p><em>(Students select an answer and click <strong>“Kiểm tra đáp án”</strong> for immediate feedback on the webpage).</em></p>
 <div class="qf-exercise">
 <strong>Question 1:</strong> After which famous place was the name “Monte Carlo” coined?
@@ -1154,9 +1170,35 @@ Figure&nbsp;4.8: Quy trình 5 bước ước lượng VaR và CVaR danh mục đ
 
 </div>
 </div>
-
-
 </section>
+</section>
+<section id="sec-4-6" class="level2" data-number="4.6">
+<h2 data-number="4.6" class="anchored" data-anchor-id="sec-4-6"><span class="header-section-number">4.6</span> References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-barrett1992" class="csl-entry" role="listitem">
+Barrett, J. W., G. Moore, and S. Müller. 1992. <em>Quasi-Monte Carlo Methods in Finance</em>.
+</div>
+<div id="ref-boyle1977" class="csl-entry" role="listitem">
+Boyle, Phelim P. 1977. <span>“Options: A Monte Carlo Approach.”</span> <em>Journal of Financial Economics</em> 4 (3): 323–38.
+</div>
+<div id="ref-giles2008" class="csl-entry" role="listitem">
+Giles, Michael B. 2008. <span>“Multilevel Monte Carlo Path Simulation.”</span> <em>Operations Research</em> 56 (3): 607–17.
+</div>
+<div id="ref-joy1996" class="csl-entry" role="listitem">
+Joy, Corwin, Phelim P. Boyle, and Ken Seng Tan. 1996. <span>“Quasi-Monte Carlo Methods in Numerical Finance.”</span> <em>Management Science</em> 42 (6): 926–38.
+</div>
+<div id="ref-kalos2008" class="csl-entry" role="listitem">
+Kalos, Malvin H., and Paula A. Whitlock. 2008. <em>Monte Carlo Methods</em>. 2nd ed. Wiley-VCH.
+</div>
+<div id="ref-longstaff2001" class="csl-entry" role="listitem">
+Longstaff, Francis A., and Eduardo S. Schwartz. 2001. <span>“Valuing American Options by Simulation: A Simple Least-Squares Approach.”</span> <em>The Review of Financial Studies</em> 14 (1): 113–47.
+</div>
+<div id="ref-samuelson1965" class="csl-entry" role="listitem">
+Samuelson, Paul A. 1965. <span>“Rational Theory of Warrant Pricing.”</span> <em>Industrial Management Review</em> 6 (2): 13–31.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->

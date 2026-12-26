@@ -62,7 +62,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -249,16 +268,13 @@ window.Quarto = {
   <li><a href="#genetic-algorithms-ga-in-portfolio-optimization" id="toc-genetic-algorithms-ga-in-portfolio-optimization" class="nav-link" data-scroll-target="#genetic-algorithms-ga-in-portfolio-optimization"><span class="header-section-number">2.2.2</span> Genetic Algorithms (GA) in Portfolio Optimization</a></li>
   </ul></li>
   <li><a href="#sec-2-3" id="toc-sec-2-3" class="nav-link" data-scroll-target="#sec-2-3"><span class="header-section-number">2.3</span> Python Practice: Markowitz Optimization and Genetic Algorithms (GA)</a></li>
-  <li><a href="#sec-2-4" id="toc-sec-2-4" class="nav-link" data-scroll-target="#sec-2-4"><span class="header-section-number">2.4</span> Chapter Summary and References</a>
-  <ul class="collapse">
-  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">2.4.1</span> Summary</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">2.4.2</span> References</a></li>
-  </ul></li>
+  <li><a href="#sec-2-4" id="toc-sec-2-4" class="nav-link" data-scroll-target="#sec-2-4"><span class="header-section-number">2.4</span> Chapter Summary</a></li>
   <li><a href="#sec-2-5" id="toc-sec-2-5" class="nav-link" data-scroll-target="#sec-2-5"><span class="header-section-number">2.5</span> End-of-Chapter Review and Assessment System</a>
   <ul class="collapse">
   <li><a href="#questions" id="toc-questions" class="nav-link" data-scroll-target="#questions"><span class="header-section-number">2.5.1</span> Questions</a></li>
   <li><a href="#online-review-multiple-choices-test" id="toc-online-review-multiple-choices-test" class="nav-link" data-scroll-target="#online-review-multiple-choices-test"><span class="header-section-number">2.5.2</span> Online Review Multiple Choices Test</a></li>
   </ul></li>
+  <li><a href="#sec-2-6" id="toc-sec-2-6" class="nav-link" data-scroll-target="#sec-2-6"><span class="header-section-number">2.6</span> References</a></li>
   </ul>
 </nav>
     </div>
@@ -291,7 +307,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Last modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">25/12/2026</p>
+      <p class="date-modified">26/12/2026</p>
     </div>
   </div>
     
@@ -316,10 +332,10 @@ window.Quarto = {
 <section id="the-concept-of-portfolio-management" class="level3" data-number="2.1.1">
 <h3 data-number="2.1.1" class="anchored" data-anchor-id="the-concept-of-portfolio-management"><span class="header-section-number">2.1.1</span> The Concept of Portfolio Management</h3>
 <ul>
-<li><strong>According to Harry <span class="citation" data-cites="markowitz1952">Markowitz (1952)</span>, (1959) in <em>Portfolio Selection: Efficient Diversification of Investments</em>:</strong> Portfolio management is the process of selecting and allocating financial resources across a set of risky assets to maximize expected return for a given level of acceptable risk, or minimize risk (measured by variance) for a target return, through the principle of diversification based on the covariance structure among assets.</li>
-<li><strong>According to William F. <span class="citation" data-cites="sharpe1964">Sharpe (1964)</span>, (1970) in <em>Portfolio Theory and Capital Markets</em>:</strong> Portfolio management is the art and science of balancing risky assets with a risk-free asset along the Capital Allocation Line (CAL), while reducing parameter estimation dimensionality by regressing asset returns on common market factors, aiming to maximize the excess return per unit of total volatility (the Sharpe Ratio).</li>
-<li><strong>According to <span class="citation" data-cites="fabozzi2006">Fabozzi et al. (2006)</span>:</strong> Modern quantitative portfolio management is a closed-loop mathematical process comprising: modeling expected returns and the covariance matrix, solving constrained portfolio optimization problems (<em>portfolio optimization under constraints</em>), controlling transaction costs, and performing periodic dynamic rebalancing; it also integrates Bayesian prior frameworks such as the Black–Litterman model to stabilize portfolio weights.</li>
-<li><strong>According to Robert R. <span class="citation" data-cites="reitano2010">Reitano (2010)</span> in <em>Introduction to Quantitative Finance</em>:</strong> Formally, portfolio management is the problem of mapping a space of random asset variables onto an optimal point along the convex boundary of the <em>Mean-Variance space</em> using matrix linear algebra and constrained optimization.</li>
+<li><strong>According to Harry <span class="citation" data-cites="markowitz1952">Markowitz (<a href="#ref-markowitz1952" role="doc-biblioref">1952</a>)</span>, (1959) in <em>Portfolio Selection: Efficient Diversification of Investments</em>:</strong> Portfolio management is the process of selecting and allocating financial resources across a set of risky assets to maximize expected return for a given level of acceptable risk, or minimize risk (measured by variance) for a target return, through the principle of diversification based on the covariance structure among assets.</li>
+<li><strong>According to William F. <span class="citation" data-cites="sharpe1964">Sharpe (<a href="#ref-sharpe1964" role="doc-biblioref">1964</a>)</span>, (1970) in <em>Portfolio Theory and Capital Markets</em>:</strong> Portfolio management is the art and science of balancing risky assets with a risk-free asset along the Capital Allocation Line (CAL), while reducing parameter estimation dimensionality by regressing asset returns on common market factors, aiming to maximize the excess return per unit of total volatility (the Sharpe Ratio).</li>
+<li><strong>According to <span class="citation" data-cites="fabozzi2006">Fabozzi et al. (<a href="#ref-fabozzi2006" role="doc-biblioref">2006</a>)</span>:</strong> Modern quantitative portfolio management is a closed-loop mathematical process comprising: modeling expected returns and the covariance matrix, solving constrained portfolio optimization problems (<em>portfolio optimization under constraints</em>), controlling transaction costs, and performing periodic dynamic rebalancing; it also integrates Bayesian prior frameworks such as the Black–Litterman model to stabilize portfolio weights.</li>
+<li><strong>According to Robert R. <span class="citation" data-cites="reitano2010">Reitano (<a href="#ref-reitano2010" role="doc-biblioref">2010</a>)</span> in <em>Introduction to Quantitative Finance</em>:</strong> Formally, portfolio management is the problem of mapping a space of random asset variables onto an optimal point along the convex boundary of the <em>Mean-Variance space</em> using matrix linear algebra and constrained optimization.</li>
 </ul>
 <div class="callout callout-style-default callout-important no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -440,7 +456,7 @@ Table&nbsp;2.1: Historical evolution of algorithms in portfolio management
 <tr class="odd">
 <td style="text-align: left;"><strong>1990s–Present</strong></td>
 <td style="text-align: left;">Meta-heuristics (GA, SA, Tabu Search)</td>
-<td style="text-align: left;">John <span class="citation" data-cites="holland1975">Holland (1975)</span>, David <span class="citation" data-cites="goldberg1989">Goldberg (1989)</span>, <span class="citation" data-cites="chang2000ga">Chang et al. (2000)</span>, Wilding (2003)</td>
+<td style="text-align: left;">John <span class="citation" data-cites="holland1975">Holland (<a href="#ref-holland1975" role="doc-biblioref">1975</a>)</span>, David <span class="citation" data-cites="goldberg1989">Goldberg (<a href="#ref-goldberg1989" role="doc-biblioref">1989</a>)</span>, <span class="citation" data-cites="chang2000ga">Chang et al. (<a href="#ref-chang2000ga" role="doc-biblioref">2000</a>)</span>, Wilding (2003)</td>
 <td style="text-align: left;">Simulates biological evolution (GA) or physical annealing (SA) for global search in discrete, non-convex spaces.</td>
 <td style="text-align: left;">Handles Cardinality constraints, weight thresholds, and nonlinear transaction costs.</td>
 <td style="text-align: left;">Does not guarantee a 100% exact global optimum, but finds high-quality near-optimal solutions; slower than QP.</td>
@@ -532,7 +548,7 @@ Table&nbsp;2.1: Historical evolution of algorithms in portfolio management
 <h3 data-number="2.2.1" class="anchored" data-anchor-id="the-original-markowitz-model-mean-variance-optimization"><span class="header-section-number">2.2.1</span> The Original Markowitz Model (Mean-Variance Optimization)</h3>
 <section id="a.-historical-context-of-the-original-markowitz-model-1952" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="a.-historical-context-of-the-original-markowitz-model-1952">a. Historical Context of the Original Markowitz Model (1952)</h4>
-<p>Prior to 1952, financial investment decisions were dominated by two separate camps: speculators relying on intuition (Keynes’s “animal spirits”) and fundamental analysts valuing individual stocks in isolation while ignoring their interaction when combined into a portfolio. In his landmark paper <em>“Portfolio Selection”</em> published in the <em>Journal of Finance</em> in 1952, Harry M. <span class="citation" data-cites="markowitz1952">Markowitz (1952)</span> transformed portfolio selection into a quantitative science by using expectation (<span class="math inline">\(\boldsymbol{\mu}\)</span>) to measure reward, variance (<span class="math inline">\(\sigma^2\)</span>) to measure risk, and the covariance matrix (<span class="math inline">\(\mathbf{\Sigma}\)</span>) as the structural backbone. This work earned him the 1990 Nobel Prize in Economics.</p>
+<p>Prior to 1952, financial investment decisions were dominated by two separate camps: speculators relying on intuition (Keynes’s “animal spirits”) and fundamental analysts valuing individual stocks in isolation while ignoring their interaction when combined into a portfolio. In his landmark paper <em>“Portfolio Selection”</em> published in the <em>Journal of Finance</em> in 1952, Harry M. <span class="citation" data-cites="markowitz1952">Markowitz (<a href="#ref-markowitz1952" role="doc-biblioref">1952</a>)</span> transformed portfolio selection into a quantitative science by using expectation (<span class="math inline">\(\boldsymbol{\mu}\)</span>) to measure reward, variance (<span class="math inline">\(\sigma^2\)</span>) to measure risk, and the covariance matrix (<span class="math inline">\(\mathbf{\Sigma}\)</span>) as the structural backbone. This work earned him the 1990 Nobel Prize in Economics.</p>
 </section>
 <section id="b.-formal-optimization-problem-formulation" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="b.-formal-optimization-problem-formulation">b. Formal Optimization Problem Formulation</h4>
@@ -566,7 +582,7 @@ Figure&nbsp;2.3: Đường biên hiệu quả Markowitz, điểm phương sai t�
 <li><strong>Advantages:</strong> Establishes a rigorous mathematical foundation for modern finance and is fast to solve via Quadratic Programming (QP) when the problem is smooth and convex.</li>
 <li><strong>Practical Limitations:</strong>
 <ol type="1">
-<li><strong>“Error Maximizer”:</strong> According to <span class="citation" data-cites="michaud1989">Michaud (1989)</span>, sample covariance matrices <span class="math inline">\(\mathbf{\Sigma}\)</span> and expected return vectors <span class="math inline">\(\boldsymbol{\mu}\)</span> estimated from historical data inevitably contain estimation error. Markowitz optimization tends to concentrate extreme weights on assets with abnormally high historical returns or artificially low variance, causing <em>out-of-sample</em> performance to collapse.</li>
+<li><strong>“Error Maximizer”:</strong> According to <span class="citation" data-cites="michaud1989">Michaud (<a href="#ref-michaud1989" role="doc-biblioref">1989</a>)</span>, sample covariance matrices <span class="math inline">\(\mathbf{\Sigma}\)</span> and expected return vectors <span class="math inline">\(\boldsymbol{\mu}\)</span> estimated from historical data inevitably contain estimation error. Markowitz optimization tends to concentrate extreme weights on assets with abnormally high historical returns or artificially low variance, causing <em>out-of-sample</em> performance to collapse.</li>
 <li><strong>Symmetric Normality Assumption:</strong> Ignores <em>fat tails</em> and <em>negative skewness</em>.</li>
 <li><strong>Failure Under Real-World Non-Convex Constraints (Discrete Non-Convex Constraints):</strong> In practice, investment funds typically impose:
 <ul>
@@ -593,7 +609,7 @@ Figure&nbsp;2.4: Minh họa sự đứt gãy và phi lồi của Đường biên
 <h3 data-number="2.2.2" class="anchored" data-anchor-id="genetic-algorithms-ga-in-portfolio-optimization"><span class="header-section-number">2.2.2</span> Genetic Algorithms (GA) in Portfolio Optimization</h3>
 <section id="a.-why-genetic-algorithms" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="a.-why-genetic-algorithms">a. Why Genetic Algorithms?</h4>
-<p>Invented by <span class="citation" data-cites="holland1975">Holland (1975)</span> and popularized by <span class="citation" data-cites="goldberg1989">Goldberg (1989)</span>, Genetic Algorithms (GA) are guided stochastic search algorithms modeled on Darwinian natural evolution. In portfolio management, GA excels due to three key properties:</p>
+<p>Invented by <span class="citation" data-cites="holland1975">Holland (<a href="#ref-holland1975" role="doc-biblioref">1975</a>)</span> and popularized by <span class="citation" data-cites="goldberg1989">Goldberg (<a href="#ref-goldberg1989" role="doc-biblioref">1989</a>)</span>, Genetic Algorithms (GA) are guided stochastic search algorithms modeled on Darwinian natural evolution. In portfolio management, GA excels due to three key properties:</p>
 <ol type="1">
 <li><strong>Global Optimization Capability, Escaping Local Optima:</strong> Unlike Gradient Descent, which climbs from a single starting point and easily gets trapped in a <em>local optimum</em>, GA initializes a population of candidate solutions in parallel, continuously exchanging information through crossover and using mutation to jump toward the <em>global optimum</em> (<a href="#fig-so-sanh-ga" class="quarto-xref">Figure&nbsp;<span>2.5</span></a>).</li>
 </ol>
@@ -627,9 +643,9 @@ Figure&nbsp;2.5: So sánh cơ chế tìm kiếm giữa thuật toán dựa trên
 <section id="b.-historical-development-and-applications-of-genetic-algorithms" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="b.-historical-development-and-applications-of-genetic-algorithms">b. Historical Development and Applications of Genetic Algorithms</h4>
 <ul>
-<li><strong>1950s–1975:</strong> Evolved from early evolutionary simulations by A.S. Fraser to the breakthrough by Professor John H. <span class="citation" data-cites="holland1975">Holland (1975)</span> at the University of Michigan, introducing the <em>crossover</em> operator and <em>Schema Theory</em>.</li>
-<li><strong>1975–1989:</strong> Kenneth De Jong standardized test suites; David E. <span class="citation" data-cites="goldberg1989">Goldberg (1989)</span> successfully applied GA to gas pipeline control and published the classic textbook that popularized GA worldwide (with major applications in aerospace at General Electric, telecommunications, chip design at Texas Instruments, and the Traveling Salesman Problem).</li>
-<li><strong>1988–Present (Transition into Finance):</strong> Richard J. Bauer and Gunar Liepins (1988/1992) pioneered GA in asset allocation strategies and published <em>Genetic Algorithms and Investment Strategies</em> (<span class="citation" data-cites="bauer1994">Bauer (1994)</span>). Subsequently, Shapcott (1992), <span class="citation" data-cites="chang2000ga">Chang et al. (2000)</span> and Wilding (2003) applied GA to <em>Index Tracking</em> and Cardinality-constrained portfolio optimization. Empirical tests showed that when selecting <span class="math inline">\(35\)</span> stocks from a <span class="math inline">\(500\)</span>-stock universe, random portfolios averaged a tracking error of <span class="math inline">\(6.12\%\)</span>, whereas GA found a portfolio with only <span class="math inline">\(3.2\%\)</span> tracking error (a random-search probability of just <span class="math inline">\(1/10^{12}\)</span>).</li>
+<li><strong>1950s–1975:</strong> Evolved from early evolutionary simulations by A.S. Fraser to the breakthrough by Professor John H. <span class="citation" data-cites="holland1975">Holland (<a href="#ref-holland1975" role="doc-biblioref">1975</a>)</span> at the University of Michigan, introducing the <em>crossover</em> operator and <em>Schema Theory</em>.</li>
+<li><strong>1975–1989:</strong> Kenneth De Jong standardized test suites; David E. <span class="citation" data-cites="goldberg1989">Goldberg (<a href="#ref-goldberg1989" role="doc-biblioref">1989</a>)</span> successfully applied GA to gas pipeline control and published the classic textbook that popularized GA worldwide (with major applications in aerospace at General Electric, telecommunications, chip design at Texas Instruments, and the Traveling Salesman Problem).</li>
+<li><strong>1988–Present (Transition into Finance):</strong> Richard J. Bauer and Gunar Liepins (1988/1992) pioneered GA in asset allocation strategies and published <em>Genetic Algorithms and Investment Strategies</em> (<span class="citation" data-cites="bauer1994">Bauer (<a href="#ref-bauer1994" role="doc-biblioref">1994</a>)</span>). Subsequently, Shapcott (1992), <span class="citation" data-cites="chang2000ga">Chang et al. (<a href="#ref-chang2000ga" role="doc-biblioref">2000</a>)</span> and Wilding (2003) applied GA to <em>Index Tracking</em> and Cardinality-constrained portfolio optimization. Empirical tests showed that when selecting <span class="math inline">\(35\)</span> stocks from a <span class="math inline">\(500\)</span>-stock universe, random portfolios averaged a tracking error of <span class="math inline">\(6.12\%\)</span>, whereas GA found a portfolio with only <span class="math inline">\(3.2\%\)</span> tracking error (a random-search probability of just <span class="math inline">\(1/10^{12}\)</span>).</li>
 </ul>
 </section>
 <section id="c.-detailed-7-step-mechanism-of-ga-in-portfolio-management" class="level4 unnumbered">
@@ -975,35 +991,15 @@ Figure&nbsp;2.7: Minh họa trực quan quy trình mã hóa nhiễm sắc thể,
 <hr>
 </section>
 <section id="sec-2-4" class="level2" data-number="2.4">
-<h2 data-number="2.4" class="anchored" data-anchor-id="sec-2-4"><span class="header-section-number">2.4</span> Chapter Summary and References</h2>
-<section id="summary" class="level3" data-number="2.4.1">
-<h3 data-number="2.4.1" class="anchored" data-anchor-id="summary"><span class="header-section-number">2.4.1</span> Summary</h3>
+<h2 data-number="2.4" class="anchored" data-anchor-id="sec-2-4"><span class="header-section-number">2.4</span> Chapter Summary</h2>
 <ul>
 <li><strong>Nature of Quantitative Portfolio Management:</strong> Transforms investment allocation into a mathematical programming problem in <em>Mean–Variance</em> space, optimizing the return–risk trade-off through a closed-loop 5-step process.</li>
 <li><strong>Diversification Effect:</strong> Markowitz diversification completely eliminates idiosyncratic risk as the number of assets grows large (<span class="math inline">\(N \to \infty\)</span>), with portfolio risk converging to the average covariance (systematic risk).</li>
 <li><strong>Performance Evaluation Metrics:</strong> Metrics including <span class="math inline">\(\text{Sharpe}\)</span>, <span class="math inline">\(\text{Treynor}\)</span>, <span class="math inline">\(\text{Jensen's Alpha}\)</span>, <span class="math inline">\(\text{Sortino}\)</span>, and <span class="math inline">\(\text{Maximum Drawdown}\)</span> quantify return generation after adjusting for distinct dimensions of risk.</li>
-<li><strong>The Markowitz Model and Practical Limitations:</strong> <span class="citation" data-cites="markowitz1952">Markowitz (1952)</span> laid the theoretical foundation of modern finance; solving via Lagrange multipliers or quadratic programming yields a convex optimum, yet it suffers from estimation error sensitivity (<em>Error Maximizer</em>) and fails under discrete, non-convex constraints.</li>
-<li><strong>Genetic Algorithms (GA) and Extended Models:</strong> Modern frameworks (<span class="citation" data-cites="black1992">Black and Litterman (1992)</span>, Risk Parity) and especially Genetic Algorithms (<span class="citation" data-cites="holland1975">Holland (1975)</span>; <span class="citation" data-cites="goldberg1989">Goldberg (1989)</span>; <span class="citation" data-cites="chang2000ga">Chang et al. (2000)</span>) provide flexible global search tools for non-convex portfolio optimization with <em>Cardinality</em> constraints, weight thresholds, and discontinuous transaction costs without requiring differentiable objective functions.</li>
+<li><strong>The Markowitz Model and Practical Limitations:</strong> <span class="citation" data-cites="markowitz1952">Markowitz (<a href="#ref-markowitz1952" role="doc-biblioref">1952</a>)</span> laid the theoretical foundation of modern finance; solving via Lagrange multipliers or quadratic programming yields a convex optimum, yet it suffers from estimation error sensitivity (<em>Error Maximizer</em>) and fails under discrete, non-convex constraints.</li>
+<li><strong>Genetic Algorithms (GA) and Extended Models:</strong> Modern frameworks (<span class="citation" data-cites="black1992">Black and Litterman (<a href="#ref-black1992" role="doc-biblioref">1992</a>)</span>, Risk Parity) and especially Genetic Algorithms (<span class="citation" data-cites="holland1975">Holland (<a href="#ref-holland1975" role="doc-biblioref">1975</a>)</span>; <span class="citation" data-cites="goldberg1989">Goldberg (<a href="#ref-goldberg1989" role="doc-biblioref">1989</a>)</span>; <span class="citation" data-cites="chang2000ga">Chang et al. (<a href="#ref-chang2000ga" role="doc-biblioref">2000</a>)</span>) provide flexible global search tools for non-convex portfolio optimization with <em>Cardinality</em> constraints, weight thresholds, and discontinuous transaction costs without requiring differentiable objective functions.</li>
 </ul>
-</section>
-<section id="references" class="level3" data-number="2.4.2">
-<h3 data-number="2.4.2" class="anchored" data-anchor-id="references"><span class="header-section-number">2.4.2</span> References</h3>
-<ol type="1">
-<li>Bauer, R. J. (1994). <em>Genetic Algorithms and Investment Strategies</em>. John Wiley &amp; Sons.</li>
-<li>Black, F., &amp; Litterman, R. (1992). Global portfolio optimization. <em>Financial Analysts Journal</em>, 48(5), 28–43.</li>
-<li>Chang, T. J., Meade, N., Beasley, J. E., &amp; Sharaiha, Y. M. (2000). Heuristics for cardinality constrained portfolio optimisation. <em>Computers &amp; Operations Research</em>, 27(13), 1271–1302.</li>
-<li>Fabozzi, F. J., Focardi, S. M., &amp; Kolm, P. N. (2006). <em>Financial Modeling of the Equity Market: From CAPM to Cointegration</em>. John Wiley &amp; Sons.</li>
-<li>Goldberg, D. E. (1989). <em>Genetic Algorithms in Search, Optimization, and Machine Learning</em>. Addison-Wesley.</li>
-<li>Holland, J. H. (1975). <em>Adaptation in Natural and Artificial Systems</em>. University of Michigan Press.</li>
-<li>Kelliher, C. (2022). <em>Quantitative Finance with Python: A Practical Guide to Investment Management, Trading, and Financial Engineering</em>. CRC Press.</li>
-<li>Markowitz, H. (1952). Portfolio selection. <em>The Journal of Finance</em>, 7(1), 77–91.</li>
-<li>Michaud, R. O. (1989). The Markowitz optimization enigma: Is “optimized” optimal? <em>Financial Analysts Journal</em>, 45(1), 31–42.</li>
-<li>Reitano, R. R. (2010). <em>Introduction to Quantitative Finance: A Math Tool Kit</em>. MIT Press.</li>
-<li>Scowcroft, A., &amp; Sefton, J. (2003). <em>Understanding Momentum</em>. UBS Investment Research.</li>
-<li>Sharpe, W. F. (1964). Capital asset prices: A theory of market equilibrium under conditions of risk. <em>The Journal of Finance</em>, 19(3), 425–442.</li>
-</ol>
 <hr>
-</section>
 </section>
 <section id="sec-2-5" class="level2" data-number="2.5">
 <h2 data-number="2.5" class="anchored" data-anchor-id="sec-2-5"><span class="header-section-number">2.5</span> End-of-Chapter Review and Assessment System</h2>
@@ -1308,9 +1304,44 @@ Vì <span class="math inline">\(r = 0.55 \in (0.50, 0.60]\)</span>, <strong>cá 
 
 </div>
 </div>
-
-
 </section>
+</section>
+<section id="sec-2-6" class="level2" data-number="2.6">
+<h2 data-number="2.6" class="anchored" data-anchor-id="sec-2-6"><span class="header-section-number">2.6</span> References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-bauer1994" class="csl-entry" role="listitem">
+Bauer, Richard J. 1994. <em>Genetic Algorithms and Investment Strategies</em>. John Wiley &amp; Sons.
+</div>
+<div id="ref-black1992" class="csl-entry" role="listitem">
+Black, Fischer, and Robert Litterman. 1992. <span>“Global Portfolio Optimization.”</span> <em>Financial Analysts Journal</em> 48 (5): 28–43.
+</div>
+<div id="ref-chang2000ga" class="csl-entry" role="listitem">
+Chang, T.-J., N. Meade, J. E. Beasley, and Y. M. Sharaiha. 2000. <span>“Heuristics for Cardinality Constrained Portfolio Optimization.”</span> <em>Computers &amp; Operations Research</em> 27 (13): 1271–302.
+</div>
+<div id="ref-fabozzi2006" class="csl-entry" role="listitem">
+Fabozzi, Frank J., Sergio M. Focardi, and Petter N. Kolm. 2006. <em>Trends in Quantitative Finance</em>. CFA Institute Research Foundation.
+</div>
+<div id="ref-goldberg1989" class="csl-entry" role="listitem">
+Goldberg, David E. 1989. <em>Genetic Algorithms in Search, Optimization, and Machine Learning</em>. Addison-Wesley.
+</div>
+<div id="ref-holland1975" class="csl-entry" role="listitem">
+Holland, John H. 1975. <em>Adaptation in Natural and Artificial Systems</em>. University of Michigan Press.
+</div>
+<div id="ref-markowitz1952" class="csl-entry" role="listitem">
+Markowitz, Harry. 1952. <span>“Portfolio Selection.”</span> <em>The Journal of Finance</em> 7 (1): 77–91.
+</div>
+<div id="ref-michaud1989" class="csl-entry" role="listitem">
+Michaud, Richard O. 1989. <span>“The Markowitz Optimization Enigma: Is <span>‘Optimized’</span> Optimal?”</span> <em>Financial Analysts Journal</em> 45 (1): 31–42.
+</div>
+<div id="ref-reitano2010" class="csl-entry" role="listitem">
+Reitano, Robert R. 2010. <em>Introduction to Quantitative Finance: A Math Tool Kit</em>. MIT Press.
+</div>
+<div id="ref-sharpe1964" class="csl-entry" role="listitem">
+Sharpe, William F. 1964. <span>“Capital Asset Prices: A Theory of Market Equilibrium Under Conditions of Risk.”</span> <em>The Journal of Finance</em> 19 (3): 425–42.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->

@@ -62,7 +62,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -262,17 +281,14 @@ window.Quarto = {
   <li><a href="#quantitative-corporate-finance" id="toc-quantitative-corporate-finance" class="nav-link" data-scroll-target="#quantitative-corporate-finance"><span class="header-section-number">1.5.4</span> Quantitative Corporate Finance</a></li>
   </ul></li>
   <li><a href="#sec-1-6" id="toc-sec-1-6" class="nav-link" data-scroll-target="#sec-1-6"><span class="header-section-number">1.6</span> Strengthening Probability &amp; Linear Algebra Foundations</a></li>
-  <li><a href="#sec-1-7" id="toc-sec-1-7" class="nav-link" data-scroll-target="#sec-1-7"><span class="header-section-number">1.7</span> Chapter Summary and References</a>
+  <li><a href="#sec-1-7" id="toc-sec-1-7" class="nav-link" data-scroll-target="#sec-1-7"><span class="header-section-number">1.7</span> Chapter Summary</a></li>
+  <li><a href="#sec-1-8" id="toc-sec-1-8" class="nav-link" data-scroll-target="#sec-1-8"><span class="header-section-number">1.8</span> Review: Questions, Exercises and Quizzes</a>
   <ul class="collapse">
-  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">1.7.1</span> Summary</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">1.7.2</span> References</a></li>
+  <li><a href="#sec-1-8-1" id="toc-sec-1-8-1" class="nav-link" data-scroll-target="#sec-1-8-1"><span class="header-section-number">1.8.1</span> Questions</a></li>
+  <li><a href="#sec-1-8-2" id="toc-sec-1-8-2" class="nav-link" data-scroll-target="#sec-1-8-2"><span class="header-section-number">1.8.2</span> Exercises</a></li>
+  <li><a href="#sec-1-8-3" id="toc-sec-1-8-3" class="nav-link" data-scroll-target="#sec-1-8-3"><span class="header-section-number">1.8.3</span> Quizzes</a></li>
   </ul></li>
-  <li><a href="#sec-1-8" id="toc-sec-1-8" class="nav-link" data-scroll-target="#sec-1-8"><span class="header-section-number">1.8</span> End-of-Chapter Review and Assessment System</a>
-  <ul class="collapse">
-  <li><a href="#questions" id="toc-questions" class="nav-link" data-scroll-target="#questions"><span class="header-section-number">1.8.1</span> Questions</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">1.8.2</span> Exercises</a></li>
-  <li><a href="#online-review-multiple-choices-test" id="toc-online-review-multiple-choices-test" class="nav-link" data-scroll-target="#online-review-multiple-choices-test"><span class="header-section-number">1.8.3</span> Online Review Multiple Choices Test</a></li>
-  </ul></li>
+  <li><a href="#sec-1-9" id="toc-sec-1-9" class="nav-link" data-scroll-target="#sec-1-9"><span class="header-section-number">1.9</span> References</a></li>
   </ul>
 </nav>
     </div>
@@ -305,7 +321,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Last modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">25/12/2026</p>
+      <p class="date-modified">26/12/2026</p>
     </div>
   </div>
     
@@ -331,10 +347,10 @@ window.Quarto = {
 <h3 data-number="1.1.1" class="anchored" data-anchor-id="the-concept-of-quantitative-finance"><span class="header-section-number">1.1.1</span> The Concept of Quantitative Finance</h3>
 <p>The concept of <strong>“Quantitative Finance</strong> is approached from multiple perspectives depending on the research focus of different scholars:</p>
 <ul>
-<li><strong>According to <span class="citation" data-cites="wilmott2006">Wilmott (2006)</span> and <span class="citation" data-cites="wilmott2007">Wilmott (2007)</span>:</strong> Quantitative Finance is defined as the science of applying mathematics to the pricing of complex financial contracts and risk management. Its core focus is translating economic market questions into boundary value problems of partial differential equations (PDEs) and stochastic calculus, solved through the no-arbitrage pricing principle.</li>
-<li><strong>According to <span class="citation" data-cites="fabozzi2006">Fabozzi et al. (2006)</span>:</strong> Quantitative Finance is a systematic approach that employs mathematical models, multivariate statistics, and optimization algorithms to identify investment opportunities, execute strategic asset allocation, and control portfolio risk using quantitative data rather than subjective, intuitive judgments.</li>
-<li><strong>According to Robert R. <span class="citation" data-cites="reitano2010">Reitano (2010)</span>, (2022) in <em>Foundations of Quantitative Finance</em>:</strong> Quantitative Finance is the rigorous extension of measure theory, formal probability spaces, and stochastic integration (Itô calculus) to establish pricing models under the equivalent risk-neutral probability measure (<span class="math inline">\(\mathbb{Q}\)</span>-measure) and time-series analysis under the physical probability measure (<span class="math inline">\(\mathbb{P}\)</span>-measure).</li>
-<li><strong>According to <span class="citation" data-cites="kelliher2022">Kelliher (2022)</span> and Hayden Van Der Post (2024):</strong> Modern Quantitative Finance is the practical intersection of three pillars: financial modeling, rigorous mathematical structure, and high-performance computing capabilities (particularly Python and C++ programming).</li>
+<li><strong>According to <span class="citation" data-cites="wilmott2006">Wilmott (<a href="#ref-wilmott2006" role="doc-biblioref">2006</a>)</span> and <span class="citation" data-cites="wilmott2007">Wilmott (<a href="#ref-wilmott2007" role="doc-biblioref">2007</a>)</span>:</strong> Quantitative Finance is defined as the science of applying mathematics to the pricing of complex financial contracts and risk management. Its core focus is translating economic market questions into boundary value problems of partial differential equations (PDEs) and stochastic calculus, solved through the no-arbitrage pricing principle.</li>
+<li><strong>According to <span class="citation" data-cites="fabozzi2006">Fabozzi et al. (<a href="#ref-fabozzi2006" role="doc-biblioref">2006</a>)</span>:</strong> Quantitative Finance is a systematic approach that employs mathematical models, multivariate statistics, and optimization algorithms to identify investment opportunities, execute strategic asset allocation, and control portfolio risk using quantitative data rather than subjective, intuitive judgments.</li>
+<li><strong>According to Robert R. <span class="citation" data-cites="reitano2010">Reitano (<a href="#ref-reitano2010" role="doc-biblioref">2010</a>)</span>, (2022) in <em>Foundations of Quantitative Finance</em>:</strong> Quantitative Finance is the rigorous extension of measure theory, formal probability spaces, and stochastic integration (Itô calculus) to establish pricing models under the equivalent risk-neutral probability measure (<span class="math inline">\(\mathbb{Q}\)</span>-measure) and time-series analysis under the physical probability measure (<span class="math inline">\(\mathbb{P}\)</span>-measure).</li>
+<li><strong>According to <span class="citation" data-cites="kelliher2022">Kelliher (<a href="#ref-kelliher2022" role="doc-biblioref">2022</a>)</span> and Hayden Van Der Post (2024):</strong> Modern Quantitative Finance is the practical intersection of three pillars: financial modeling, rigorous mathematical structure, and high-performance computing capabilities (particularly Python and C++ programming).</li>
 </ul>
 <div class="callout callout-style-default callout-important no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -465,9 +481,9 @@ Figure&nbsp;1.2: Tiến trình đồng hóa của ba trụ cột định lượn
 </section>
 <section id="harry-markowitz-and-modern-portfolio-theory-mpt" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="harry-markowitz-and-modern-portfolio-theory-mpt">1952 – Harry Markowitz and Modern Portfolio Theory (MPT)</h4>
-<p><span class="citation" data-cites="markowitz1952">Markowitz (1952)</span> quantified the concept of “risk” as variance and transformed the art of portfolio management into a mean-variance utility optimization problem, laying the foundation for academic quantitative finance.</p>
+<p><span class="citation" data-cites="markowitz1952">Markowitz (<a href="#ref-markowitz1952" role="doc-biblioref">1952</a>)</span> quantified the concept of “risk” as variance and transformed the art of portfolio management into a mean-variance utility optimization problem, laying the foundation for academic quantitative finance.</p>
 <ul>
-<li><strong>Mathematical Model:</strong> Quadratic Programming problem: <span class="math display">\[\min_{\mathbf{w}} \; \frac{1}{2}\mathbf{w}^T \mathbf{\Sigma} \mathbf{w} \quad \text{thỏa mãn:} \quad \mathbf{w}^T \boldsymbol{\mu} = \mu_p \quad \text{và} \quad \mathbf{w}^T \mathbf{1} = 1\]</span></li>
+<li><strong>Mathematical Model:</strong> Quadratic Programming problem: <span class="math display">\[\min_{\mathbf{w}} \; \frac{1}{2}\mathbf{w}^T \mathbf{\Sigma} \mathbf{w} \quad \text{subject to:} \quad \mathbf{w}^T \boldsymbol{\mu} = \mu_p \quad \text{và} \quad \mathbf{w}^T \mathbf{1} = 1\]</span></li>
 <li><strong>Where:</strong>
 <ul>
 <li><span class="math inline">\(\mathbf{w} = (w_1, w_2, \dots, w_N)^T\)</span>: Vector of capital allocation weights across <span class="math inline">\(N\)</span> assets (<span class="math inline">\(\sum_{i=1}^N w_i = 1\)</span>).</li>
@@ -487,7 +503,7 @@ Figure&nbsp;1.2: Tiến trình đồng hóa của ba trụ cột định lượn
 <h4 class="unnumbered anchored" data-anchor-id="s-william-sharpe-john-lintner-and-jan-mossin-the-capm-model">1960s – William Sharpe, John Lintner, and Jan Mossin: The CAPM Model</h4>
 <p>Independently developed by William Sharpe (1964), John Lintner (1965), and Jan Mossin (1966) building on Markowitz’s foundation, the Capital Asset Pricing Model (CAPM) quantifies systematic risk via the Beta coefficient (<span class="math inline">\(\beta\)</span>), determining an asset’s required rate of return in market equilibrium.</p>
 <ul>
-<li><strong>Mathematical Model:</strong> <span class="math display">\[E(R_i) = R_f + \beta_i \left[E(R_m) - R_f\right], \quad \text{với} \quad \beta_i = \frac{\text{Cov}(R_i, R_m)}{\text{Var}(R_m)}\]</span></li>
+<li><strong>Mathematical Model:</strong> <span class="math display">\[E(R_i) = R_f + \beta_i \left[E(R_m) - R_f\right], \quad \text{with} \quad \beta_i = \frac{\text{Cov}(R_i, R_m)}{\text{Var}(R_m)}\]</span></li>
 <li><strong>Where:</strong>
 <ul>
 <li><span class="math inline">\(E(R_i), E(R_m)\)</span>: Expected return of asset <span class="math inline">\(i\)</span> and of the market portfolio.</li>
@@ -504,7 +520,7 @@ Figure&nbsp;1.2: Tiến trình đồng hóa của ba trụ cột định lượn
 </section>
 <section id="fischer-black-myron-scholes-and-robert-c.-merton-the-bsm-revolution" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="fischer-black-myron-scholes-and-robert-c.-merton-the-bsm-revolution">1973 – Fischer Black, Myron Scholes, and Robert C. Merton: The BSM Revolution</h4>
-<p><span class="citation" data-cites="black1973">Black and Scholes (1973)</span> and Robert C. Merton derived the Black–Scholes partial differential equation based on a dynamic delta-hedging strategy to eliminate risk and arbitrage opportunities. This breakthrough sparked the global expansion of derivatives markets.</p>
+<p><span class="citation" data-cites="black1973">Black and Scholes (<a href="#ref-black1973" role="doc-biblioref">1973</a>)</span> and Robert C. Merton derived the Black–Scholes partial differential equation based on a dynamic delta-hedging strategy to eliminate risk and arbitrage opportunities. This breakthrough sparked the global expansion of derivatives markets.</p>
 <ul>
 <li><strong>Mathematical Model:</strong> The Black–Scholes Partial Differential Equation (PDE): <span class="math display">\[\frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2 \frac{\partial^2 V}{\partial S^2} + rS\frac{\partial V}{\partial S} - rV = 0\]</span> Closed-form solution for pricing a European Call Option: <span class="math display">\[C(S,t) = S_t N(d_1) - K e^{-r(T-t)} N(d_2)\]</span> <span class="math display">\[d_1 = \frac{\ln(S_t/K) + \left(r + \frac{1}{2}\sigma^2\right)(T-t)}{\sigma\sqrt{T-t}}, \quad d_2 = d_1 - \sigma\sqrt{T-t}\]</span></li>
 <li><strong>Where:</strong>
@@ -545,10 +561,10 @@ Figure&nbsp;1.3: Các nhánh ứng dụng trọng tâm của Tài chính định
 <section id="a.-academic-concepts-of-herding-behavior-and-general-definition" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="a.-academic-concepts-of-herding-behavior-and-general-definition">a. Academic Concepts of Herding Behavior and General Definition</h4>
 <ul>
-<li><strong>According to <span class="citation" data-cites="christie1995">Christie and Huang (1995)</span>:</strong> Herding behavior occurs when individuals suppress their own valuation analyses and make trading decisions based solely on the consensus of the overall market.</li>
-<li><strong>According to <span class="citation" data-cites="bikhchandani2000">Bikhchandani and Sharma (2000)</span>:</strong> Herding behavior is the phenomenon in which an investor observes the actions of predecessors and decides to follow the crowd, imitating their behavior regardless of contradictory private information.</li>
-<li><strong>According to <span class="citation" data-cites="chang2000">Chang et al. (2000)</span>:</strong> Herding is the excessive clustering of individual stock returns around the market portfolio return during periods of heightened market volatility.</li>
-<li><strong>According to <span class="citation" data-cites="hwang2004">Hwang and Salmon (2004)</span> (and Hwang &amp; Salmon, 2009):</strong> Herding behavior appears not only around market returns but also as a homogenization of expectations regarding systematic factors (such as market Beta, size, and value factors), distorting the pricing of systematic risk.</li>
+<li><strong>According to <span class="citation" data-cites="christie1995">Christie and Huang (<a href="#ref-christie1995" role="doc-biblioref">1995</a>)</span>:</strong> Herding behavior occurs when individuals suppress their own valuation analyses and make trading decisions based solely on the consensus of the overall market.</li>
+<li><strong>According to <span class="citation" data-cites="bikhchandani2000">Bikhchandani and Sharma (<a href="#ref-bikhchandani2000" role="doc-biblioref">2000</a>)</span>:</strong> Herding behavior is the phenomenon in which an investor observes the actions of predecessors and decides to follow the crowd, imitating their behavior regardless of contradictory private information.</li>
+<li><strong>According to <span class="citation" data-cites="chang2000">Chang et al. (<a href="#ref-chang2000" role="doc-biblioref">2000</a>)</span>:</strong> Herding is the excessive clustering of individual stock returns around the market portfolio return during periods of heightened market volatility.</li>
+<li><strong>According to <span class="citation" data-cites="hwang2004">Hwang and Salmon (<a href="#ref-hwang2004" role="doc-biblioref">2004</a>)</span> (and Hwang &amp; Salmon, 2009):</strong> Herding behavior appears not only around market returns but also as a homogenization of expectations regarding systematic factors (such as market Beta, size, and value factors), distorting the pricing of systematic risk.</li>
 </ul>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -570,7 +586,7 @@ Figure&nbsp;1.3: Các nhánh ứng dụng trọng tâm của Tài chính định
 <ol type="1">
 <li><strong>Informational Cascades:</strong> When investors observe many others taking the same action (e.g., buying the same stock), they infer that the crowd may possess inside information or superior analysis, leading them to follow the crowd and ignore their own private signals.</li>
 <li><strong>Social Conformity &amp; FOMO:</strong> Human psychology fears social isolation and missing out on outsized gains (Fear of Missing Out – FOMO). Investors tend to feel more comfortable “being wrong with the crowd” than “risking a mistake alone”.</li>
-<li><strong>Reputational / Principal-Agent Theory:</strong> According to <span class="citation" data-cites="scharfstein1990">Scharfstein and Stein (1990)</span>, professional fund managers often have an incentive to mimic rival portfolios. If they suffer losses alongside the market, they are merely viewed as victims of a systemic downturn; however, if they go against the crowd and fail, they risk dismissal for incompetence (<em>“As Keynes put it: Worldly wisdom teaches that it is better for reputation to fail conventionally than to succeed unconventionally”</em>).</li>
+<li><strong>Reputational / Principal-Agent Theory:</strong> According to <span class="citation" data-cites="scharfstein1990">Scharfstein and Stein (<a href="#ref-scharfstein1990" role="doc-biblioref">1990</a>)</span>, professional fund managers often have an incentive to mimic rival portfolios. If they suffer losses alongside the market, they are merely viewed as victims of a systemic downturn; however, if they go against the crowd and fail, they risk dismissal for incompetence (<em>“As Keynes put it: Worldly wisdom teaches that it is better for reputation to fail conventionally than to succeed unconventionally”</em>).</li>
 <li><strong>Benchmark-Based Performance Evaluation (Benchmark Tracking):</strong> Most investment funds are evaluated against market benchmarks (such as the VN-Index or S&amp;P 500). To minimize tracking error, fund managers are compelled to rebalance assets to mirror the market structure, inadvertently creating structural herding.</li>
 </ol>
 </section>
@@ -606,7 +622,7 @@ Figure&nbsp;1.4: Phân loại các dạng hành vi bầy đàn trên thị trư�
 </section>
 <section id="d.-evolution-of-methods-for-measuring-herding-behavior" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="d.-evolution-of-methods-for-measuring-herding-behavior">d.&nbsp;Evolution of Methods for Measuring Herding Behavior</h4>
-<p><strong>Method 1: Cross-Sectional Standard Deviation (CSSD) by <span class="citation" data-cites="christie1995">Christie and Huang (1995)</span></strong></p>
+<p><strong>Method 1: Cross-Sectional Standard Deviation (CSSD) by <span class="citation" data-cites="christie1995">Christie and Huang (<a href="#ref-christie1995" role="doc-biblioref">1995</a>)</span></strong></p>
 <ul>
 <li><strong>Mathematical Formula:</strong> <span class="math display">\[\text{CSSD}_t = \sqrt{\frac{\sum_{i=1}^{N} (R_{i,t} - R_{m,t})^2}{N - 1}}\]</span> Regression specification for testing: <span class="math display">\[\text{CSSD}_t = \alpha + \beta_1 D_t^L + \beta_2 D_t^U + \varepsilon_t\]</span></li>
 <li><strong>Where:</strong>
@@ -619,7 +635,7 @@ Figure&nbsp;1.4: Phân loại các dạng hành vi bầy đàn trên thị trư�
 <li><strong>Interpretation:</strong> <span class="math inline">\(\text{CSSD}_t\)</span> measures the dispersion of individual stock returns around the market return. Under standard CAPM, when the market moves sharply (<span class="math inline">\(D_t^L = 1\)</span> hoặc <span class="math inline">\(D_t^U = 1\)</span>), stocks with different Betas react with varying magnitudes, causing <span class="math inline">\(\text{CSSD}_t\)</span> to rise (<span class="math inline">\(\beta_1 &gt; 0, \beta_2 &gt; 0\)</span>). If investors herd, stock returns cluster together, resulting in <span class="math inline">\(\beta_1 &lt; 0\)</span> or <span class="math inline">\(\beta_2 &lt; 0\)</span>.</li>
 <li><strong>Pros &amp; Cons:</strong> Simple, intuitive, and easy to apply to daily data; however, choosing the extreme tail threshold (1% or 5%) is subjective, and a squared-deviation measure is easily distorted by outliers.</li>
 </ul>
-<p><strong>Method 2: Cross-Sectional Absolute Deviation (CSAD) by <span class="citation" data-cites="chang2000">Chang et al. (2000)</span> (CCK)</strong></p>
+<p><strong>Method 2: Cross-Sectional Absolute Deviation (CSAD) by <span class="citation" data-cites="chang2000">Chang et al. (<a href="#ref-chang2000" role="doc-biblioref">2000</a>)</span> (CCK)</strong></p>
 <ul>
 <li><strong>Mathematical Formula:</strong> <span class="math display">\[\text{CSAD}_t = \frac{1}{N}\sum_{i=1}^{N} \left| R_{i,t} - R_{m,t} \right|\]</span> Nonlinear regression equation for testing: <span class="math display">\[\text{CSAD}_t = \alpha + \gamma_1 |R_{m,t}| + \gamma_2 R_{m,t}^2 + \varepsilon_t\]</span></li>
 <li><strong>Where:</strong>
@@ -632,11 +648,11 @@ Figure&nbsp;1.4: Phân loại các dạng hành vi bầy đàn trên thị trư�
 <li><strong>Economic Meaning:</strong> Under rational CAPM, as <span class="math inline">\(\vert{}R_{m,t}\vert{}\)</span> rises, return dispersion <span class="math inline">\(\text{CSAD}_t\)</span> should increase linearly (<span class="math inline">\(\gamma_1 &gt; 0\)</span>). If investors herd during periods of market stress, <span class="math inline">\(\text{CSAD}_t\)</span> increases at a decreasing rate or even declines. Statistically significant <span class="math inline">\(\gamma_2 &lt; 0\)</span> (<span class="math inline">\(p &lt; 0.05\)</span>) confirms the presence of herding.</li>
 <li><strong>Pros &amp; Cons:</strong> Using absolute deviations mitigates the impact of outliers and allows continuous testing of nonlinear relationships; however, it remains a static measure that only detects herding during large market swings (high <span class="math inline">\(\vert{}R_m\vert{}\)</span>), missing quiet herding under normal market conditions.</li>
 </ul>
-<p><strong>Method 3: State-Space Model and the Kalman Filter (<span class="citation" data-cites="hwang2004">Hwang and Salmon (2004)</span>)</strong></p>
+<p><strong>Method 3: State-Space Model and the Kalman Filter (<span class="citation" data-cites="hwang2004">Hwang and Salmon (<a href="#ref-hwang2004" role="doc-biblioref">2004</a>)</span>)</strong></p>
 <blockquote class="blockquote">
 <p><strong>Example:</strong> During a trading session where the market plunges by <span class="math inline">\(5\%\)</span> on macroeconomic news, 50 large-cap stocks are sold off uniformly to their daily floor limits of around <span class="math inline">\(-6.8\%\)</span> to <span class="math inline">\(-7.0\%\)</span>. In this case, <span class="math inline">\(\text{CSAD}_t\)</span> drops sharply toward <span class="math inline">\(0\)</span>, reflecting panic herding rather than valuations based on individual firm fundamentals.</p>
 </blockquote>
-<p>To overcome the limitations of static dispersion metrics, <span class="citation" data-cites="hwang2004">Hwang and Salmon (2004)</span> developed a model that extracts a time-varying herding parameter continuously based on stock Beta sensitivities.</p>
+<p>To overcome the limitations of static dispersion metrics, <span class="citation" data-cites="hwang2004">Hwang and Salmon (<a href="#ref-hwang2004" role="doc-biblioref">2004</a>)</span> developed a model that extracts a time-varying herding parameter continuously based on stock Beta sensitivities.</p>
 <ul>
 <li><p><strong>Theoretical Foundation:</strong> In standard CAPM equilibrium, the Beta of stock <span class="math inline">\(i\)</span> at time <span class="math inline">\(t\)</span> is <span class="math inline">\(\beta_{imt}\)</span>. Under herding sentiment, the market imposes a biased expectation that pulls the observed Beta (<span class="math inline">\(\beta_{imt}^b\)</span>) toward the market average of <span class="math inline">\(1\)</span>: <span class="math display">\[\beta_{imt}^b = \beta_{imt} - h_{mt}(\beta_{imt} - 1)\]</span> where <span class="math inline">\(h_{mt} \le 1\)</span> is the latent herding parameter:</p>
 <ul>
@@ -852,10 +868,10 @@ Figure&nbsp;1.5: Cơ chế hoạt động đệ quy hai bước của Bộ lọc
 <section id="a.-the-concept-of-volatility" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="a.-the-concept-of-volatility">a. The Concept of Volatility</h4>
 <ul>
-<li><strong>According to <span class="citation" data-cites="blyth2014">Blyth (2014)</span> in <em>An Introduction to Quantitative Finance</em>:</strong> Volatility (<span class="math inline">\(\sigma\)</span>) is a measure of the uncertainty or dispersion of an asset’s returns around its mean over a given time horizon. In Geometric Brownian Motion, volatility is the diffusion coefficient representing the intensity of market randomness.</li>
-<li><strong>According to <span class="citation" data-cites="wilmott2006">Wilmott (2006)</span>:</strong> Volatility is not merely a statistical risk metric; it is the single most critical variable in derivatives pricing. It is the only parameter in the Black–Scholes equation that cannot be directly observed from the market and must instead be estimated or implied.</li>
-<li><strong>According to <span class="citation" data-cites="cont2008">Cont (2008)</span>:</strong> Real-world market volatility is not a fixed constant, but a latent time-varying stochastic process (stochastic volatility), characterized empirically by clustering, the asymmetric leverage effect, and the volatility smile.</li>
-<li><strong>According to <span class="citation" data-cites="tsay2010">Tsay (2010)</span>:</strong> Conditional volatility is the variance of return innovations forecasted for the next period given the information set available at the current time.</li>
+<li><strong>According to <span class="citation" data-cites="blyth2014">Blyth (<a href="#ref-blyth2014" role="doc-biblioref">2014</a>)</span> in <em>An Introduction to Quantitative Finance</em>:</strong> Volatility (<span class="math inline">\(\sigma\)</span>) is a measure of the uncertainty or dispersion of an asset’s returns around its mean over a given time horizon. In Geometric Brownian Motion, volatility is the diffusion coefficient representing the intensity of market randomness.</li>
+<li><strong>According to <span class="citation" data-cites="wilmott2006">Wilmott (<a href="#ref-wilmott2006" role="doc-biblioref">2006</a>)</span>:</strong> Volatility is not merely a statistical risk metric; it is the single most critical variable in derivatives pricing. It is the only parameter in the Black–Scholes equation that cannot be directly observed from the market and must instead be estimated or implied.</li>
+<li><strong>According to <span class="citation" data-cites="cont2008">Cont (<a href="#ref-cont2008" role="doc-biblioref">2008</a>)</span>:</strong> Real-world market volatility is not a fixed constant, but a latent time-varying stochastic process (stochastic volatility), characterized empirically by clustering, the asymmetric leverage effect, and the volatility smile.</li>
+<li><strong>According to <span class="citation" data-cites="tsay2010">Tsay (<a href="#ref-tsay2010" role="doc-biblioref">2010</a>)</span>:</strong> Conditional volatility is the variance of return innovations forecasted for the next period given the information set available at the current time.</li>
 </ul>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -898,13 +914,13 @@ Figure&nbsp;1.6: Tiến trình phát triển các phương pháp đo lường đ
 </figure>
 </div>
 <p><strong>Method 1: Historical / Realized Volatility</strong></p>
-<p><span class="math display">\[\sigma_{\text{ann}} = s \times \sqrt{252}, \quad \text{với} \quad s = \sqrt{\frac{1}{T - 1}\sum_{t=1}^{T}(r_t - \bar{r})^2}\]</span></p>
+<p><span class="math display">\[\sigma_{\text{ann}} = s \times \sqrt{252}, \quad \text{with} \quad s = \sqrt{\frac{1}{T - 1}\sum_{t=1}^{T}(r_t - \bar{r})^2}\]</span></p>
 <ul>
 <li>Here <span class="math inline">\(r_t = \ln(P_t / P_{t-1})\)</span> is the daily log return on day <span class="math inline">\(t\)</span>; <span class="math inline">\(\bar{r}\)</span> is the sample mean return; <span class="math inline">\(T\)</span> is the number of observations (a rolling window of 30, 60, or 250 days); and <span class="math inline">\(\sqrt{252}\)</span> annualizes the metric based on 252 trading days per year.</li>
 <li><em>Pros &amp; Cons:</em> Easy to compute from objective closing prices; however, it is backward-looking and assigns equal weight to every observation regardless of whether it occurred yesterday or six months ago.</li>
 </ul>
 <p><strong>Method 2: Range-Based Estimators (Parkinson, Garman-Klass Volatility)</strong></p>
-<p>To capture intraday price fluctuations, <span class="citation" data-cites="parkinson1980">Parkinson (1980)</span> uses daily high (<span class="math inline">\(H_t\)</span>) and low (<span class="math inline">\(L_t\)</span>) prices:</p>
+<p>To capture intraday price fluctuations, <span class="citation" data-cites="parkinson1980">Parkinson (<a href="#ref-parkinson1980" role="doc-biblioref">1980</a>)</span> uses daily high (<span class="math inline">\(H_t\)</span>) and low (<span class="math inline">\(L_t\)</span>) prices:</p>
 <p><span class="math display">\[\sigma_{\text{Parkinson}} = \sqrt{\frac{1}{4\ln(2) \cdot T}\sum_{t=1}^{T}\left[\ln\left(\frac{H_t}{L_t}\right)\right]^2} \times \sqrt{252}\]</span></p>
 <ul>
 <li><em>Pros &amp; Cons:</em> Roughly five times more statistically efficient than close-to-close standard deviation, though it remains a static measure and does not capture opening price jumps.</li>
@@ -916,10 +932,10 @@ Figure&nbsp;1.6: Tiến trình phát triển các phương pháp đo lường đ
 <li><strong>Non-Parametric VIX Index (CBOE Volatility Index):</strong> Measures 30-day expected volatility of the S&amp;P 500 from a basket of OTM Call and Put options (widely known as the <em>“fear gauge”</em> of global financial markets): <span class="math display">\[\sigma_{\text{VIX}}^2 = \frac{2}{T}\sum_i \frac{\Delta K_i}{K_i^2} e^{rT} Q(K_i) - \frac{1}{T}\left[\frac{F}{K_0} - 1\right]^2\]</span></li>
 </ul>
 <p><strong>Method 4: Conditional Volatility Time-Series Models (ARCH and GARCH)</strong></p>
-<p>To model continuously time-varying volatility in spot markets, <span class="citation" data-cites="engle1982">Engle (1982)</span> and <span class="citation" data-cites="bollerslev1986">Bollerslev (1986)</span> introduced ARCH and GARCH (<em>Generalized AutoRegressive Conditional Heteroskedasticity</em>) models:</p>
+<p>To model continuously time-varying volatility in spot markets, <span class="citation" data-cites="engle1982">Engle (<a href="#ref-engle1982" role="doc-biblioref">1982</a>)</span> and <span class="citation" data-cites="bollerslev1986">Bollerslev (<a href="#ref-bollerslev1986" role="doc-biblioref">1986</a>)</span> introduced ARCH and GARCH (<em>Generalized AutoRegressive Conditional Heteroskedasticity</em>) models:</p>
 <ol type="1">
-<li><p><strong>The <span class="math inline">\(\text{ARCH}(q)\)</span> Model (<span class="citation" data-cites="engle1982">Engle (1982)</span>):</strong> <span class="math display">\[r_t = \mu + \varepsilon_t, \quad \varepsilon_t = \sigma_t z_t, \quad z_t \sim \text{i.i.d. } \mathcal{N}(0,1)\]</span> <span class="math display">\[\sigma_t^2 = \omega + \sum_{i=1}^{q}\alpha_i \varepsilon_{t-i}^2\]</span> Today’s conditional variance depends linearly on past squared error shocks. A limitation of ARCH is that it often requires a large lag order <span class="math inline">\(q\)</span>, leading to excessive parameter estimation and potential violations of non-negativity constraints (<span class="math inline">\(\alpha_i &gt; 0\)</span>).</p></li>
-<li><p><strong>The <span class="math inline">\(\text{GARCH}(p,q)\)</span> Model (<span class="citation" data-cites="bollerslev1986">Bollerslev (1986)</span>):</strong> In quantitative finance practice, the <span class="math inline">\(\text{GARCH}(1,1)\)</span> specification is the most widely used: <span class="math display">\[\sigma_t^2 = \omega + \alpha_1 \varepsilon_{t-1}^2 + \beta_1 \sigma_{t-1}^2\]</span></p>
+<li><p><strong>The <span class="math inline">\(\text{ARCH}(q)\)</span> Model (<span class="citation" data-cites="engle1982">Engle (<a href="#ref-engle1982" role="doc-biblioref">1982</a>)</span>):</strong> <span class="math display">\[r_t = \mu + \varepsilon_t, \quad \varepsilon_t = \sigma_t z_t, \quad z_t \sim \text{i.i.d. } \mathcal{N}(0,1)\]</span> <span class="math display">\[\sigma_t^2 = \omega + \sum_{i=1}^{q}\alpha_i \varepsilon_{t-i}^2\]</span> Today’s conditional variance depends linearly on past squared error shocks. A limitation of ARCH is that it often requires a large lag order <span class="math inline">\(q\)</span>, leading to excessive parameter estimation and potential violations of non-negativity constraints (<span class="math inline">\(\alpha_i &gt; 0\)</span>).</p></li>
+<li><p><strong>The <span class="math inline">\(\text{GARCH}(p,q)\)</span> Model (<span class="citation" data-cites="bollerslev1986">Bollerslev (<a href="#ref-bollerslev1986" role="doc-biblioref">1986</a>)</span>):</strong> In quantitative finance practice, the <span class="math inline">\(\text{GARCH}(1,1)\)</span> specification is the most widely used: <span class="math display">\[\sigma_t^2 = \omega + \alpha_1 \varepsilon_{t-1}^2 + \beta_1 \sigma_{t-1}^2\]</span></p>
 <ul>
 <li><span class="math inline">\(\omega &gt; 0\)</span>: Baseline variance intercept.</li>
 <li><span class="math inline">\(\alpha_1 \ge 0\)</span>: ARCH coefficient, measuring the immediate sensitivity of volatility to new information shocks <span class="math inline">\(\varepsilon_{t-1}^2\)</span>.</li>
@@ -1118,7 +1134,7 @@ Figure&nbsp;1.9: The quantitative finance framework in derivatives: No-Arbitrage
 <section id="option-pricing-the-blackscholesmerton-model-1973" class="level3" data-number="1.4.1">
 <h3 data-number="1.4.1" class="anchored" data-anchor-id="option-pricing-the-blackscholesmerton-model-1973"><span class="header-section-number">1.4.1</span> Option Pricing – The Black–Scholes–Merton Model (1973)</h3>
 <p>Assume the stock (underlying asset) price <span class="math inline">\(S_t\)</span> follows Geometric Brownian Motion (GBM): <span class="math display">\[dS_t = \mu S_t dt + \sigma S_t dW_t\]</span></p>
-<p>By constructing a replicating portfolio <span class="math inline">\(\Pi = V - \Delta S_t\)</span> with <span class="math inline">\(\Delta = \frac{\partial V}{\partial S}\)</span> to eliminate the stochastic term <span class="math inline">\(dW_t\)</span> via Itô’s Lemma, <span class="citation" data-cites="black1973">Black and Scholes (1973)</span> and Robert C. Merton derived the partial differential equation (PDE): <span class="math display">\[\frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2 \frac{\partial^2 V}{\partial S^2} + rS\frac{\partial V}{\partial S} - rV = 0\]</span></p>
+<p>By constructing a replicating portfolio <span class="math inline">\(\Pi = V - \Delta S_t\)</span> with <span class="math inline">\(\Delta = \frac{\partial V}{\partial S}\)</span> to eliminate the stochastic term <span class="math inline">\(dW_t\)</span> via Itô’s Lemma, <span class="citation" data-cites="black1973">Black and Scholes (<a href="#ref-black1973" role="doc-biblioref">1973</a>)</span> and Robert C. Merton derived the partial differential equation (PDE): <span class="math display">\[\frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2 \frac{\partial^2 V}{\partial S^2} + rS\frac{\partial V}{\partial S} - rV = 0\]</span></p>
 <p>The closed-form analytical solutions for non-dividend-paying European Call and Put options are: <span class="math display">\[\begin{aligned}
 C(S,t) &amp;= S_t N(d_1) - K e^{-r(T-t)} N(d_2) \\
 P(S,t) &amp;= K e^{-r(T-t)} N(-d_2) - S_t N(-d_1)
@@ -1157,7 +1173,7 @@ Figure&nbsp;1.10: Năm hệ số nhạy cảm Greeks cơ bản trong định gi�
 <li><strong>Gamma (<span class="math inline">\(\Gamma = \frac{\partial^2 V}{\partial S^2} = \frac{\phi(d_1)}{S\sigma\sqrt{T-t}} &gt; 0\)</span>):</strong> The rate of change of Delta, measuring the curvature of the option price curve.</li>
 <li><strong>Vega (<span class="math inline">\(\mathcal{V} = \frac{\partial V}{\partial \sigma} = S\sqrt{T-t}\,\phi(d_1) &gt; 0\)</span>):</strong> The sensitivity of the option price to changes in implied volatility <span class="math inline">\(\sigma\)</span>.</li>
 <li><strong>Theta (<span class="math inline">\(\Theta = \frac{\partial V}{\partial t} &lt; 0\)</span>):</strong> The rate of time decay (erosion) of the option’s time value as each day passes.</li>
-<li><strong>Rho (<span class="math inline">\(\rho = \frac{\partial V}{\partial r} = K(T-t)e^{-r(T-t)}N(d_2) &gt; 0\)</span> với Call):</strong> The sensitivity of the option price to changes in the risk-free interest rate.</li>
+<li><strong>Rho (<span class="math inline">\(\rho = \frac{\partial V}{\partial r} = K(T-t)e^{-r(T-t)}N(d_2) &gt; 0\)</span> with Call):</strong> The sensitivity of the option price to changes in the risk-free interest rate.</li>
 </ul>
 </section>
 <section id="dynamic-hedging-strategy" class="level3" data-number="1.4.4">
@@ -1203,7 +1219,7 @@ Figure&nbsp;1.11: The other application areas of quantitative finance: Actuarial
 <p>Determines the <em>intrinsic value</em> of a firm by quantifying expected future cash flows while accounting for the opportunity cost of capital and market risk premia.</p>
 <ul>
 <li><strong>Discounted Cash Flow (DCF) Model:</strong> <span class="math display">\[P_0 = \sum_{t=1}^{T} \frac{\text{FCFF}_t}{(1 + \text{WACC})^t} + \frac{\text{TV}_T}{(1 + \text{WACC})^T}\]</span> where <span class="math inline">\(\text{FCFF}_t\)</span> is Free Cash Flow to the Firm; <span class="math inline">\(\text{WACC}\)</span> is the Weighted Average Cost of Capital; and <span class="math inline">\(\text{TV}_T = \frac{\text{FCFF}_{T+1}}{\text{WACC} - g}\)</span> is the Terminal Value given a perpetual growth rate <span class="math inline">\(g\)</span>.</li>
-<li><strong>Multi-Factor Valuation Models:</strong> A prominent example is the <span class="citation" data-cites="fama1993">Fama and French (1993)</span> three-factor model, which extends CAPM by adding Size (<span class="math inline">\(\text{SMB}\)</span>) and Value (<span class="math inline">\(\text{HML}\)</span>) factors: <span class="math display">\[E(R_i) - R_f = \beta_{i,m}\left[E(R_m) - R_f\right] + \beta_{i,\text{SMB}}E(\text{SMB}) + \beta_{i,\text{HML}}E(\text{HML})\]</span></li>
+<li><strong>Multi-Factor Valuation Models:</strong> A prominent example is the <span class="citation" data-cites="fama1993">Fama and French (<a href="#ref-fama1993" role="doc-biblioref">1993</a>)</span> three-factor model, which extends CAPM by adding Size (<span class="math inline">\(\text{SMB}\)</span>) and Value (<span class="math inline">\(\text{HML}\)</span>) factors: <span class="math display">\[E(R_i) - R_f = \beta_{i,m}\left[E(R_m) - R_f\right] + \beta_{i,\text{SMB}}E(\text{SMB}) + \beta_{i,\text{HML}}E(\text{HML})\]</span></li>
 </ul>
 <blockquote class="blockquote">
 <p><strong>Example:</strong> A firm is projected to generate <span class="math inline">\(10\text{ million USD}\)</span> in free cash flow next year, with a long-term stable growth rate <span class="math inline">\(g = 3\%\)</span> and <span class="math inline">\(\text{WACC} = 9\%\)</span>. The estimated enterprise value is <span class="math inline">\(V_0 = \frac{10}{0.09 - 0.03} \approx 166.67\text{ million USD}\)</span>.</p>
@@ -1225,7 +1241,7 @@ Figure&nbsp;1.11: The other application areas of quantitative finance: Actuarial
 <h3 data-number="1.5.4" class="anchored" data-anchor-id="quantitative-corporate-finance"><span class="header-section-number">1.5.4</span> Quantitative Corporate Finance</h3>
 <p>Applies option theory and stochastic optimization to resolve key corporate decisions: optimal capital structure, bankruptcy probability forecasting, and valuation of investment projects with high managerial flexibility.</p>
 <ul>
-<li><p><strong>Merton Structural Default Model (<span class="citation" data-cites="merton1974">Merton (1974)</span>):</strong> A firm’s total asset value <span class="math inline">\(V_t\)</span> follows GBM: <span class="math inline">\(dV_t = \mu_V V_t dt + \sigma_V V_t dW_t\)</span>, with zero-coupon debt of face value <span class="math inline">\(D\)</span> maturing at <span class="math inline">\(T\)</span>. At maturity <span class="math inline">\(T\)</span>:</p>
+<li><p><strong>Merton Structural Default Model (<span class="citation" data-cites="merton1974">Merton (<a href="#ref-merton1974" role="doc-biblioref">1974</a>)</span>):</strong> A firm’s total asset value <span class="math inline">\(V_t\)</span> follows GBM: <span class="math inline">\(dV_t = \mu_V V_t dt + \sigma_V V_t dW_t\)</span>, with zero-coupon debt of face value <span class="math inline">\(D\)</span> maturing at <span class="math inline">\(T\)</span>. At maturity <span class="math inline">\(T\)</span>:</p>
 <ul>
 <li>If <span class="math inline">\(V_T &gt; D\)</span>: Shareholders repay the debt <span class="math inline">\(D\)</span> in full and retain the residual <span class="math inline">\(V_T - D\)</span>.</li>
 <li>If <span class="math inline">\(V_T \le D\)</span>: The firm defaults; creditors take over the entire asset value <span class="math inline">\(V_T\)</span>, and equity holders receive <span class="math inline">\(0\)</span>.</li>
@@ -1263,10 +1279,10 @@ Figure&nbsp;1.11: The other application areas of quantitative finance: Actuarial
 <li><strong>Stochastic Calculus and Itô’s Lemma:</strong> Stochastic differentiation rule for a twice-differentiable function <span class="math inline">\(f(t, S_t)\)</span>: <span class="math display">\[df(t,S_t) = \left(\frac{\partial f}{\partial t} + \mu S_t \frac{\partial f}{\partial S} + \frac{1}{2}\sigma^2 S_t^2 \frac{\partial^2 f}{\partial S^2}\right)dt + \sigma S_t \frac{\partial f}{\partial S}dW_t\]</span> with the fundamental Itô multiplication table: <span class="math inline">\((dt)^2 = 0, \; dt \cdot dW_t = 0, \; (dW_t)^2 = dt\)</span>.</li>
 <li><strong>Stochastic Volatility &amp; Jump-Diffusion Models:</strong>
 <ul>
-<li><em>The <span class="citation" data-cites="heston1993">Heston (1993)</span> Stochastic Volatility Model:</em> Models instantaneous variance <span class="math inline">\(\nu_t\)</span> as a mean-reverting CIR (<em>Cox–Ingersoll–Ross</em>) stochastic process correlated with the underlying asset price: <span class="math display">\[d\nu_t = \kappa(\theta - \nu_t)dt + \xi\sqrt{\nu_t}\,dW_t^\nu\]</span></li>
-<li><em>The <span class="citation" data-cites="merton1976">Merton (1976)</span> Jump-Diffusion Model:</em> Combines continuous Brownian motion with a Poisson jump process to capture sudden stock price <em>crash risk</em>.</li>
+<li><em>The <span class="citation" data-cites="heston1993">Heston (<a href="#ref-heston1993" role="doc-biblioref">1993</a>)</span> Stochastic Volatility Model:</em> Models instantaneous variance <span class="math inline">\(\nu_t\)</span> as a mean-reverting CIR (<em>Cox–Ingersoll–Ross</em>) stochastic process correlated with the underlying asset price: <span class="math display">\[d\nu_t = \kappa(\theta - \nu_t)dt + \xi\sqrt{\nu_t}\,dW_t^\nu\]</span></li>
+<li><em>The <span class="citation" data-cites="merton1976">Merton (<a href="#ref-merton1976" role="doc-biblioref">1976</a>)</span> Jump-Diffusion Model:</em> Combines continuous Brownian motion with a Poisson jump process to capture sudden stock price <em>crash risk</em>.</li>
 </ul></li>
-<li><strong>Extended Structural Credit Models:</strong> Examines the <span class="citation" data-cites="black1976">Black and Cox (1976)</span> model with a continuous bankruptcy barrier (First Passage Time), and the application of Copula functions (Gaussian &amp; Archimedean Copulas) in modeling simultaneous correlated defaults across thousands of firms in CDO structures.</li>
+<li><strong>Extended Structural Credit Models:</strong> Examines the <span class="citation" data-cites="black1976">Black and Cox (<a href="#ref-black1976" role="doc-biblioref">1976</a>)</span> model with a continuous bankruptcy barrier (First Passage Time), and the application of Copula functions (Gaussian &amp; Archimedean Copulas) in modeling simultaneous correlated defaults across thousands of firms in CDO structures.</li>
 </ol>
 </div>
 </div>
@@ -1274,52 +1290,21 @@ Figure&nbsp;1.11: The other application areas of quantitative finance: Actuarial
 <hr>
 </section>
 <section id="sec-1-7" class="level2" data-number="1.7">
-<h2 data-number="1.7" class="anchored" data-anchor-id="sec-1-7"><span class="header-section-number">1.7</span> Chapter Summary and References</h2>
-<section id="summary" class="level3" data-number="1.7.1">
-<h3 data-number="1.7.1" class="anchored" data-anchor-id="summary"><span class="header-section-number">1.7.1</span> Summary</h3>
+<h2 data-number="1.7" class="anchored" data-anchor-id="sec-1-7"><span class="header-section-number">1.7</span> Chapter Summary</h2>
 <ul>
 <li><strong>Nature of Quantitative Finance:</strong> A tightly integrated intersection of financial theory, stochastic/optimization mathematics, and computer science aimed at quantifying risk and determining fair value under uncertainty.</li>
 <li><strong>Investment Applications:</strong> Provides a quantitative toolkit spanning crowd behavior analysis (CSSD, CSAD, State-Space), time-series volatility modeling (GARCH, Implied Volatility, VIX), and automated trading and factor investing with strict control over <em>overfitting</em> risk.</li>
 <li><strong>Evolution of Measurement Methods:</strong> Herding measurement has evolved from static dispersion metrics (CSSD, CSAD) to dynamic state-space frameworks (State-Space Model &amp; Kalman Filter). Volatility is time-varying; GARCH captures volatility clustering and long-run mean reversion, while the volatility smile reflects real-world fat-tail risk expectations.</li>
 <li><strong>Portfolio Management, Derivatives &amp; Extended Areas:</strong> Markowitz portfolio optimization, Black–Scholes–Merton no-arbitrage pricing, dynamic Delta hedging, and the Greeks form the standard pillars of modern finance, extending into actuarial pricing, multi-factor equity valuation, tail risk measurement (<span class="math inline">\(\text{VaR}/\text{ES}\)</span>), and the Merton structural default model.</li>
 </ul>
-</section>
-<section id="references" class="level3" data-number="1.7.2">
-<h3 data-number="1.7.2" class="anchored" data-anchor-id="references"><span class="header-section-number">1.7.2</span> References</h3>
-<ol type="1">
-<li>Bikhchandani, S., &amp; Sharma, S. (2000). Herd behavior in financial markets. <em>IMF Staff Papers</em>, 47(3), 279–310.</li>
-<li>Black, F., &amp; Cox, J. C. (1976). Valuing corporate securities: Some effects of bond indenture provisions. <em>The Journal of Finance</em>, 31(2), 351–367.</li>
-<li>Black, F., &amp; Scholes, M. (1973). The pricing of options and corporate liabilities. <em>Journal of Political Economy</em>, 81(3), 637–654.</li>
-<li>Blyth, S. (2014). <em>An Introduction to Quantitative Finance</em>. Oxford University Press.</li>
-<li>Bollerslev, T. (1986). Generalized autoregressive conditional heteroskedasticity. <em>Journal of Econometrics</em>, 31(3), 307–327.</li>
-<li>Chang, E. C., Cheng, J. W., &amp; Khorana, A. (2000). An examination of herd behavior in equity markets: An international perspective. <em>Journal of Banking &amp; Finance</em>, 24(10), 1651–1679.</li>
-<li>Christie, W. G., &amp; Huang, R. D. (1995). Following the pied piper: Do individual returns herd around the market? <em>Financial Analysts Journal</em>, 51(4), 31–37.</li>
-<li>Cont, R. (2008). Volatility clustering in financial markets: Empirical facts and agent-based models. In <em>Long Memory in Economics</em> (pp.&nbsp;289–309). Springer.</li>
-<li>Engle, R. F. (1982). Autoregressive conditional heteroscedasticity with estimates of the variance of United Kingdom inflation. <em>Econometrica</em>, 50(4), 987–1007.</li>
-<li>Fabozzi, F. J., Focardi, S. M., &amp; Kolm, P. N. (2006). <em>Financial Modeling of the Equity Market: From CAPM to Cointegration</em>. John Wiley &amp; Sons.</li>
-<li>Fama, E. F., &amp; French, K. R. (1993). Common risk factors in the returns on stocks and bonds. <em>Journal of Financial Economics</em>, 33(1), 3–56.</li>
-<li>Heston, S. L. (1993). A closed-form solution for options with stochastic volatility with applications to bond and currency options. <em>The Review of Financial Studies</em>, 6(2), 327–343.</li>
-<li>Hwang, S., &amp; Salmon, M. (2004). Market stress and herding. <em>Journal of Empirical Finance</em>, 11(4), 585–616.</li>
-<li>Kelliher, C. (2022). <em>Quantitative Finance with Python: A Practical Guide to Investment Management, Trading, and Financial Engineering</em>. CRC Press.</li>
-<li>Markowitz, H. (1952). Portfolio selection. <em>The Journal of Finance</em>, 7(1), 77–91.</li>
-<li>Merton, R. C. (1974). On the pricing of corporate debt: The risk structure of interest rates. <em>The Journal of Finance</em>, 29(2), 449–470.</li>
-<li>Merton, R. C. (1976). Option pricing when underlying stock returns are discontinuous. <em>Journal of Financial Economics</em>, 3(1–2), 125–144.</li>
-<li>Parkinson, M. (1980). The extreme value method for estimating the variance of the rate of return. <em>The Journal of Business</em>, 53(1), 61–65.</li>
-<li>Reitano, R. R. (2010). <em>Introduction to Quantitative Finance: A Math Tool Kit</em>. MIT Press.</li>
-<li>Scharfstein, D. S., &amp; Stein, J. C. (1990). Herd behavior and investment. <em>American Economic Review</em>, 80(3), 465–479.</li>
-<li>Tsay, R. S. (2010). <em>Analysis of Financial Time Series</em> (3rd ed.). John Wiley &amp; Sons.</li>
-<li>Wilmott, P. (2006). <em>Paul Wilmott on Quantitative Finance</em> (2nd ed.). John Wiley &amp; Sons.</li>
-<li>Wilmott, P. (2007). <em>Paul Wilmott Introduces Quantitative Finance</em> (2nd ed.). John Wiley &amp; Sons.</li>
-</ol>
 <hr>
 </section>
-</section>
 <section id="sec-1-8" class="level2" data-number="1.8">
-<h2 data-number="1.8" class="anchored" data-anchor-id="sec-1-8"><span class="header-section-number">1.8</span> End-of-Chapter Review and Assessment System</h2>
-<section id="questions" class="level3" data-number="1.8.1">
-<h3 data-number="1.8.1" class="anchored" data-anchor-id="questions"><span class="header-section-number">1.8.1</span> Questions</h3>
+<h2 data-number="1.8" class="anchored" data-anchor-id="sec-1-8"><span class="header-section-number">1.8</span> Review: Questions, Exercises and Quizzes</h2>
+<section id="sec-1-8-1" class="level3" data-number="1.8.1">
+<h3 data-number="1.8.1" class="anchored" data-anchor-id="sec-1-8-1"><span class="header-section-number">1.8.1</span> Questions</h3>
 <ul>
-<li><p><strong>Question 1:</strong> State the formula for the <span class="math inline">\(\text{CSAD}_t\)</span> index and explain the meaning of each notation in the regression model of <span class="citation" data-cites="chang2000">Chang et al. (2000)</span>.</p></li>
+<li><p><strong>Question 1:</strong> State the formula for the <span class="math inline">\(\text{CSAD}_t\)</span> index and explain the meaning of each notation in the regression model of <span class="citation" data-cites="chang2000">Chang et al. (<a href="#ref-chang2000" role="doc-biblioref">2000</a>)</span>.</p></li>
 <li><p><strong>Question 2:</strong> Analyze why the rational CAPM predicts a positive linear relationship between <span class="math inline">\(\text{CSAD}_t\)</span> and <span class="math inline">\(\vert{}R_{m,t}\vert{}\)</span>, whereas a negative coefficient <span class="math inline">\(\gamma_2 &lt; 0\)</span> provides evidence of herding behavior.</p></li>
 <li><p><strong>Question 3:</strong> Suppose a <span class="math inline">\(\text{CSAD}\)</span> regression on the VN-Index yields <span class="math inline">\(\gamma_1 = 1.60\ (p &lt; 0.01)\)</span> and <span class="math inline">\(\gamma_2 = -28.46\ (p &lt; 0.01)\)</span>. Interpret these results.</p></li>
 <li><p><strong>Question 6:</strong> State the conditional variance equation in the <span class="math inline">\(\text{GARCH}(1,1)\)</span> model and list the parameter constraints.</p></li>
@@ -1330,8 +1315,8 @@ Figure&nbsp;1.11: The other application areas of quantitative finance: Actuarial
 </ul>
 <hr>
 </section>
-<section id="exercises" class="level3" data-number="1.8.2">
-<h3 data-number="1.8.2" class="anchored" data-anchor-id="exercises"><span class="header-section-number">1.8.2</span> Exercises</h3>
+<section id="sec-1-8-2" class="level3" data-number="1.8.2">
+<h3 data-number="1.8.2" class="anchored" data-anchor-id="sec-1-8-2"><span class="header-section-number">1.8.2</span> Exercises</h3>
 <div class="qf-exercise">
 <p><strong>Exercise 2: Testing Herding Behavior with the CSAD Model</strong></p>
 <p>A research team collects trading data across three sessions with varying market volatility:</p>
@@ -1412,8 +1397,8 @@ Figure&nbsp;1.11: The other application areas of quantitative finance: Actuarial
 </div>
 <hr>
 </section>
-<section id="online-review-multiple-choices-test" class="level3" data-number="1.8.3">
-<h3 data-number="1.8.3" class="anchored" data-anchor-id="online-review-multiple-choices-test"><span class="header-section-number">1.8.3</span> Online Review Multiple Choices Test</h3>
+<section id="sec-1-8-3" class="level3" data-number="1.8.3">
+<h3 data-number="1.8.3" class="anchored" data-anchor-id="sec-1-8-3"><span class="header-section-number">1.8.3</span> Quizzes</h3>
 <p><em>(Students select an answer and click <strong>“Kiểm tra đáp án”</strong> for immediate feedback on the webpage).</em></p>
 <div class="qf-exercise">
 <strong>Question 1:</strong> Which of the following definitions best captures the nature of <em>Quantitative Finance</em>?
@@ -1532,9 +1517,83 @@ Figure&nbsp;1.11: The other application areas of quantitative finance: Actuarial
 
 </div>
 </div>
-
-
 </section>
+</section>
+<section id="sec-1-9" class="level2" data-number="1.9">
+<h2 data-number="1.9" class="anchored" data-anchor-id="sec-1-9"><span class="header-section-number">1.9</span> References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-bikhchandani2000" class="csl-entry" role="listitem">
+Bikhchandani, Sushil, and Sunil Sharma. 2000. <span>“Herd Behavior in Financial Markets.”</span> <em>IMF Staff Papers</em> 47 (3): 279–310.
+</div>
+<div id="ref-black1976" class="csl-entry" role="listitem">
+Black, Fischer, and John C. Cox. 1976. <span>“Valuing Corporate Securities: Some Effects of Bond Indenture Provisions.”</span> <em>The Journal of Finance</em> 31 (2): 351–67.
+</div>
+<div id="ref-black1973" class="csl-entry" role="listitem">
+Black, Fischer, and Myron Scholes. 1973. <span>“The Pricing of Options and Corporate Liabilities.”</span> <em>Journal of Political Economy</em> 81 (3): 637–54.
+</div>
+<div id="ref-blyth2014" class="csl-entry" role="listitem">
+Blyth, Stephen. 2014. <em>An Introduction to Quantitative Finance</em>. Oxford University Press.
+</div>
+<div id="ref-bollerslev1986" class="csl-entry" role="listitem">
+Bollerslev, Tim. 1986. <span>“Generalized Autoregressive Conditional Heteroskedasticity.”</span> <em>Journal of Econometrics</em> 31 (3): 307–27.
+</div>
+<div id="ref-chang2000" class="csl-entry" role="listitem">
+Chang, Eric C., Joseph W. Cheng, and Ajay Khorana. 2000. <span>“An Examination of Herd Behavior in Equity Markets: An International Perspective.”</span> <em>Journal of Banking &amp; Finance</em> 24 (10): 1651–79.
+</div>
+<div id="ref-christie1995" class="csl-entry" role="listitem">
+Christie, William G., and Roger D. Huang. 1995. <span>“Following the Pied Piper: Do Individual Returns Herd Around the Market?”</span> <em>Financial Analysts Journal</em> 51 (4): 31–42.
+</div>
+<div id="ref-cont2008" class="csl-entry" role="listitem">
+Cont, Rama. 2008. <em>Frontiers in Quantitative Finance: Volatility and Credit Risk Modeling</em>. John Wiley &amp; Sons.
+</div>
+<div id="ref-engle1982" class="csl-entry" role="listitem">
+Engle, Robert F. 1982. <span>“Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of United Kingdom Inflation.”</span> <em>Econometrica</em> 50 (4): 987–1007.
+</div>
+<div id="ref-fabozzi2006" class="csl-entry" role="listitem">
+Fabozzi, Frank J., Sergio M. Focardi, and Petter N. Kolm. 2006. <em>Trends in Quantitative Finance</em>. CFA Institute Research Foundation.
+</div>
+<div id="ref-fama1993" class="csl-entry" role="listitem">
+Fama, Eugene F., and Kenneth R. French. 1993. <span>“Common Risk Factors in the Returns on Stocks and Bonds.”</span> <em>Journal of Financial Economics</em> 33 (1): 3–56.
+</div>
+<div id="ref-heston1993" class="csl-entry" role="listitem">
+Heston, Steven L. 1993. <span>“A Closed-Form Solution for Options with Stochastic Volatility with Applications to Bond and Currency Options.”</span> <em>The Review of Financial Studies</em> 6 (2): 327–43.
+</div>
+<div id="ref-hwang2004" class="csl-entry" role="listitem">
+Hwang, Soosung, and Mark Salmon. 2004. <span>“Market Stress and Herding.”</span> <em>Journal of Empirical Finance</em> 11 (4): 585–616.
+</div>
+<div id="ref-kelliher2022" class="csl-entry" role="listitem">
+Kelliher, Colin. 2022. <em>Quantitative Finance with Python: A Practical Guide to Investment Management, Trading, and Financial Engineering</em>. CRC Press.
+</div>
+<div id="ref-markowitz1952" class="csl-entry" role="listitem">
+Markowitz, Harry. 1952. <span>“Portfolio Selection.”</span> <em>The Journal of Finance</em> 7 (1): 77–91.
+</div>
+<div id="ref-merton1974" class="csl-entry" role="listitem">
+Merton, Robert C. 1974. <span>“On the Pricing of Corporate Debt: The Risk Structure of Interest Rates.”</span> <em>The Journal of Finance</em> 29 (2): 449–70.
+</div>
+<div id="ref-merton1976" class="csl-entry" role="listitem">
+Merton, Robert C. 1976. <span>“Option Pricing When Underlying Stock Returns Are Discontinuous.”</span> <em>Journal of Financial Economics</em> 3 (1–2): 125–44.
+</div>
+<div id="ref-parkinson1980" class="csl-entry" role="listitem">
+Parkinson, Michael. 1980. <span>“The Extreme Value Method for Estimating the Variance of the Rate of Return.”</span> <em>The Journal of Business</em> 53 (1): 61–65.
+</div>
+<div id="ref-reitano2010" class="csl-entry" role="listitem">
+Reitano, Robert R. 2010. <em>Introduction to Quantitative Finance: A Math Tool Kit</em>. MIT Press.
+</div>
+<div id="ref-scharfstein1990" class="csl-entry" role="listitem">
+Scharfstein, David S., and Jeremy C. Stein. 1990. <span>“Herd Behavior and Investment.”</span> <em>American Economic Review</em> 80 (3): 465–79.
+</div>
+<div id="ref-tsay2010" class="csl-entry" role="listitem">
+Tsay, Ruey S. 2010. <em>Analysis of Financial Time Series</em>. 3rd ed. John Wiley &amp; Sons.
+</div>
+<div id="ref-wilmott2006" class="csl-entry" role="listitem">
+Wilmott, Paul. 2006. <em>Paul Wilmott on Quantitative Finance</em>. John Wiley &amp; Sons.
+</div>
+<div id="ref-wilmott2007" class="csl-entry" role="listitem">
+Wilmott, Paul. 2007. <em>Frequently Asked Questions in Quantitative Finance</em>. John Wiley &amp; Sons.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
